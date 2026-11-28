@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1584,
-  "uniqueTitles": 1565,
-  "uniqueArtists": 699,
+  "totalEntries": 1587,
+  "uniqueTitles": 1566,
+  "uniqueArtists": 701,
   "songs": [
     {
       "title": "All Alone With You",
@@ -174,6 +174,11 @@
       "count": 21
     },
     {
+      "title": "Butter-Fly",
+      "artist": "和田光司",
+      "count": 21
+    },
+    {
       "title": "うたかた花火",
       "artist": "ryo (supercell)",
       "count": 21
@@ -197,11 +202,6 @@
       "title": "星間飛行",
       "artist": "ランカ・リー",
       "count": 21
-    },
-    {
-      "title": "Butter-Fly",
-      "artist": "和田光司",
-      "count": 20
     },
     {
       "title": "スーパー・ノヴァ",
@@ -329,6 +329,11 @@
       "count": 18
     },
     {
+      "title": "残酷な天使のテーゼ",
+      "artist": "高橋洋子",
+      "count": 18
+    },
+    {
       "title": "花の塔",
       "artist": "さユり",
       "count": 18
@@ -364,11 +369,6 @@
       "count": 17
     },
     {
-      "title": "残酷な天使のテーゼ",
-      "artist": "高橋洋子",
-      "count": 17
-    },
-    {
       "title": "逆光",
       "artist": "Ado",
       "count": 17
@@ -401,6 +401,11 @@
     {
       "title": "夏恋花火",
       "artist": "40mP",
+      "count": 16
+    },
+    {
+      "title": "往け",
+      "artist": "LiSA",
       "count": 16
     },
     {
@@ -481,11 +486,6 @@
     {
       "title": "一度だけの恋なら",
       "artist": "ワルキューレ",
-      "count": 15
-    },
-    {
-      "title": "往け",
-      "artist": "LiSA",
       "count": 15
     },
     {
@@ -734,6 +734,11 @@
       "count": 12
     },
     {
+      "title": "This game",
+      "artist": "鈴木このみ",
+      "count": 12
+    },
+    {
       "title": "ambiguous",
       "artist": "GARNiDELiA",
       "count": 12
@@ -874,11 +879,6 @@
       "count": 11
     },
     {
-      "title": "This game",
-      "artist": "鈴木このみ",
-      "count": 11
-    },
-    {
       "title": "träumerei",
       "artist": "LiSA",
       "count": 11
@@ -916,6 +916,11 @@
     {
       "title": "セレナーデ",
       "artist": "なとり",
+      "count": 11
+    },
+    {
+      "title": "ツキアカリのミチシルベ",
+      "artist": "ステレオポニー",
       "count": 11
     },
     {
@@ -1019,8 +1024,18 @@
       "count": 10
     },
     {
+      "title": "GIRAFFE BLUES",
+      "artist": "ワルキューレ",
+      "count": 10
+    },
+    {
       "title": "Hello, Worker",
       "artist": "KEI",
+      "count": 10
+    },
+    {
+      "title": "chAngE",
+      "artist": "miwa",
       "count": 10
     },
     {
@@ -1109,11 +1124,6 @@
       "count": 10
     },
     {
-      "title": "ツキアカリのミチシルベ",
-      "artist": "ステレオポニー",
-      "count": 10
-    },
-    {
       "title": "ノーダウト",
       "artist": "Official髭男dism",
       "count": 10
@@ -1174,6 +1184,11 @@
       "count": 10
     },
     {
+      "title": "渡月橋 ~君 想ふ~",
+      "artist": "倉木麻衣",
+      "count": 10
+    },
+    {
       "title": "熱愛105°C的你",
       "artist": "阿肆",
       "count": 10
@@ -1214,11 +1229,6 @@
       "count": 9
     },
     {
-      "title": "GIRAFFE BLUES",
-      "artist": "ワルキューレ",
-      "count": 9
-    },
-    {
       "title": "HOME",
       "artist": "古川本舗",
       "count": 9
@@ -1236,11 +1246,6 @@
     {
       "title": "UNDEAD",
       "artist": "YOASOBI",
-      "count": 9
-    },
-    {
-      "title": "chAngE",
-      "artist": "miwa",
       "count": 9
     },
     {
@@ -1266,6 +1271,11 @@
     {
       "title": "カブトムシ",
       "artist": "aiko",
+      "count": 9
+    },
+    {
+      "title": "クラクラ",
+      "artist": "Ado",
       "count": 9
     },
     {
@@ -1319,6 +1329,11 @@
       "count": 9
     },
     {
+      "title": "僕らの戦場",
+      "artist": "ワルキューレ",
+      "count": 9
+    },
+    {
       "title": "愛を伝えたいだとか",
       "artist": "あいみょん",
       "count": 9
@@ -1339,8 +1354,8 @@
       "count": 9
     },
     {
-      "title": "渡月橋 ~君 想ふ~",
-      "artist": "倉木麻衣",
+      "title": "爆ぜて咲く",
+      "artist": "トゲナシトゲアリ",
       "count": 9
     },
     {
@@ -1394,6 +1409,11 @@
       "count": 8
     },
     {
+      "title": "KICK BACK",
+      "artist": "米津玄師",
+      "count": 8
+    },
+    {
       "title": "LOVE & ROLL",
       "artist": "ryo (supercell)",
       "count": 8
@@ -1426,6 +1446,11 @@
     {
       "title": "Reply",
       "artist": "kz",
+      "count": 8
+    },
+    {
+      "title": "more than words",
+      "artist": "羊文学",
       "count": 8
     },
     {
@@ -1476,11 +1501,6 @@
     {
       "title": "キャットラビング",
       "artist": "香椎モイミ",
-      "count": 8
-    },
-    {
-      "title": "クラクラ",
-      "artist": "Ado",
       "count": 8
     },
     {
@@ -1554,11 +1574,6 @@
       "count": 8
     },
     {
-      "title": "僕らの戦場",
-      "artist": "ワルキューレ",
-      "count": 8
-    },
-    {
       "title": "可愛いあの子が気にゐらない",
       "artist": "なるみや",
       "count": 8
@@ -1611,11 +1626,6 @@
     {
       "title": "灼熱にて純情(wii-wii-woo)",
       "artist": "星街すいせい",
-      "count": 8
-    },
-    {
-      "title": "爆ぜて咲く",
-      "artist": "トゲナシトゲアリ",
       "count": 8
     },
     {
@@ -1694,11 +1704,6 @@
       "count": 7
     },
     {
-      "title": "KICK BACK",
-      "artist": "米津玄師",
-      "count": 7
-    },
-    {
       "title": "POP IN 2",
       "artist": "B小町",
       "count": 7
@@ -1724,6 +1729,11 @@
       "count": 7
     },
     {
+      "title": "Together",
+      "artist": "あきよしふみえ",
+      "count": 7
+    },
+    {
       "title": "Tot Musica",
       "artist": "Ado",
       "count": 7
@@ -1736,11 +1746,6 @@
     {
       "title": "courage",
       "artist": "戸松遥",
-      "count": 7
-    },
-    {
-      "title": "more than words",
-      "artist": "羊文学",
       "count": 7
     },
     {
@@ -1904,6 +1909,11 @@
       "count": 7
     },
     {
+      "title": "嵐の中で輝いて",
+      "artist": "米倉千尋",
+      "count": 7
+    },
+    {
       "title": "明日への手紙",
       "artist": "手嶌葵",
       "count": 7
@@ -2061,11 +2071,6 @@
     {
       "title": "SAKURAグッバイ",
       "artist": "SCANDAL",
-      "count": 6
-    },
-    {
-      "title": "Together",
-      "artist": "あきよしふみえ",
       "count": 6
     },
     {
@@ -2269,11 +2274,6 @@
       "count": 6
     },
     {
-      "title": "嵐の中で輝いて",
-      "artist": "米倉千尋",
-      "count": 6
-    },
-    {
       "title": "廻廻奇譚",
       "artist": "Eve",
       "count": 6
@@ -2291,6 +2291,11 @@
     {
       "title": "恋愛サーキュレーション",
       "artist": "花澤香菜",
+      "count": 6
+    },
+    {
+      "title": "想像フォレスト",
+      "artist": "じん",
       "count": 6
     },
     {
@@ -2439,6 +2444,11 @@
       "count": 5
     },
     {
+      "title": "JINGO JUNGLE",
+      "artist": "MYTH & ROID",
+      "count": 5
+    },
+    {
       "title": "L.Miranic",
       "artist": "LiSA",
       "count": 5
@@ -2561,6 +2571,11 @@
     {
       "title": "アニマル",
       "artist": "DECO*27",
+      "count": 5
+    },
+    {
+      "title": "アヤノの幸福理論",
+      "artist": "じん",
       "count": 5
     },
     {
@@ -2744,6 +2759,11 @@
       "count": 5
     },
     {
+      "title": "忘れてやらない",
+      "artist": "結束バンド",
+      "count": 5
+    },
+    {
       "title": "恋風邪にのせて",
       "artist": "Vaundy",
       "count": 5
@@ -2751,11 +2771,6 @@
     {
       "title": "悪魔の踊り方",
       "artist": "こんにちは谷田さん",
-      "count": 5
-    },
-    {
-      "title": "想像フォレスト",
-      "artist": "じん",
       "count": 5
     },
     {
@@ -2911,11 +2926,6 @@
     {
       "title": "IGNITE",
       "artist": "藍井エイル",
-      "count": 4
-    },
-    {
-      "title": "JINGO JUNGLE",
-      "artist": "MYTH & ROID",
       "count": 4
     },
     {
@@ -3120,11 +3130,6 @@
     },
     {
       "title": "アディショナルメモリー",
-      "artist": "じん",
-      "count": 4
-    },
-    {
-      "title": "アヤノの幸福理論",
       "artist": "じん",
       "count": 4
     },
@@ -3424,6 +3429,11 @@
       "count": 4
     },
     {
+      "title": "夕景イエスタデイ",
+      "artist": "じん",
+      "count": 4
+    },
+    {
       "title": "夜咄ディセイブ",
       "artist": "じん",
       "count": 4
@@ -3456,11 +3466,6 @@
     {
       "title": "完全感覚Dreamer",
       "artist": "ONE OK ROCK",
-      "count": 4
-    },
-    {
-      "title": "忘れてやらない",
-      "artist": "結束バンド",
       "count": 4
     },
     {
@@ -3516,6 +3521,11 @@
     {
       "title": "月光潤色ガール",
       "artist": "れるりり",
+      "count": 4
+    },
+    {
+      "title": "未熟DREAMER",
+      "artist": "Aqours",
       "count": 4
     },
     {
@@ -3824,6 +3834,11 @@
       "count": 3
     },
     {
+      "title": "SPECIALZ",
+      "artist": "King Gnu",
+      "count": 3
+    },
+    {
       "title": "SUMMER SONG",
       "artist": "YUI",
       "count": 3
@@ -4001,6 +4016,11 @@
     {
       "title": "わたしのアール",
       "artist": "和田たけあき (くらげP)",
+      "count": 3
+    },
+    {
+      "title": "アイワナムチュー",
+      "artist": "MAISONdes",
       "count": 3
     },
     {
@@ -4314,6 +4334,11 @@
       "count": 3
     },
     {
+      "title": "全力バタンキュー",
+      "artist": "A応P",
+      "count": 3
+    },
+    {
       "title": "全部夢だった!",
       "artist": "黒うさぎ",
       "count": 3
@@ -4371,11 +4396,6 @@
     {
       "title": "夏色えがおで1,2,Jump!",
       "artist": "μ's",
-      "count": 3
-    },
-    {
-      "title": "夕景イエスタデイ",
-      "artist": "じん",
       "count": 3
     },
     {
@@ -4484,7 +4504,7 @@
       "count": 3
     },
     {
-      "title": "未熟DREAMER",
+      "title": "未来の僕らは知ってるよ",
       "artist": "Aqours",
       "count": 3
     },
@@ -4869,11 +4889,6 @@
       "count": 2
     },
     {
-      "title": "SPECIALZ",
-      "artist": "King Gnu",
-      "count": 2
-    },
-    {
       "title": "Sleeping Awake",
       "artist": "Aqu3ra",
       "count": 2
@@ -5086,11 +5101,6 @@
     {
       "title": "アイマイモコ",
       "artist": "水瀬いのり",
-      "count": 2
-    },
-    {
-      "title": "アイワナムチュー",
-      "artist": "MAISONdes",
       "count": 2
     },
     {
@@ -5544,11 +5554,6 @@
       "count": 2
     },
     {
-      "title": "全力バタンキュー",
-      "artist": "A応P",
-      "count": 2
-    },
-    {
       "title": "再会",
       "artist": "はるまきごはん",
       "count": 2
@@ -5741,11 +5746,6 @@
     {
       "title": "未完成婚姻論",
       "artist": "Dannie May",
-      "count": 2
-    },
-    {
-      "title": "未来の僕らは知ってるよ",
-      "artist": "Aqours",
       "count": 2
     },
     {
@@ -6231,6 +6231,11 @@
     {
       "title": "Melody in the Dark",
       "artist": "UNDEAD",
+      "count": 1
+    },
+    {
+      "title": "Meteor - ミーティア -",
+      "artist": "T.M.Revolution",
       "count": 1
     },
     {
@@ -6786,6 +6791,11 @@
     {
       "title": "キューティーハニー",
       "artist": "倖田來未",
+      "count": 1
+    },
+    {
+      "title": "キューティーハニー",
+      "artist": "前川陽子",
       "count": 1
     },
     {
@@ -7421,6 +7431,11 @@
     {
       "title": "夜撫でるメノウ",
       "artist": "Ayase",
+      "count": 1
+    },
+    {
+      "title": "夢をかなえてドラえもん",
+      "artist": "mao,ひまわりキッズ",
       "count": 1
     },
     {
@@ -8180,6 +8195,7 @@
     "kz",
     "kz (livetune)",
     "mao",
+    "mao,ひまわりキッズ",
     "meiyo",
     "mihimaru GT",
     "miwa",
@@ -8401,6 +8417,7 @@
     "八王子P,Giga",
     "内田真礼",
     "内緒のピアス",
+    "前川陽子",
     "加藤英美里",
     "勇魚",
     "北出菜奈",
