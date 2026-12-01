@@ -1,7 +1,7 @@
 {
   "channelId": "UCL6Mo_l_ebCidjNpsWuyIvg",
   "channelName": "Rairi ch. 小滝らいり",
-  "lastFetched": "2026-11-23T03:35:26.135116+00:00",
+  "lastFetched": "2026-12-01T10:47:02.163653+00:00",
   "videos": [
     {
       "videoId": "08U27OrwU-0",
@@ -1864,6 +1864,51 @@
         }
       ],
       "sourceCommentId": "issue#167",
+      "type": "stream"
+    },
+    {
+      "videoId": "npwvDsRDjl4",
+      "title": "【#ヒロヴィラ歌枠リレーFINAL/#ヒロヴィラFヒーロー推し】歌に希望を乗せて…!!時空を超えるHERO🎤❤️‍🔥#歌枠リレー #singing #歌枠【小滝らいり】",
+      "publishedAt": "2026-11-29T01:08:58Z",
+      "songs": [
+        {
+          "timestamp": "5:16",
+          "seconds": 316,
+          "title": "創聖のアクエリオン",
+          "titleRaw": "創聖のアクエリオン",
+          "artist": "AKINO",
+          "artistRaw": "AKINO",
+          "url": "https://youtu.be/npwvDsRDjl4?t=316"
+        },
+        {
+          "timestamp": "11:53",
+          "seconds": 713,
+          "title": "射手座午後九時Don't be late",
+          "titleRaw": "射手座午後九時Don't be late",
+          "artist": "シェリル・ノーム starring May'n",
+          "artistRaw": "シェリル・ノーム starring May'n",
+          "url": "https://youtu.be/npwvDsRDjl4?t=713"
+        },
+        {
+          "timestamp": "19:13",
+          "seconds": 1153,
+          "title": "涙目爆発音",
+          "titleRaw": "涙目爆発音",
+          "artist": "ワルキューレ",
+          "artistRaw": "ワルキューレ",
+          "url": "https://youtu.be/npwvDsRDjl4?t=1153"
+        },
+        {
+          "timestamp": "27:07",
+          "seconds": 1627,
+          "title": "oath sign",
+          "titleRaw": "oath sign",
+          "artist": "LiSA",
+          "artistRaw": "LiSA",
+          "url": "https://youtu.be/npwvDsRDjl4?t=1627"
+        }
+      ],
+      "sourceCommentId": "issue#176",
       "type": "stream"
     }
   ]
