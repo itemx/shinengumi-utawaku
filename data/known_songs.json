@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1587,
-  "uniqueTitles": 1566,
-  "uniqueArtists": 701,
+  "totalEntries": 1582,
+  "uniqueTitles": 1564,
+  "uniqueArtists": 699,
   "songs": [
     {
       "title": "All Alone With You",
@@ -2959,6 +2959,11 @@
       "count": 4
     },
     {
+      "title": "Meteor -ミーティア-",
+      "artist": "T.M.Revolution",
+      "count": 4
+    },
+    {
       "title": "My Dearest",
       "artist": "ryo (supercell)",
       "count": 4
@@ -3769,11 +3774,6 @@
       "count": 3
     },
     {
-      "title": "Meteor -ミーティア-",
-      "artist": "T.M.Revolution",
-      "count": 3
-    },
-    {
       "title": "Mrs.Pumpkinの滑稽な夢",
       "artist": "米津玄師",
       "count": 3
@@ -4399,6 +4399,11 @@
       "count": 3
     },
     {
+      "title": "夢をかなえてドラえもん",
+      "artist": "mao",
+      "count": 3
+    },
+    {
       "title": "夢をみる島",
       "artist": "yuigot",
       "count": 3
@@ -4760,6 +4765,11 @@
     },
     {
       "title": "Guilty Eyes Fever",
+      "artist": "Guilty Kiss",
+      "count": 2
+    },
+    {
+      "title": "Guilty Night, Guilty Kiss!",
       "artist": "Guilty Kiss",
       "count": 2
     },
@@ -5204,6 +5214,11 @@
       "count": 2
     },
     {
+      "title": "キューティーハニー",
+      "artist": "前川陽子",
+      "count": 2
+    },
+    {
       "title": "クイーンオブハート",
       "artist": "奏音69",
       "count": 2
@@ -5619,11 +5634,6 @@
       "count": 2
     },
     {
-      "title": "夢をかなえてドラえもん",
-      "artist": "mao",
-      "count": 2
-    },
-    {
       "title": "夢遊病者は此岸にて",
       "artist": "こんにちは谷田さん",
       "count": 2
@@ -5661,6 +5671,11 @@
     {
       "title": "恋",
       "artist": "星野源",
+      "count": 2
+    },
+    {
+      "title": "恋☆カナ",
+      "artist": "月島きらり starring 久住小春 (モーニング娘。)",
       "count": 2
     },
     {
@@ -6144,16 +6159,6 @@
       "count": 1
     },
     {
-      "title": "Guilty Night, Guilty Kiss!",
-      "artist": "Guilty Kiss",
-      "count": 1
-    },
-    {
-      "title": "Guilty Night, Guilty Kiss!",
-      "artist": "Guilty Kiss (Aqours)",
-      "count": 1
-    },
-    {
       "title": "HEAVEN",
       "artist": "伊東歌詞太郎",
       "count": 1
@@ -6236,11 +6241,6 @@
     {
       "title": "Melody in the Dark",
       "artist": "UNDEAD",
-      "count": 1
-    },
-    {
-      "title": "Meteor - ミーティア -",
-      "artist": "T.M.Revolution",
       "count": 1
     },
     {
@@ -6794,16 +6794,6 @@
       "count": 1
     },
     {
-      "title": "キューティーハニー",
-      "artist": "倖田來未",
-      "count": 1
-    },
-    {
-      "title": "キューティーハニー",
-      "artist": "前川陽子",
-      "count": 1
-    },
-    {
       "title": "ギガンティックO.T.N",
       "artist": "ギガP・れをる",
       "count": 1
@@ -6835,7 +6825,7 @@
     },
     {
       "title": "コワレヤスキ",
-      "artist": "Guilty Kiss (Aqours)",
+      "artist": "Guilty Kiss",
       "count": 1
     },
     {
@@ -7439,11 +7429,6 @@
       "count": 1
     },
     {
-      "title": "夢をかなえてドラえもん",
-      "artist": "mao,ひまわりキッズ",
-      "count": 1
-    },
-    {
       "title": "大きな愛でもてなして",
       "artist": "°C-ute",
       "count": 1
@@ -7539,11 +7524,6 @@
       "count": 1
     },
     {
-      "title": "恋☆カナ",
-      "artist": "月島きらり starring 久住小春 (モーニング娘。)",
-      "count": 1
-    },
-    {
       "title": "恋しさと せつなさと 心強さと",
       "artist": "篠原 涼子",
       "count": 1
@@ -7561,11 +7541,6 @@
     {
       "title": "恋のヒメヒメぺったんこ",
       "artist": "姫野湖鳥 (田村ゆかり)",
-      "count": 1
-    },
-    {
-      "title": "恋カナ",
-      "artist": "月島きらり starring 久住小春 (モーニング娘。)",
       "count": 1
     },
     {
@@ -8038,7 +8013,6 @@
     "Girls Dead Monster",
     "Goose house",
     "Guilty Kiss",
-    "Guilty Kiss (Aqours)",
     "Gulity Kiss",
     "GuraMarine",
     "HIMEHINA",
@@ -8195,7 +8169,6 @@
     "kz",
     "kz (livetune)",
     "mao",
-    "mao,ひまわりキッズ",
     "meiyo",
     "mihimaru GT",
     "miwa",

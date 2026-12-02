@@ -865,7 +865,7 @@
   },
   {
     "title": "Guilty Night, Guilty Kiss!",
-    "artist": "Guilty Kiss (Aqours)",
+    "artist": "Guilty Kiss",
     "tags": ["anime", "idol", "j-pop"],
     "durationSec": 247
   },
@@ -3931,7 +3931,7 @@
   },
   {
     "title": "キューティーハニー",
-    "artist": "倖田來未",
+    "artist": "前川陽子",
     "tags": ["anime", "j-pop"],
     "durationSec": 187
   },
@@ -4087,7 +4087,7 @@
   },
   {
     "title": "コワレヤスキ",
-    "artist": "Guilty Kiss (Aqours)",
+    "artist": "Guilty Kiss",
     "tags": ["anime", "game", "idol", "j-pop"],
     "durationSec": 303
   },
@@ -7452,6 +7452,12 @@
     "durationSec": 253
   },
   {
+    "title": "恋☆カナ",
+    "artist": "月島きらり starring 久住小春 (モーニング娘。)",
+    "tags": ["anime", "idol", "j-pop"],
+    "durationSec": 211
+  },
+  {
     "title": "恋しさと せつなさと 心強さと",
     "artist": "篠原 涼子",
     "tags": ["anime", "game", "j-pop"],
@@ -7492,12 +7498,6 @@
     "artist": "後ろから這いより隊G",
     "tags": ["anime", "j-pop"],
     "durationSec": 239
-  },
-  {
-    "title": "恋カナ",
-    "artist": "月島きらり starring 久住小春 (モーニング娘。)",
-    "tags": ["anime", "idol", "j-pop"],
-    "durationSec": 211
   },
   {
     "title": "恋ノ行方",
