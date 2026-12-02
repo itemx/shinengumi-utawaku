@@ -1,7 +1,7 @@
 {
   "channelId": "UCoOPu8WqToJ4jHbBXY6NPrA",
   "channelName": "Yohira ch. 渉海よひら",
-  "lastFetched": "2026-11-25T01:50:53.473425+00:00",
+  "lastFetched": "2026-12-02T10:18:32.596594+00:00",
   "videos": [
     {
       "videoId": "219A9mHxvkw",
@@ -25190,6 +25190,14 @@
         }
       ],
       "sourceCommentId": "issue#170",
+      "type": "stream"
+    },
+    {
+      "videoId": "6Mr2J1a-mkg",
+      "title": "ラストロベリー/ナナホシ管弦楽団 #shorts #歌ってみた #cover",
+      "publishedAt": "2026-12-01T09:01:13Z",
+      "songs": [],
+      "sourceCommentId": "",
       "type": "stream"
     }
   ]
