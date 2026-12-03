@@ -362,3 +362,8 @@ def test_bilingual_setlist_with_markdown_links():
         ("1:01:14", "Magia", "Kalafina"),
         ("1:47:42", "初めての恋が終わる時", "ryo (supercell)"),  # / の無い括弧は歌手名の一部
     ]
+
+
+def test_practice_line_is_not_a_song():
+    text = BILINGUAL + "2:38:13   歌練習 (Practice) VAMPY / HIMEHINA\n"
+    assert not any("VAMPY" in s.title_raw for s in parse_comment(text))
