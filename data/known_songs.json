@@ -329,6 +329,11 @@
       "count": 18
     },
     {
+      "title": "怪物",
+      "artist": "YOASOBI",
+      "count": 18
+    },
+    {
       "title": "残酷な天使のテーゼ",
       "artist": "高橋洋子",
       "count": 18
@@ -364,8 +369,8 @@
       "count": 17
     },
     {
-      "title": "怪物",
-      "artist": "YOASOBI",
+      "title": "ワールド・ランプシェード",
+      "artist": "buzzG",
       "count": 17
     },
     {
@@ -399,11 +404,6 @@
       "count": 16
     },
     {
-      "title": "ワールド・ランプシェード",
-      "artist": "buzzG",
-      "count": 16
-    },
-    {
       "title": "一番の宝物",
       "artist": "Girls Dead Monster",
       "count": 16
@@ -426,6 +426,11 @@
     {
       "title": "春泥棒",
       "artist": "ヨルシカ",
+      "count": 16
+    },
+    {
+      "title": "極楽浄土",
+      "artist": "GARNiDELiA",
       "count": 16
     },
     {
@@ -501,11 +506,6 @@
     {
       "title": "星座になれたら",
       "artist": "結束バンド",
-      "count": 15
-    },
-    {
-      "title": "極楽浄土",
-      "artist": "GARNiDELiA",
       "count": 15
     },
     {
@@ -601,6 +601,11 @@
     {
       "title": "Overdose",
       "artist": "なとり",
+      "count": 13
+    },
+    {
+      "title": "Rising Hope",
+      "artist": "LiSA",
       "count": 13
     },
     {
@@ -731,11 +736,6 @@
     {
       "title": "Mela!",
       "artist": "緑黄色社会",
-      "count": 12
-    },
-    {
-      "title": "Rising Hope",
-      "artist": "LiSA",
       "count": 12
     },
     {
@@ -899,6 +899,11 @@
       "count": 11
     },
     {
+      "title": "アルビレオ",
+      "artist": "ロクデナシ",
+      "count": 11
+    },
+    {
       "title": "アンノウン・マザーグース",
       "artist": "wowaka",
       "count": 11
@@ -971,6 +976,11 @@
     {
       "title": "千鳥",
       "artist": "ヨルシカ",
+      "count": 11
+    },
+    {
+      "title": "小夜子",
+      "artist": "みきとP",
       "count": 11
     },
     {
@@ -1089,6 +1099,11 @@
       "count": 10
     },
     {
+      "title": "なんでもないや",
+      "artist": "RADWIMPS",
+      "count": 10
+    },
+    {
       "title": "アイドル",
       "artist": "YOASOBI",
       "count": 10
@@ -1096,11 +1111,6 @@
     {
       "title": "アサガオの散る頃に",
       "artist": "じっぷす",
-      "count": 10
-    },
-    {
-      "title": "アルビレオ",
-      "artist": "ロクデナシ",
       "count": 10
     },
     {
@@ -1171,11 +1181,6 @@
     {
       "title": "天ノ弱",
       "artist": "164",
-      "count": 10
-    },
-    {
-      "title": "小夜子",
-      "artist": "みきとP",
       "count": 10
     },
     {
@@ -1269,11 +1274,6 @@
       "count": 9
     },
     {
-      "title": "なんでもないや",
-      "artist": "RADWIMPS",
-      "count": 9
-    },
-    {
       "title": "カブトムシ",
       "artist": "aiko",
       "count": 9
@@ -1344,6 +1344,16 @@
       "count": 9
     },
     {
+      "title": "妄想感傷代償連盟",
+      "artist": "DECO*27",
+      "count": 9
+    },
+    {
+      "title": "心做し",
+      "artist": "蝶々P",
+      "count": 9
+    },
+    {
       "title": "愛を伝えたいだとか",
       "artist": "あいみょん",
       "count": 9
@@ -1381,6 +1391,11 @@
     {
       "title": "秒針を噛む",
       "artist": "ずっと真夜中でいいのに。",
+      "count": 9
+    },
+    {
+      "title": "雨景色",
+      "artist": "ロクデナシ",
       "count": 9
     },
     {
@@ -1549,6 +1564,11 @@
       "count": 8
     },
     {
+      "title": "マーメイドシアター",
+      "artist": "奏音69",
+      "count": 8
+    },
+    {
       "title": "ラヴィ",
       "artist": "すりぃ",
       "count": 8
@@ -1594,18 +1614,13 @@
       "count": 8
     },
     {
-      "title": "妄想感傷代償連盟",
-      "artist": "DECO*27",
+      "title": "夜もすがら君想ふ",
+      "artist": "西沢さんP",
       "count": 8
     },
     {
       "title": "妄想税",
       "artist": "DECO*27",
-      "count": 8
-    },
-    {
-      "title": "心做し",
-      "artist": "蝶々P",
       "count": 8
     },
     {
@@ -1639,6 +1654,11 @@
       "count": 8
     },
     {
+      "title": "螺旋",
+      "artist": "9Lana",
+      "count": 8
+    },
+    {
       "title": "裸の勇者",
       "artist": "Vaundy",
       "count": 8
@@ -1651,11 +1671,6 @@
     {
       "title": "雑踏、僕らの街",
       "artist": "トゲナシトゲアリ",
-      "count": 8
-    },
-    {
-      "title": "雨景色",
-      "artist": "ロクデナシ",
       "count": 8
     },
     {
@@ -1844,13 +1859,13 @@
       "count": 7
     },
     {
-      "title": "マーメイドシアター",
-      "artist": "奏音69",
+      "title": "メランコリック",
+      "artist": "Junky",
       "count": 7
     },
     {
-      "title": "メランコリック",
-      "artist": "Junky",
+      "title": "メリュー",
+      "artist": "n-buna",
       "count": 7
     },
     {
@@ -1904,11 +1919,6 @@
       "count": 7
     },
     {
-      "title": "夜もすがら君想ふ",
-      "artist": "西沢さんP",
-      "count": 7
-    },
-    {
       "title": "好きすぎて滅!",
       "artist": "M!LK",
       "count": 7
@@ -1931,6 +1941,11 @@
     {
       "title": "水の星へ愛をこめて",
       "artist": "森口博子",
+      "count": 7
+    },
+    {
+      "title": "水流のロック",
+      "artist": "日食なつこ",
       "count": 7
     },
     {
@@ -1971,11 +1986,6 @@
     {
       "title": "花占い",
       "artist": "Vaundy",
-      "count": 7
-    },
-    {
-      "title": "螺旋",
-      "artist": "9Lana",
       "count": 7
     },
     {
@@ -2234,11 +2244,6 @@
       "count": 6
     },
     {
-      "title": "メリュー",
-      "artist": "n-buna",
-      "count": 6
-    },
-    {
       "title": "ライラック",
       "artist": "Mrs. GREEN APPLE",
       "count": 6
@@ -2369,11 +2374,6 @@
       "count": 6
     },
     {
-      "title": "水流のロック",
-      "artist": "日食なつこ",
-      "count": 6
-    },
-    {
       "title": "深海少女",
       "artist": "ゆうゆ",
       "count": 6
@@ -2486,6 +2486,11 @@
     {
       "title": "MAD HEAD LOVE",
       "artist": "米津玄師",
+      "count": 5
+    },
+    {
+      "title": "My Dearest",
+      "artist": "ryo (supercell)",
       "count": 5
     },
     {
@@ -2774,6 +2779,11 @@
       "count": 5
     },
     {
+      "title": "奈落の花",
+      "artist": "島みやえい子",
+      "count": 5
+    },
+    {
       "title": "妄想疾患■ガール",
       "artist": "もじゃ, れるりり",
       "count": 5
@@ -2841,6 +2851,11 @@
     {
       "title": "泣き地蔵",
       "artist": "Vaundy",
+      "count": 5
+    },
+    {
+      "title": "海の幽霊",
+      "artist": "米津玄師",
       "count": 5
     },
     {
@@ -2989,11 +3004,6 @@
       "count": 4
     },
     {
-      "title": "My Dearest",
-      "artist": "ryo (supercell)",
-      "count": 4
-    },
-    {
       "title": "Ready Steady",
       "artist": "Giga",
       "count": 4
@@ -3101,6 +3111,11 @@
     {
       "title": "あなたのことをおしえて",
       "artist": "キタニタツヤ",
+      "count": 4
+    },
+    {
+      "title": "あなたの夜が明けるまで",
+      "artist": "傘村トータ",
       "count": 4
     },
     {
@@ -3479,11 +3494,6 @@
       "count": 4
     },
     {
-      "title": "奈落の花",
-      "artist": "島みやえい子",
-      "count": 4
-    },
-    {
       "title": "女子校戦争",
       "artist": "SILENT SIREN",
       "count": 4
@@ -3561,11 +3571,6 @@
     {
       "title": "正解はひとつ!じゃない!!",
       "artist": "ミルキィホームズ",
-      "count": 4
-    },
-    {
-      "title": "海の幽霊",
-      "artist": "米津玄師",
       "count": 4
     },
     {
@@ -3824,6 +3829,11 @@
       "count": 3
     },
     {
+      "title": "Phantom Minds",
+      "artist": "水樹奈々",
+      "count": 3
+    },
+    {
       "title": "PiNK CAT",
       "artist": "GARNiDELiA",
       "count": 3
@@ -3941,11 +3951,6 @@
     {
       "title": "「Q」",
       "artist": "Calliope Mori x Gawr Gura x DECO*27",
-      "count": 3
-    },
-    {
-      "title": "あなたの夜が明けるまで",
-      "artist": "傘村トータ",
       "count": 3
     },
     {
@@ -4376,6 +4381,11 @@
     {
       "title": "前前前世",
       "artist": "RADWIMPS",
+      "count": 3
+    },
+    {
+      "title": "創傷イノセンス",
+      "artist": "内田真礼",
       "count": 3
     },
     {
@@ -4886,11 +4896,6 @@
     {
       "title": "Paradise Lost",
       "artist": "茅原実里",
-      "count": 2
-    },
-    {
-      "title": "Phantom Minds",
-      "artist": "水樹奈々",
       "count": 2
     },
     {
@@ -5604,11 +5609,6 @@
       "count": 2
     },
     {
-      "title": "創傷イノセンス",
-      "artist": "内田真礼",
-      "count": 2
-    },
-    {
       "title": "右肩の蝶",
       "artist": "のりP",
       "count": 2
@@ -5861,6 +5861,11 @@
     {
       "title": "白日",
       "artist": "King Gnu",
+      "count": 2
+    },
+    {
+      "title": "空想フォレスト",
+      "artist": "じん",
       "count": 2
     },
     {
@@ -7756,11 +7761,6 @@
     {
       "title": "空奏列車",
       "artist": "Orangestar",
-      "count": 1
-    },
-    {
-      "title": "空想フォレスト",
-      "artist": "じん",
       "count": 1
     },
     {
