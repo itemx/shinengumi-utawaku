@@ -9,14 +9,14 @@
       "count": 38
     },
     {
-      "title": "花に亡霊",
-      "artist": "ヨルシカ",
+      "title": "少女レイ",
+      "artist": "みきとP",
       "count": 38
     },
     {
-      "title": "少女レイ",
-      "artist": "みきとP",
-      "count": 37
+      "title": "花に亡霊",
+      "artist": "ヨルシカ",
+      "count": 38
     },
     {
       "title": "月光食堂",
@@ -159,6 +159,11 @@
       "count": 22
     },
     {
+      "title": "スーパー・ノヴァ",
+      "artist": "古川本舗",
+      "count": 22
+    },
+    {
       "title": "初めての恋が終わる時",
       "artist": "ryo (supercell)",
       "count": 22
@@ -189,11 +194,6 @@
       "count": 21
     },
     {
-      "title": "スーパー・ノヴァ",
-      "artist": "古川本舗",
-      "count": 21
-    },
-    {
       "title": "トリノコシティ",
       "artist": "40mP",
       "count": 21
@@ -221,6 +221,11 @@
     {
       "title": "oath sign",
       "artist": "LiSA",
+      "count": 20
+    },
+    {
+      "title": "ヒバナ",
+      "artist": "DECO*27",
       "count": 20
     },
     {
@@ -259,13 +264,13 @@
       "count": 19
     },
     {
-      "title": "ヒバナ",
-      "artist": "DECO*27",
+      "title": "プラチナ",
+      "artist": "坂本真綾",
       "count": 19
     },
     {
-      "title": "プラチナ",
-      "artist": "坂本真綾",
+      "title": "吉原ラメント",
+      "artist": "亜沙",
       "count": 19
     },
     {
@@ -314,11 +319,6 @@
       "count": 18
     },
     {
-      "title": "吉原ラメント",
-      "artist": "亜沙",
-      "count": 18
-    },
-    {
       "title": "命に嫌われている",
       "artist": "カンザキイオリ",
       "count": 18
@@ -341,6 +341,11 @@
     {
       "title": "花の塔",
       "artist": "さユり",
+      "count": 18
+    },
+    {
+      "title": "花泡沫",
+      "artist": "ロクデナシ",
       "count": 18
     },
     {
@@ -375,11 +380,6 @@
     },
     {
       "title": "愛が灯る",
-      "artist": "ロクデナシ",
-      "count": 17
-    },
-    {
-      "title": "花泡沫",
       "artist": "ロクデナシ",
       "count": 17
     },
@@ -464,6 +464,11 @@
       "count": 15
     },
     {
+      "title": "あぶく",
+      "artist": "ヨルシカ",
+      "count": 15
+    },
+    {
       "title": "この世界で見つけたもの",
       "artist": "EGOIST",
       "count": 15
@@ -504,6 +509,11 @@
       "count": 15
     },
     {
+      "title": "二息歩行",
+      "artist": "DECO*27",
+      "count": 15
+    },
+    {
       "title": "星座になれたら",
       "artist": "結束バンド",
       "count": 15
@@ -534,13 +544,13 @@
       "count": 14
     },
     {
-      "title": "あぶく",
-      "artist": "ヨルシカ",
+      "title": "さようなら、花泥棒さん",
+      "artist": "メル",
       "count": 14
     },
     {
-      "title": "さようなら、花泥棒さん",
-      "artist": "メル",
+      "title": "カタオモイ",
+      "artist": "Aimer",
       "count": 14
     },
     {
@@ -556,11 +566,6 @@
     {
       "title": "パレード",
       "artist": "ヨルシカ",
-      "count": 14
-    },
-    {
-      "title": "二息歩行",
-      "artist": "DECO*27",
       "count": 14
     },
     {
@@ -584,6 +589,11 @@
       "count": 14
     },
     {
+      "title": "鏡面の波",
+      "artist": "YURiKA",
+      "count": 14
+    },
+    {
       "title": "革命道中",
       "artist": "アイナ・ジ・エンド",
       "count": 14
@@ -596,6 +606,11 @@
     {
       "title": "GHOST",
       "artist": "星街すいせい",
+      "count": 13
+    },
+    {
+      "title": "Happiness Umbrella",
+      "artist": "ロクデナシ",
       "count": 13
     },
     {
@@ -631,11 +646,6 @@
     {
       "title": "アスノヨゾラ哨戒班",
       "artist": "Orangestar",
-      "count": 13
-    },
-    {
-      "title": "カタオモイ",
-      "artist": "Aimer",
       "count": 13
     },
     {
@@ -719,18 +729,8 @@
       "count": 13
     },
     {
-      "title": "鏡面の波",
-      "artist": "YURiKA",
-      "count": 13
-    },
-    {
       "title": "Booo!",
       "artist": "西沢さんP",
-      "count": 12
-    },
-    {
-      "title": "Happiness Umbrella",
-      "artist": "ロクデナシ",
       "count": 12
     },
     {
@@ -1054,8 +1054,18 @@
       "count": 10
     },
     {
+      "title": "HOME",
+      "artist": "古川本舗",
+      "count": 10
+    },
+    {
       "title": "Hello, Worker",
       "artist": "KEI",
+      "count": 10
+    },
+    {
+      "title": "Remember",
+      "artist": "月見ヤチヨ",
       "count": 10
     },
     {
@@ -1164,6 +1174,11 @@
       "count": 10
     },
     {
+      "title": "モザイクロール",
+      "artist": "DECO*27",
+      "count": 10
+    },
+    {
       "title": "ヴァンパイア",
       "artist": "DECO*27",
       "count": 10
@@ -1239,18 +1254,8 @@
       "count": 9
     },
     {
-      "title": "HOME",
-      "artist": "古川本舗",
-      "count": 9
-    },
-    {
       "title": "PAPERMOON",
       "artist": "Tommy heavenly6",
-      "count": 9
-    },
-    {
-      "title": "Remember",
-      "artist": "月見ヤチヨ",
       "count": 9
     },
     {
@@ -1309,6 +1314,11 @@
       "count": 9
     },
     {
+      "title": "マーメイドシアター",
+      "artist": "奏音69",
+      "count": 9
+    },
+    {
       "title": "メフィスト",
       "artist": "女王蜂",
       "count": 9
@@ -1316,11 +1326,6 @@
     {
       "title": "メルト",
       "artist": "ryo (supercell)",
-      "count": 9
-    },
-    {
-      "title": "モザイクロール",
-      "artist": "DECO*27",
       "count": 9
     },
     {
@@ -1494,6 +1499,16 @@
       "count": 8
     },
     {
+      "title": "いろは唄",
+      "artist": "銀サク",
+      "count": 8
+    },
+    {
+      "title": "ずうっといっしょ!",
+      "artist": "キタニタツヤ",
+      "count": 8
+    },
+    {
       "title": "たぶん",
       "artist": "YOASOBI",
       "count": 8
@@ -1561,11 +1576,6 @@
     {
       "title": "ヒッチコック",
       "artist": "ヨルシカ",
-      "count": 8
-    },
-    {
-      "title": "マーメイドシアター",
-      "artist": "奏音69",
       "count": 8
     },
     {
@@ -1719,6 +1729,11 @@
       "count": 7
     },
     {
+      "title": "Gimme×Gimme",
+      "artist": "八王子P,Giga",
+      "count": 7
+    },
+    {
       "title": "POP IN 2",
       "artist": "B小町",
       "count": 7
@@ -1779,11 +1794,6 @@
       "count": 7
     },
     {
-      "title": "いろは唄",
-      "artist": "銀サク",
-      "count": 7
-    },
-    {
       "title": "うまぴょい伝説",
       "artist": "ウマ娘 プリティーダービー",
       "count": 7
@@ -1791,11 +1801,6 @@
     {
       "title": "かくれんぼ",
       "artist": "AliA",
-      "count": 7
-    },
-    {
-      "title": "ずうっといっしょ!",
-      "artist": "キタニタツヤ",
       "count": 7
     },
     {
@@ -1954,6 +1959,11 @@
       "count": 7
     },
     {
+      "title": "深海少女",
+      "artist": "ゆうゆ",
+      "count": 7
+    },
+    {
       "title": "爆裂愛してる",
       "artist": "M!LK",
       "count": 7
@@ -2051,11 +2061,6 @@
     {
       "title": "GO!!!",
       "artist": "FLOW",
-      "count": 6
-    },
-    {
-      "title": "Gimme×Gimme",
-      "artist": "八王子P,Giga",
       "count": 6
     },
     {
@@ -2294,6 +2299,11 @@
       "count": 6
     },
     {
+      "title": "夢のまた夢",
+      "artist": "まふまふ",
+      "count": 6
+    },
+    {
       "title": "失敗作少女",
       "artist": "かいりきベア",
       "count": 6
@@ -2374,11 +2384,6 @@
       "count": 6
     },
     {
-      "title": "深海少女",
-      "artist": "ゆうゆ",
-      "count": 6
-    },
-    {
       "title": "準透明少年",
       "artist": "ヨルシカ",
       "count": 6
@@ -2431,6 +2436,11 @@
     {
       "title": "青空のラプソディ",
       "artist": "fhána",
+      "count": 6
+    },
+    {
+      "title": "鯨の落ちる街",
+      "artist": "ロクデナシ",
       "count": 6
     },
     {
@@ -2614,6 +2624,11 @@
       "count": 5
     },
     {
+      "title": "イスカリオテの晩餐.log",
+      "artist": "春浅葱",
+      "count": 5
+    },
+    {
       "title": "エゴロック",
       "artist": "すりぃ",
       "count": 5
@@ -2774,11 +2789,6 @@
       "count": 5
     },
     {
-      "title": "夢のまた夢",
-      "artist": "まふまふ",
-      "count": 5
-    },
-    {
       "title": "奈落の花",
       "artist": "島みやえい子",
       "count": 5
@@ -2816,6 +2826,11 @@
     {
       "title": "憂、燦々",
       "artist": "クリープハイプ",
+      "count": 5
+    },
+    {
+      "title": "携帯恋話",
+      "artist": "まふまふ",
       "count": 5
     },
     {
@@ -2916,11 +2931,6 @@
     {
       "title": "食虫植物",
       "artist": "理芽",
-      "count": 5
-    },
-    {
-      "title": "鯨の落ちる街",
-      "artist": "ロクデナシ",
       "count": 5
     },
     {
@@ -3184,11 +3194,6 @@
       "count": 4
     },
     {
-      "title": "イスカリオテの晩餐.log",
-      "artist": "春浅葱",
-      "count": 4
-    },
-    {
       "title": "エクストラ・マジック・アワー",
       "artist": "AKINO with bless4",
       "count": 4
@@ -3409,6 +3414,11 @@
       "count": 4
     },
     {
+      "title": "三日月ステップ 2023",
+      "artist": "r-906",
+      "count": 4
+    },
+    {
       "title": "不可幸力",
       "artist": "Vaundy",
       "count": 4
@@ -3526,11 +3536,6 @@
     {
       "title": "抜錨",
       "artist": "ナナホシ管弦楽団",
-      "count": 4
-    },
-    {
-      "title": "携帯恋話",
-      "artist": "まふまふ",
       "count": 4
     },
     {
@@ -3994,6 +3999,11 @@
       "count": 3
     },
     {
+      "title": "くうになる",
+      "artist": "MIMI",
+      "count": 3
+    },
+    {
       "title": "さよならメモリーズ",
       "artist": "ryo (supercell)",
       "count": 3
@@ -4001,6 +4011,11 @@
     {
       "title": "じぶんROCK",
       "artist": "ONE OK ROCK",
+      "count": 3
+    },
+    {
+      "title": "それは内緒にしておいて",
+      "artist": "瀬名航",
       "count": 3
     },
     {
@@ -4229,6 +4244,11 @@
       "count": 3
     },
     {
+      "title": "パンダヒーロー",
+      "artist": "米津玄師",
+      "count": 3
+    },
+    {
       "title": "ヒアルロンリーガール",
       "artist": "ZOC",
       "count": 3
@@ -4311,11 +4331,6 @@
     {
       "title": "三日月",
       "artist": "絢香",
-      "count": 3
-    },
-    {
-      "title": "三日月ステップ 2023",
-      "artist": "r-906",
       "count": 3
     },
     {
@@ -5039,8 +5054,18 @@
       "count": 2
     },
     {
+      "title": "あわよくばきみの眷属になりたいな",
+      "artist": "Peg",
+      "count": 2
+    },
+    {
       "title": "い~やい~やい~や",
       "artist": "Neru",
+      "count": 2
+    },
+    {
+      "title": "え?あぁ、そう。",
+      "artist": "蝶々P",
       "count": 2
     },
     {
@@ -5064,11 +5089,6 @@
       "count": 2
     },
     {
-      "title": "くうになる",
-      "artist": "MIMI",
-      "count": 2
-    },
-    {
       "title": "ころころガール",
       "artist": "iLiFE!",
       "count": 2
@@ -5081,11 +5101,6 @@
     {
       "title": "すーぱーぬこになりたい",
       "artist": "まふまふ",
-      "count": 2
-    },
-    {
-      "title": "それは内緒にしておいて",
-      "artist": "瀬名航",
       "count": 2
     },
     {
@@ -5384,11 +5399,6 @@
       "count": 2
     },
     {
-      "title": "パンダヒーロー",
-      "artist": "米津玄師",
-      "count": 2
-    },
-    {
       "title": "ファッとして桃源郷",
       "artist": "新庄かなえ (三森すずこ)",
       "count": 2
@@ -5591,6 +5601,11 @@
     {
       "title": "上海ハニー",
       "artist": "ORANGE RANGE",
+      "count": 2
+    },
+    {
+      "title": "今はいいんだよ。",
+      "artist": "MIMI",
       "count": 2
     },
     {
@@ -6534,11 +6549,6 @@
       "count": 1
     },
     {
-      "title": "あわよくばきみの眷属になりたいな",
-      "artist": "Peg",
-      "count": 1
-    },
-    {
       "title": "あんずのうた",
       "artist": "双葉杏 (五十嵐裕美)",
       "count": 1
@@ -6566,11 +6576,6 @@
     {
       "title": "うさぎラップ",
       "artist": "うさぎ、モモンガ、人魚",
-      "count": 1
-    },
-    {
-      "title": "え?あぁ、そう。",
-      "artist": "蝶々P",
       "count": 1
     },
     {
@@ -7361,11 +7366,6 @@
     {
       "title": "人生リセットボタン",
       "artist": "kemu",
-      "count": 1
-    },
-    {
-      "title": "今はいいんだよ。",
-      "artist": "MIMI",
       "count": 1
     },
     {
