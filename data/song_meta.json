@@ -384,12 +384,6 @@
     "durationSec": 134
   },
   {
-    "title": "CH4NGE",
-    "artist": "vocaloid",
-    "tags": ["vocaloid"],
-    "durationSec": 134
-  },
-  {
     "title": "CHAINSAW BLOOD",
     "artist": "Vaundy",
     "tags": ["anime", "j-pop"],
@@ -900,12 +894,6 @@
     "durationSec": 303
   },
   {
-    "title": "HEAVEN",
-    "artist": "伊東歌詞太郎",
-    "tags": ["j-pop", "ballad"],
-    "durationSec": 276
-  },
-  {
     "title": "HELLO ~Paradise Kiss~",
     "artist": "YUI",
     "tags": ["j-pop"],
@@ -961,7 +949,7 @@
   },
   {
     "title": "Henceforth",
-    "artist": "orangester",
+    "artist": "Orangestar",
     "tags": ["vocaloid"],
     "durationSec": 236
   },
@@ -1454,12 +1442,6 @@
   {
     "title": "Petals",
     "artist": "Orangestar",
-    "tags": ["vocaloid"],
-    "durationSec": 173
-  },
-  {
-    "title": "Petals",
-    "artist": "orangester",
     "tags": ["vocaloid"],
     "durationSec": 173
   },
@@ -5275,12 +5257,6 @@
   },
   {
     "title": "ファンサ",
-    "artist": "HoneyWorks",
-    "tags": ["vocaloid"],
-    "durationSec": 249
-  },
-  {
-    "title": "ファンサ",
     "artist": "mona (夏川椎菜)",
     "tags": ["anime", "idol", "j-pop"],
     "durationSec": 249
@@ -5350,12 +5326,6 @@
     "artist": "神聖かまってちゃん",
     "tags": ["j-pop"],
     "durationSec": 295
-  },
-  {
-    "title": "フロントメモリー",
-    "artist": "鈴木瑛美子×亀田誠治",
-    "tags": ["j-pop", "ballad"],
-    "durationSec": 240
   },
   {
     "title": "ブラックボックス",
@@ -6828,12 +6798,6 @@
     "durationSec": 205
   },
   {
-    "title": "咲かせや咲かせ",
-    "artist": "カバネリ",
-    "tags": ["anime", "j-pop"],
-    "durationSec": 205
-  },
-  {
     "title": "唱",
     "artist": "Ado",
     "tags": ["j-pop"],
@@ -7460,12 +7424,6 @@
   {
     "title": "快晴",
     "artist": "Orangestar",
-    "tags": ["vocaloid"],
-    "durationSec": 264
-  },
-  {
-    "title": "快晴",
-    "artist": "orangester",
     "tags": ["vocaloid"],
     "durationSec": 264
   },
@@ -9371,12 +9329,6 @@
     "artist": "中島美嘉",
     "tags": ["j-pop", "ballad"],
     "durationSec": 342
-  },
-  {
-    "title": "雪の音",
-    "artist": "GRe4N BOYZ",
-    "tags": ["j-pop", "ballad"],
-    "durationSec": 308
   },
   {
     "title": "雪の音",
