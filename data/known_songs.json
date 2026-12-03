@@ -1,6 +1,6 @@
 {
-  "totalEntries": 1590,
-  "uniqueTitles": 1572,
+  "totalEntries": 1591,
+  "uniqueTitles": 1573,
   "uniqueArtists": 703,
   "songs": [
     {
@@ -6431,6 +6431,11 @@
     {
       "title": "UFO",
       "artist": "ピンク・レディー",
+      "count": 1
+    },
+    {
+      "title": "VAMPY",
+      "artist": "HIMEHINA",
       "count": 1
     },
     {
