@@ -34,6 +34,11 @@
       "count": 32
     },
     {
+      "title": "晴る",
+      "artist": "ヨルシカ",
+      "count": 31
+    },
+    {
       "title": "残響散歌",
       "artist": "Aimer",
       "count": 31
@@ -44,14 +49,9 @@
       "count": 30
     },
     {
-      "title": "晴る",
-      "artist": "ヨルシカ",
-      "count": 30
-    },
-    {
       "title": "深海のリトルクライ",
       "artist": "sasakure.UK",
-      "count": 29
+      "count": 30
     },
     {
       "title": "Departures ~あなたにおくるアイの歌~",
@@ -104,6 +104,11 @@
       "count": 26
     },
     {
+      "title": "星降る海",
+      "artist": "月見ヤチヨ",
+      "count": 26
+    },
+    {
       "title": "月のワルツ",
       "artist": "諫山実生",
       "count": 26
@@ -111,11 +116,6 @@
     {
       "title": "夜明けと蛍",
       "artist": "n-buna",
-      "count": 25
-    },
-    {
-      "title": "星降る海",
-      "artist": "月見ヤチヨ",
       "count": 25
     },
     {
@@ -264,6 +264,11 @@
       "count": 19
     },
     {
+      "title": "ハロ/ハワユ",
+      "artist": "ナノウ",
+      "count": 19
+    },
+    {
       "title": "プラチナ",
       "artist": "坂本真綾",
       "count": 19
@@ -299,6 +304,11 @@
       "count": 18
     },
     {
+      "title": "I beg you",
+      "artist": "Aimer",
+      "count": 18
+    },
+    {
       "title": "IRIS OUT",
       "artist": "米津玄師",
       "count": 18
@@ -311,11 +321,6 @@
     {
       "title": "コネクト",
       "artist": "ClariS",
-      "count": 18
-    },
-    {
-      "title": "ハロ/ハワユ",
-      "artist": "ナノウ",
       "count": 18
     },
     {
@@ -369,11 +374,6 @@
       "count": 17
     },
     {
-      "title": "I beg you",
-      "artist": "Aimer",
-      "count": 17
-    },
-    {
       "title": "The Everlasting Guilty Crown",
       "artist": "EGOIST",
       "count": 17
@@ -392,6 +392,11 @@
       "title": "逆光",
       "artist": "Ado",
       "count": 17
+    },
+    {
+      "title": "HARUKAZE",
+      "artist": "SCANDAL",
+      "count": 16
     },
     {
       "title": "アクアテラリウム",
@@ -459,11 +464,6 @@
       "count": 15
     },
     {
-      "title": "HARUKAZE",
-      "artist": "SCANDAL",
-      "count": 15
-    },
-    {
       "title": "あぶく",
       "artist": "ヨルシカ",
       "count": 15
@@ -471,6 +471,11 @@
     {
       "title": "この世界で見つけたもの",
       "artist": "EGOIST",
+      "count": 15
+    },
+    {
+      "title": "さようなら、花泥棒さん",
+      "artist": "メル",
       "count": 15
     },
     {
@@ -559,8 +564,8 @@
       "count": 14
     },
     {
-      "title": "さようなら、花泥棒さん",
-      "artist": "メル",
+      "title": "ただ声一つ",
+      "artist": "ロクデナシ",
       "count": 14
     },
     {
@@ -636,11 +641,6 @@
     {
       "title": "ray",
       "artist": "BUMP OF CHICKEN",
-      "count": 13
-    },
-    {
-      "title": "ただ声一つ",
-      "artist": "ロクデナシ",
       "count": 13
     },
     {
@@ -889,6 +889,11 @@
       "count": 11
     },
     {
+      "title": "CHE.R.RY",
+      "artist": "YUI",
+      "count": 11
+    },
+    {
       "title": "HOME",
       "artist": "古川本舗",
       "count": 11
@@ -1051,11 +1056,6 @@
     {
       "title": "Ahoy!! 我ら宝鐘海賊団",
       "artist": "宝鐘マリン",
-      "count": 10
-    },
-    {
-      "title": "CHE.R.RY",
-      "artist": "YUI",
       "count": 10
     },
     {
@@ -2394,6 +2394,11 @@
       "count": 6
     },
     {
+      "title": "桜日和",
+      "artist": "星村麻衣",
+      "count": 6
+    },
+    {
       "title": "気まぐれロマンティック",
       "artist": "いきものがかり",
       "count": 6
@@ -2536,6 +2541,11 @@
     {
       "title": "Part of Your World",
       "artist": "Jodi Benson",
+      "count": 5
+    },
+    {
+      "title": "Petals",
+      "artist": "Orangestar",
       "count": 5
     },
     {
@@ -2754,6 +2764,11 @@
       "count": 5
     },
     {
+      "title": "メルト CPK! Remix",
+      "artist": "ryo (supercell)",
+      "count": 5
+    },
+    {
       "title": "メーベル",
       "artist": "バルーン",
       "count": 5
@@ -2871,11 +2886,6 @@
     {
       "title": "東京テディベア",
       "artist": "Neru",
-      "count": 5
-    },
-    {
-      "title": "桜日和",
-      "artist": "星村麻衣",
       "count": 5
     },
     {
@@ -3044,11 +3054,6 @@
       "count": 4
     },
     {
-      "title": "Petals",
-      "artist": "Orangestar",
-      "count": 4
-    },
-    {
       "title": "Ready Steady",
       "artist": "Giga",
       "count": 4
@@ -3191,6 +3196,11 @@
     {
       "title": "この夜を止めてよ",
       "artist": "JUJU",
+      "count": 4
+    },
+    {
+      "title": "さよならメモリーズ",
+      "artist": "ryo (supercell)",
       "count": 4
     },
     {
@@ -3394,11 +3404,6 @@
       "count": 4
     },
     {
-      "title": "メルト CPK! Remix",
-      "artist": "ryo (supercell)",
-      "count": 4
-    },
-    {
       "title": "メロメロイド",
       "artist": "かいりきベア",
       "count": 4
@@ -3579,6 +3584,11 @@
       "count": 4
     },
     {
+      "title": "春はゆく",
+      "artist": "Aimer",
+      "count": 4
+    },
+    {
       "title": "春を待つ",
       "artist": "Islet",
       "count": 4
@@ -3656,6 +3666,11 @@
     {
       "title": "色彩",
       "artist": "坂本真綾",
+      "count": 4
+    },
+    {
+      "title": "花の唄",
+      "artist": "Aimer",
       "count": 4
     },
     {
@@ -4014,11 +4029,6 @@
       "count": 3
     },
     {
-      "title": "さよならメモリーズ",
-      "artist": "ryo (supercell)",
-      "count": 3
-    },
-    {
       "title": "じぶんROCK",
       "artist": "ONE OK ROCK",
       "count": 3
@@ -4334,6 +4344,11 @@
       "count": 3
     },
     {
+      "title": "七転八起☆至上主義!",
+      "artist": "KOTOKO",
+      "count": 3
+    },
+    {
       "title": "三日月",
       "artist": "絢香",
       "count": 3
@@ -4539,11 +4554,6 @@
       "count": 3
     },
     {
-      "title": "春はゆく",
-      "artist": "Aimer",
-      "count": 3
-    },
-    {
       "title": "月に向かって撃て",
       "artist": "星街すいせい",
       "count": 3
@@ -4626,11 +4636,6 @@
     {
       "title": "脳裏上のクラッカー",
       "artist": "ずっと真夜中でいいのに。",
-      "count": 3
-    },
-    {
-      "title": "花の唄",
-      "artist": "Aimer",
       "count": 3
     },
     {
@@ -5576,11 +5581,6 @@
     {
       "title": "ヴィーナス",
       "artist": "女王蜂",
-      "count": 2
-    },
-    {
-      "title": "七転八起☆至上主義!",
-      "artist": "KOTOKO",
       "count": 2
     },
     {
