@@ -23,7 +23,7 @@ import requests
 
 from scripts.lib.comment_parser import parse_comment
 from scripts.lib.url_parser import _VIDEO_ID_RE
-from scripts.lib.normalizer import load_aliases, normalize, load_known_songs, fill_missing_artist
+from scripts.lib.normalizer import load_aliases, normalize, load_known_songs, fill_missing_artist, split_bare_slash
 from scripts.lib.data_store import (
     read_channel_data,
     write_channel_data,
@@ -127,11 +127,12 @@ def main():
     song_entries = []
     for s in songs:
         nr = normalize(s.title_raw, s.artist_raw, aliases)
-        artist = fill_missing_artist(nr.title, nr.artist, known)
+        title, artist = split_bare_slash(nr.title, nr.artist, known)   # 「あやふや/ロクデナシ」
+        artist = fill_missing_artist(title, artist, known)
         song_entries.append({
             "timestamp": s.timestamp,
             "seconds": s.seconds,
-            "title": nr.title,
+            "title": title,
             "titleRaw": s.title_raw,
             "artist": artist,
             "artistRaw": s.artist_raw,

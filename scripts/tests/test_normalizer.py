@@ -155,3 +155,18 @@ def test_official_parentheses_are_kept():
                  "娘々スペシャルサービスメドレー(特盛り)", "被害妄想携帯女子(笑)", "奏(かなで)",
                  "Poison (日本語版)", "Love (Forever)", "Hi (Silver)"]:
         assert t(keep) == keep, keep
+
+
+def test_feat_without_space_after_japanese():
+    al = {"songs": {}, "artists": {}}
+    assert normalize("ヤミタイガール", "れるりりfeat.GUMI", al).artist == "れるりり"
+    assert normalize("x", "Aimer", al).artist == "Aimer"            # 英字の途中は feat にしない
+    assert normalize("x", "Swiftfeat", al).artist == "Swiftfeat"
+
+
+def test_split_bare_slash_only_for_known_artist():
+    from scripts.lib.normalizer import split_bare_slash
+    known = {"花泡沫": "ロクデナシ"}
+    assert split_bare_slash("あやふや/ロクデナシ", "", known) == ("あやふや", "ロクデナシ")
+    assert split_bare_slash("1/6", "", known) == ("1/6", "")          # 曲名の / は切らない
+    assert split_bare_slash("あやふや/ロクデナシ", "誰か", known) == ("あやふや/ロクデナシ", "誰か")

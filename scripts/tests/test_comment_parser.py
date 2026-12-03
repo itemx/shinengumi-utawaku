@@ -334,3 +334,31 @@ class TestNotationFiltering:
         )
         assert songs is not None
         assert [s.title_raw for s in songs] == ["ヒカリヘ", "斜陽"]
+
+
+# YouTube の画面からコピーした、英訳付き・Markdown リンク付きのセトリ
+# （実例: 2026-12 の渉海よひら 歌枠。旧パーサでは 30 曲中 6 曲が落ち、/ で切り間違えた）
+BILINGUAL = """🎶セットリスト (Set List)🫧
+[0:06:48](https://www.youtube.com/watch?v=UTJcj4BylV8&t=408s)   01. あやふや/ロクデナシ (Rokudenashi / Ambiguous)
+[0:11:58](https://www.youtube.com/watch?v=UTJcj4BylV8&t=718s)   02. ロンリーユニバース / Aqu3ra feat.flower & 初音ミク (Lonely Universe / Aqu3ra feat. flower & Hatsune Miku)
+0:19:32~0:27:19   おしゃべり (Free Talk)🫧
+0:36:49   06. 螺旋 - Acoustic Ver. / 9Lana (RASEN - Acoustic Ver. / 9Lana)
+0:47:52   16. ヤミタイガール / れるりりfeat.GUMI (Yamitai Girl / rerulili feat.GUMI)
+1:01:14   09. Magia / Kalafina
+1:47:42   初めての恋が終わる時 / ryo (supercell)
+3:13:34   おしゃべり (Free Talk)🫧
+3:15:05   エンディング (ED)
+"""
+
+
+def test_bilingual_setlist_with_markdown_links():
+    songs = parse_comment(BILINGUAL)
+    got = [(s.timestamp, s.title_raw, s.artist_raw) for s in songs]
+    assert got == [
+        ("0:06:48", "あやふや/ロクデナシ", ""),          # 空白なしの / はここでは切らない
+        ("0:11:58", "ロンリーユニバース", "Aqu3ra feat.flower & 初音ミク"),
+        ("0:36:49", "螺旋 - Acoustic Ver.", "9Lana"),
+        ("0:47:52", "ヤミタイガール", "れるりりfeat.GUMI"),
+        ("1:01:14", "Magia", "Kalafina"),
+        ("1:47:42", "初めての恋が終わる時", "ryo (supercell)"),  # / の無い括弧は歌手名の一部
+    ]

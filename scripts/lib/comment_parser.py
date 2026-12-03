@@ -55,7 +55,24 @@ _SKIP_TITLES = {
     "オープニングトーク", "エンディングトーク", "MC",
     "はじまり", "始まり",
     "声入り", "開幕", "開演", "閉幕", "前説", "待機",
+    "おしゃべり", "フリートーク", "free talk", "Free Talk",
 }
+
+# 「おしゃべり (Free Talk)🫧」「エンディング (ED)」のように、配信標記に
+# 英訳の括弧や絵文字が付いていても標記と判定するため、比較前に落とす部分
+_MARKER_NOISE_RE = re.compile(r"\s*[(（][^()（）]*[)）]|[^\w\s]+", re.UNICODE)
+
+# YouTube の画面からコピーすると時間が Markdown のリンクになる:
+# "[0:06:48](https://www.youtube.com/watch?v=…&t=408s)" → "0:06:48"
+_MD_TIMESTAMP_LINK_RE = re.compile(r"\[(\d{1,2}:\d{2}(?::\d{2})?)\]\([^)\s]*\)")
+
+# 行末の英訳・ローマ字の括弧: "あやふや / ロクデナシ (Ambiguous / Rokudenashi)"。
+# 中身に " / " があり、日本語を含まないものだけ。中の / で曲名と歌手を切り間違えるうえ、
+# 行が長くなって雑談扱い（50 字超）されて曲ごと落ちていた。
+# "ryo (supercell)" のように / の無い括弧は歌手名の一部なので残す。
+_TRANSLATION_PAREN_RE = re.compile(
+    r"\s*[(（]([^()（）\u3040-\u30FF\u3400-\u9FFF]*\s[/／]\s[^()（）\u3040-\u30FF\u3400-\u9FFF]*)[)）]\s*$"
+)
 
 # 分割後若「歌手」其實是版本標註 (Piano Ver. 等)，應丟棄並視為標準版
 _VER_ANNOTATION_RE = re.compile(
@@ -79,8 +96,8 @@ def _is_likely_song(title: str, has_artist: bool = True) -> bool:
         has_artist: 是否有 artist 分隔符。無歌手時判定更嚴格。
     """
     stripped = title.strip()
-    # 完全符合跳過清單
-    if stripped in _SKIP_TITLES:
+    # 完全符合跳過清單（括弧の英訳や絵文字を落とした形でも見る）
+    if stripped in _SKIP_TITLES or _MARKER_NOISE_RE.sub("", stripped).strip() in _SKIP_TITLES:
         return False
     # 含雜談關鍵字
     if _TALK_PATTERNS.search(stripped):
@@ -215,6 +232,9 @@ def parse_comment(
     if not text:
         return None
 
+    # Markdown リンクになった時間をただの時間に戻す
+    text = _MD_TIMESTAMP_LINK_RE.sub(r"\1", text)
+
     # 移除 hashtag 行
     cleaned = _HASHTAG_LINE_RE.sub("", text)
 
@@ -245,6 +265,9 @@ def parse_comment(
 
         # 移除編號前綴 (01. 02. 等)
         rest = _NUMBERING_RE.sub("", rest).strip()
+
+        # 行末の英訳括弧を落としてから曲名と歌手を分ける
+        rest = _TRANSLATION_PAREN_RE.sub("", rest).strip()
 
         # 分離曲名與歌手
         title, artist = _split_title_artist(rest)

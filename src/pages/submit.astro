@@ -177,11 +177,16 @@ for (const [k, v] of Object.entries(titleArtists)) {
   </div>
 
   <script is:inline define:vars={{ GITHUB_REPO, channelNames, channelMap, songAliases, artistAliases, knownSongs }}>
+    // 既知の歌手（空白なしの / を分けるときに使う）
+    var KNOWN_ARTISTS = {};
+    Object.keys(knownSongs).forEach(function (k) { KNOWN_ARTISTS[knownSongs[k]] = true; });
+
     // --- Light normalizer (mirrors Python normalizer's most impactful rules) ---
     var QUOTE_OPEN = /^[「」『』""'']+/;
     var QUOTE_CLOSE = /[「」『』""'']+$/;
     var FEAT_PAREN_RE = /\s*[\(（]feat\.?\s+.+?[\)）]\s*$/i;
-    var FEAT_RE = /\s+feat\.?\s+.+$/i;
+    // 日本語や閉じ括弧の直後なら空白なしでも feat（normalizer.py の _FEAT_TAIL と同じ）
+    var FEAT_RE = /(?:\s+|(?<=[^\x00-\x28\x2A-\x7F]))(?:feat|ft)(?:\.\s*|\s+).+$/i;
 
     function normalizeText(text, isTitle) {
       // NFKC (fullwidth → halfwidth etc.)
@@ -211,6 +216,12 @@ for (const [k, v] of Object.entries(titleArtists)) {
       if (ct) title = ct;
       var ca = artistAliases[artist.toLowerCase()];
       if (ca) artist = ca;
+      // 「あやふや/ロクデナシ」: 空白なしの / は、右側が既知の歌手のときだけ分ける
+      // （"1/6" のような曲名を切らないため。normalizer.py の split_bare_slash と同じ）
+      if (!artist && /[\/／]/.test(title)) {
+        var m = title.match(/^(.+?)\s*[\/／]\s*([^\/／]+)$/);
+        if (m && KNOWN_ARTISTS[m[2].trim()]) { title = m[1].trim(); artist = m[2].trim(); }
+      }
       // Auto-fill missing artist from known_songs
       var autoFilled = false;
       if (!artist) {
@@ -275,7 +286,16 @@ for (const [k, v] of Object.entries(titleArtists)) {
     var NUMBERING_RE = /^\d{1,3}[\.\)](?!\d)\s*/;
     var PREFIX_RE = /^(?:アンコール|encore|EN)[：:\s]+\s*/i;
     var SEPARATORS = [" / ", " ／ ", " - ", " − ", " ー "];
-    var SKIP_TITLES = ["スタート","start","START","エンディング","ending","ENDING","雑談","トーク","休憩","配信開始","配信終了","開始","はじまり","始まり","オープニングトーク","エンディングトーク","MC"];
+    var SKIP_TITLES = ["スタート","start","START","エンディング","ending","ENDING","雑談","トーク","休憩","配信開始","配信終了","開始","はじまり","始まり","オープニングトーク","エンディングトーク","MC","オープニング","OP","ED","おしゃべり","フリートーク","Free Talk","free talk"];
+    // 「おしゃべり (Free Talk)🫧」「エンディング (ED)」も標記と判定する（括弧と絵文字を落として比べる）
+    function isMarker(t) {
+      return SKIP_TITLES.indexOf(t) >= 0 ||
+        SKIP_TITLES.indexOf(t.replace(/\s*[(（][^()（）]*[)）]|[^\p{L}\p{N}\s]+/gu, "").trim()) >= 0;
+    }
+    // YouTube の画面からコピーした "[0:06:48](https://…)" → "0:06:48"
+    var MD_TS_LINK_RE = /\[(\d{1,2}:\d{2}(?::\d{2})?)\]\([^)\s]*\)/g;
+    // 行末の英訳括弧 "(Ambiguous / Rokudenashi)"。中身に " / " があり日本語を含まないものだけ
+    var TRANSLATION_PAREN_RE = /\s*[(（]([^()（）\u3040-\u30FF\u3400-\u9FFF]*\s[\/／]\s[^()（）\u3040-\u30FF\u3400-\u9FFF]*)[)）]\s*$/;
 
     function tsToSec(ts) {
       var p = ts.split(":").map(Number);
@@ -303,7 +323,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
       return [text, ""];
     }
     function parseSetlist(text) {
-      var lines = text.split("\n"), songs = [];
+      var lines = text.replace(MD_TS_LINK_RE, "$1").split("\n"), songs = [];
       var rangeCount = 0, plainCount = 0;
       for (var i=0;i<lines.length;i++) {
         if (RANGE_TS_RE.test(lines[i])) rangeCount++;
@@ -318,8 +338,9 @@ for (const [k, v] of Object.entries(titleArtists)) {
         if (sec === 0) continue;
         var rest = m[2].replace(/[🎵🎶🎤🎸🎹🎼🎧♪♫★☆▶►]+/g, "").trim();
         rest = rest.replace(NUMBERING_RE, "").trim();
+        rest = rest.replace(TRANSLATION_PAREN_RE, "").trim();
         var ta = splitTA(rest);
-        if (!ta[0] || SKIP_TITLES.indexOf(ta[0]) >= 0) continue;
+        if (!ta[0] || isMarker(ta[0])) continue;
         songs.push({ timestamp: ts, seconds: sec, title: ta[0], artist: ta[1] });
       }
       return dedupeByTimestamp(songs);

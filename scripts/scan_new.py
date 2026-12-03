@@ -26,7 +26,7 @@ from dotenv import load_dotenv
 from scripts.lib.youtube_api import YouTubeClient
 from scripts.lib.comment_parser import parse_comment, pick_best_comment_with_owner
 from scripts.lib.title_parser import parse_cover_title, parse_original_song
-from scripts.lib.normalizer import load_aliases, normalize, load_known_songs, fill_missing_artist
+from scripts.lib.normalizer import load_aliases, normalize, load_known_songs, fill_missing_artist, split_bare_slash
 from scripts.lib.review_issue import create_review_issue
 from scripts.lib.data_store import (
     read_channel_data,
@@ -244,10 +244,11 @@ def main():
                     song_entries = []
                     for s in songs:
                         nr = normalize(s.title_raw, s.artist_raw, aliases)
-                        artist = fill_missing_artist(nr.title, nr.artist, known)
+                        title, artist = split_bare_slash(nr.title, nr.artist, known)   # 「あやふや/ロクデナシ」
+                        artist = fill_missing_artist(title, artist, known)
                         song_entries.append({
                             "timestamp": s.timestamp, "seconds": s.seconds,
-                            "title": nr.title, "titleRaw": s.title_raw,
+                            "title": title, "titleRaw": s.title_raw,
                             "artist": artist, "artistRaw": s.artist_raw,
                             "url": f"https://youtu.be/{vid_id}?t={s.seconds}",
                         })

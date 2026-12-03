@@ -84,9 +84,11 @@ _MEDIA_PREFIX_RE = re.compile(
 _PAREN_SPACING_RE = re.compile(r"([^\s(（])([(（])")
 
 # feat. 在曲名中的標記 (移到歌手欄或直接移除)
-_FEAT_IN_TITLE_RE = re.compile(
-    r"\s+(?:feat|ft)(?:\.\s*|\s+).+$", re.IGNORECASE,
-)
+# 日本語や閉じ括弧の直後なら空白なしでも feat とみなす
+# （"れるりりfeat.GUMI" "椎名もた（ぽわぽわP）feat. 鏡音リン"）。
+# 英字の直後は単語の一部かもしれないので空白を要求する
+_FEAT_TAIL = r"(?:\s+|(?<=[^\x00-\x28\x2A-\x7F]))(?:feat|ft)(?:\.\s*|\s+).+$"
+_FEAT_IN_TITLE_RE = re.compile(_FEAT_TAIL, re.IGNORECASE)
 
 # feat. 括號形式: (feat. かぴ), (feat. xxx)
 _FEAT_PAREN_RE = re.compile(
@@ -158,7 +160,7 @@ def _clean_text(text: str, is_title: bool = False) -> str:
     # 歌手欄清理
     if not is_title:
         # 先移除 feat. 及之後的內容 (Vocaloid 名等)
-        text = re.sub(r"\s+(?:feat|ft)(?:\.\s*|\s+).+$", "", text, flags=re.IGNORECASE)
+        text = re.sub(_FEAT_TAIL, "", text, flags=re.IGNORECASE)
         # 「キャラ(声優)」の括弧前に半角空白を入れる。曲庫は 52 種が空白あり、
         # 12 種が空白なしで、同じ人物が 2 つに割れていた（koyori(電ポルP) 等）。
         # 曲名側には掛けない —— 「我只在乎你(時の流れに身をまかせ)」のように
@@ -241,6 +243,23 @@ def load_known_songs(path: Path | str) -> dict[str, str]:
         for k, v in title_artists.items()
         if len(v) == 1
     }
+
+
+def split_bare_slash(
+    title: str, artist: str, known: dict[str, str]
+) -> tuple[str, str]:
+    """歌手が空で、曲名が「曲名/歌手」（スラッシュの前後に空白なし）になっているものを分ける。
+
+    "あやふや/ロクデナシ" のような書き方。区切りに空白が無いと、
+    "1/6" や "Weight of the World/壊レタ世界ノ歌" のような曲名と見分けられないので、
+    右側がデータベースに既にいる歌手のときだけ分ける。
+    """
+    if artist or not re.search(r"[/／]", title):
+        return title, artist
+    left, right = re.split(r"\s*[/／]\s*(?=[^/／]*$)", title, maxsplit=1)
+    if left.strip() and right.strip() in set(known.values()):
+        return left.strip(), right.strip()
+    return title, artist
 
 
 def fill_missing_artist(
