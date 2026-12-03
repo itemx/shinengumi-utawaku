@@ -2124,6 +2124,12 @@
     "durationSec": 244
   },
   {
+    "title": "Yes! 東京",
+    "artist": "EBiDAN",
+    "tags": ["idol", "j-pop"],
+    "durationSec": 221
+  },
+  {
     "title": "Yield",
     "artist": "Sound Horizon",
     "tags": ["doujin", "j-pop"],
@@ -2634,6 +2640,12 @@
     "durationSec": 212
   },
   {
+    "title": "あんずの花",
+    "artist": "すりぃ",
+    "tags": ["j-pop"],
+    "durationSec": 239
+  },
+  {
     "title": "あんなに一緒だったのに",
     "artist": "See-Saw",
     "tags": ["anime", "j-pop"],
@@ -2946,6 +2958,12 @@
     "durationSec": 256
   },
   {
+    "title": "しわあわせ",
+    "artist": "Vaundy",
+    "tags": ["j-pop"],
+    "durationSec": 278
+  },
+  {
     "title": "じぶんROCK",
     "artist": "ONE OK ROCK",
     "tags": ["j-pop"],
@@ -3250,6 +3268,12 @@
     "artist": "松本梨香",
     "tags": ["anime", "j-pop"],
     "durationSec": 252
+  },
+  {
+    "title": "めにしゅき♡ラッシュっしゅ!",
+    "artist": "カレンチャン (篠原侑),スティルインラブ (宮下早紀),フサイチパンドラ (佳原萌枝),アドマイヤグルーヴ (鈴木日菜),ラッキーライラック (中島由貴),ラヴズオンリーユー (久保田未夢),ステイゴールド (松田颯水)",
+    "tags": ["game", "anime", "idol", "j-pop"],
+    "durationSec": 238
   },
   {
     "title": "もうどうなってもいいや",
@@ -4720,6 +4744,12 @@
     "artist": "40mP",
     "tags": ["vocaloid"],
     "durationSec": 206
+  },
+  {
+    "title": "トレセン音頭",
+    "artist": "ナリタブライアン (衣川里佳)、マヤノトップガン (星谷美緒)、アドマイヤベガ (咲々木瞳)、イナリワン (井上遥乃)、サトノダイヤモンド (立花日菜)、キタサンブラック (矢野妃菜喜)、ヤエノムテキ (日原あゆみ)、サクラローレル (真野美月)、ナリタトップロード (中村カンナ)、サトノクラウン (鈴代紗弓)、シュヴァルグラン (夏吉ゆうこ)、ネオユニヴァース (白石晴香)、ヒシミラクル (春日さくら)",
+    "tags": ["game", "anime", "idol", "j-pop"],
+    "durationSec": 172
   },
   {
     "title": "トンデモワンダーズ",
