@@ -5,6 +5,7 @@ import VideoCard from "../components/VideoCard.astro";
 import CoverCard from "../components/CoverCard.astro";
 import StatsBar from "../components/StatsBar.astro";
 import { getChannels, getChannelData, getStats, getVideosByType, getMissingSetlists } from "../lib/data";
+import { translations } from "../lib/i18n";
 
 export function getStaticPaths() {
   const channels = getChannels();
@@ -22,6 +23,11 @@ const channels = getChannels();
 const config = channels.find((c) => c.channelId === channelId);
 
 const { streams, shorts, covers } = getVideosByType(data);
+// /ch/{id}.json の版。ページと同じ build のデータを取らせる
+// （GitHub Pages は 10 分キャッシュするので、版が無いと新しいページに古い JSON が当たり、
+//   新しく入った配信のセトリが「…」のまま出なかった）
+const dataVer = Date.now().toString(36);
+const staleMsg = { zh: translations.zh["channel.stale_data"], ja: translations.ja["channel.stale_data"] };
 const missing = getMissingSetlists(channelId);
 
 // 歌曲統計 (用於曲目 tab)
@@ -89,11 +95,12 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
 
   <!-- セトリと演唱紀錄は HTML に書かず、/ch/{id}.json を 1 回取って開いたときに描く。
        全部書くと 1 ページ 9 MB を超えていた（ほとんど閉じた <details> の中身） -->
-  <script is:inline define:vars={{ channelId }}>
+  <script is:inline define:vars={{ channelId, dataVer, staleMsg }}>
     (function () {
-      var dataP = fetch("/ch/" + channelId + ".json").then(function (r) { return r.json(); });
+      var dataP = fetch("/ch/" + channelId + ".json?v=" + dataVer).then(function (r) { return r.json(); });
       var byVideo = null, bySong = null;
 
+      function lang() { return (document.cookie.match(/vutalist-lang=(\w+)/) || [])[1] === "ja" ? "ja" : "zh"; }
       function esc(s) {
         return String(s).replace(/[&<>"]/g, function (c) {
           return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
@@ -121,7 +128,8 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
       function renderSetlist(j, box) {
         if (!byVideo) { byVideo = {}; j.v.forEach(function (v) { byVideo[v[0]] = v; }); }
         var v = byVideo[box.dataset.setlist];
-        if (!v) return;
+        // 見つからないのはデータが古いとき。「…」のまま止めずに理由を出す
+        if (!v) { box.innerHTML = '<span class="text-xs text-text-muted">' + esc(staleMsg[lang()] || staleMsg.zh) + "</span>"; return; }
         box.innerHTML = v[3].map(function (s) {
           return '<div class="flex items-center gap-2 text-sm">'
             + '<span class="w-14 text-text-muted text-xs shrink-0 text-right">' + esc(s[0]) + "</span>"

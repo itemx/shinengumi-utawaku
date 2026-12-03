@@ -57,6 +57,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     "stats.top_artists": "Top 歌手",
     // Missing
     "missing.desc": "以下歌枠尚未有 timestamp 歌單，需要手動補充。",
+    "channel.stale_data": "資料正在更新，請稍後重新整理頁面。",
     "missing.label": "待補",
     // Submit page
     "submit.page_title": "投稿 | SEG-V UtaList",
@@ -195,6 +196,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     "stats.top_songs": "Top 楽曲",
     "stats.top_artists": "Top アーティスト",
     "missing.desc": "以下の歌枠にはまだタイムスタンプセトリがありません。手動で追加が必要です。",
+    "channel.stale_data": "データを更新中です。しばらくしてからページを再読み込みしてください。",
     "missing.label": "未登録",
     "submit.page_title": "投稿 | SEG-V UtaList",
     "submit.title": "投稿",
