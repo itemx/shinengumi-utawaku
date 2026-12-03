@@ -3102,6 +3102,12 @@
     "durationSec": 258
   },
   {
+    "title": "どうにかなっちゃいそう!",
+    "artist": "NOMELON NOLEMON",
+    "tags": ["j-pop"],
+    "durationSec": 155
+  },
+  {
     "title": "どきどきキュン!で大暴走♡",
     "artist": "いずれ菖蒲か杜若",
     "tags": ["original", "j-pop"],
@@ -6168,6 +6174,12 @@
     "durationSec": 191
   },
   {
+    "title": "一二三",
+    "artist": "Penthouse",
+    "tags": ["j-pop"],
+    "durationSec": 215
+  },
+  {
     "title": "一体いつから",
     "artist": "月村手毬",
     "tags": ["game", "idol", "j-pop"],
@@ -6352,6 +6364,12 @@
     "artist": "キタニタツヤ",
     "tags": ["j-pop"],
     "durationSec": 240
+  },
+  {
+    "title": "今はいいんだよ。",
+    "artist": "MIMI",
+    "tags": ["vocaloid"],
+    "durationSec": 147
   },
   {
     "title": "会いたくて",
