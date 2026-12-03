@@ -137,7 +137,21 @@ Codex 可從目前進度（Alchemy 之後那批已完成，下一首 `Booo!` 之
    投稿頻道名（`音戯箱`）、主唱名義（`ぬー`）、同名異曲（`いのちの歌`）。
    這些將來可能配到別的曲目。
 
-這兩種只改 `data/songs/*` 的資料，**不建規則**。commit message 註明原因。
+這兩種**不要放進 `artists`**，改用 `song_artists`（2026-12-03 起）：
+
+```json
+"song_artists": {
+  "月光食堂":       { "古川本舗": "ぬー (古川本舗)" },
+  "マーメイドシアター": { "Royal Scandal": "奏音69" }
+}
+```
+
+曲名（正規化後）和歌手**兩者都符合**才換，其他曲目不受影響。
+`scripts/tests/test_aliases.py` 會檢查別名側的寫法在該曲名下已經沒有殘留的資料。
+資料本身（`data/songs/*`）一樣要改，commit message 註明原因。
+
+同名但歌手完全不同的曲，`scripts/find_duplicates.py` 會以「同名・別歌手」列出；
+確認是不同的歌就加進 `data/not_duplicates.json`，之後不再出現。
 
 **可以**加 alias 的情況：純粹的表記差異 —— 大小寫（`YURIKA→YURiKA`）、
 錯字（`sasakura→sasakure.UK`）、空白與括號（`TOKOTOKO(西沢さんP)→西沢さんP`）、

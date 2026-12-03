@@ -52,6 +52,18 @@ def test_artist_alias_does_not_hijack_live_artist():
     assert not offenders, "この alias は既存曲を巻き込む:\n  " + "\n  ".join(offenders)
 
 
+def test_song_artist_alias_variant_is_gone_from_data():
+    """曲ごとの歌手 alias の「別表記」が、その曲名でまだ残っていてはいけない（移し忘れ）。"""
+    aliases, _, artists_by_title = _load()
+    offenders = [
+        f"{title} / {variant!r} → {canonical!r}"
+        for title, table in aliases.get("song_artists", {}).items()
+        for variant, canonical in table.items()
+        if variant != canonical and variant in artists_by_title.get(title, set())
+    ]
+    assert not offenders, "まだ別表記のまま残っている行がある:\n  " + "\n  ".join(offenders)
+
+
 def test_song_alias_does_not_hijack_live_title():
     """別名として登録した曲名が、まだその曲名で残っていてはいけない。"""
     aliases, _, artists_by_title = _load()

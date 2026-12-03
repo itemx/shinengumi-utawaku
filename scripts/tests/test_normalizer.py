@@ -170,3 +170,10 @@ def test_split_bare_slash_only_for_known_artist():
     assert split_bare_slash("あやふや/ロクデナシ", "", known) == ("あやふや", "ロクデナシ")
     assert split_bare_slash("1/6", "", known) == ("1/6", "")          # 曲名の / は切らない
     assert split_bare_slash("あやふや/ロクデナシ", "誰か", known) == ("あやふや/ロクデナシ", "誰か")
+
+
+def test_song_artist_alias_only_touches_that_song():
+    al = {"songs": {}, "artists": {},
+          "song_artists": {"マーメイドシアター": {"royal scandal": "奏音69"}}}
+    assert normalize("マーメイドシアター", "Royal Scandal", al).artist == "奏音69"
+    assert normalize("REVOLVER", "Royal Scandal", al).artist == "Royal Scandal"   # 他の曲はそのまま

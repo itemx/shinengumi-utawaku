@@ -117,6 +117,16 @@ def load_aliases(path: Path | str) -> dict[str, dict[str, str]]:
                 # 例: 「黛冬優子(幸村恵理)」は掃除で「黛冬優子 (幸村恵理)」になり、書いたままの alias に当たらなかった
                 cleaned = _clean_text(alias, is_title=(category == "songs")).lower()
                 result[category].setdefault(cleaned, canonical)
+
+    # 曲ごとの歌手 alias: {曲名: {別表記の歌手: 正規の歌手}}。
+    # 「Royal Scandal → 奏音69」のように、その歌手名を丸ごと置き換えると
+    # 他の曲まで巻き込む場合に使う。曲名も歌手も一致したときだけ置き換える
+    result["song_artists"] = {}
+    for title, table in raw.get("song_artists", {}).items():
+        inner = result["song_artists"].setdefault(title.lower(), {})
+        for variant, canonical in table.items():
+            inner[variant.lower()] = canonical
+            inner.setdefault(_clean_text(variant).lower(), canonical)
     return result
 
 
@@ -203,6 +213,12 @@ def normalize(
     canonical_artist = artists_lookup.get(artist.lower())
     if canonical_artist:
         artist = canonical_artist
+        artist_matched = True
+
+    # 查表: その曲だけの歌手 alias（曲名は alias 適用後の正規形で引く）
+    per_song = aliases.get("song_artists", {}).get(title.lower(), {})
+    if artist.lower() in per_song:
+        artist = per_song[artist.lower()]
         artist_matched = True
 
     return NormalizeResult(
