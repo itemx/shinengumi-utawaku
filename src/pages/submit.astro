@@ -339,9 +339,10 @@ for (const [k, v] of Object.entries(titleArtists)) {
         var rest = m[2].replace(/[🎵🎶🎤🎸🎹🎼🎧♪♫★☆▶►]+/g, "").trim();
         rest = rest.replace(NUMBERING_RE, "").trim();
         rest = rest.replace(TRANSLATION_PAREN_RE, "").trim();
+        // 「歌練習 (Practice) VAMPY」: 練習でも一曲通して歌うことがあるので、前置きだけ落とす
+        rest = rest.replace(/^歌練習\s*(?:[(（]Practice[)）])?\s*/i, "").trim();
         var ta = splitTA(rest);
         if (!ta[0] || isMarker(ta[0])) continue;
-        if (/歌練習|\(Practice\)/.test(rest)) continue;   // 歌の練習は本番の演唱ではない
         songs.push({ timestamp: ts, seconds: sec, title: ta[0], artist: ta[1] });
       }
       return dedupeByTimestamp(songs);

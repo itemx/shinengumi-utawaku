@@ -62,6 +62,10 @@ _SKIP_TITLES = {
 # 英訳の括弧や絵文字が付いていても標記と判定するため、比較前に落とす部分
 _MARKER_NOISE_RE = re.compile(r"\s*[(（][^()（）]*[)）]|[^\w\s]+", re.UNICODE)
 
+# 「歌練習 (Practice) VAMPY / HIMEHINA」: 練習と書かれていても一曲通して歌っていることがある
+# （2026-12 の渉海よひら 歌枠で確認）ので、曲としては残して前置きだけ落とす
+_PRACTICE_PREFIX_RE = re.compile(r"^歌練習\s*(?:[(（]Practice[)）])?\s*", re.IGNORECASE)
+
 # YouTube の画面からコピーすると時間が Markdown のリンクになる:
 # "[0:06:48](https://www.youtube.com/watch?v=…&t=408s)" → "0:06:48"
 _MD_TIMESTAMP_LINK_RE = re.compile(r"\[(\d{1,2}:\d{2}(?::\d{2})?)\]\([^)\s]*\)")
@@ -84,9 +88,7 @@ _VER_ANNOTATION_RE = re.compile(
 
 # 雜談 timestamp 特徵 (含「話」「の件」等)
 _TALK_PATTERNS = re.compile(
-    r"(?:の話$|の件|トーク|について|という話|タンク|変更|買おう|休みたい|リアクション|募集|告知|発表|思い出$|ミス|"
-    # 歌の練習は本番の演唱ではないので載せない: "歌練習 (Practice) VAMPY / HIMEHINA"
-    r"歌練習|\(Practice\))",
+    r"(?:の話$|の件|トーク|について|という話|タンク|変更|買おう|休みたい|リアクション|募集|告知|発表|思い出$|ミス)",
 )
 
 
@@ -270,6 +272,7 @@ def parse_comment(
 
         # 行末の英訳括弧を落としてから曲名と歌手を分ける
         rest = _TRANSLATION_PAREN_RE.sub("", rest).strip()
+        rest = _PRACTICE_PREFIX_RE.sub("", rest).strip()
 
         # 分離曲名與歌手
         title, artist = _split_title_artist(rest)

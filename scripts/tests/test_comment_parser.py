@@ -364,6 +364,8 @@ def test_bilingual_setlist_with_markdown_links():
     ]
 
 
-def test_practice_line_is_not_a_song():
+def test_practice_prefix_is_dropped_but_song_kept():
+    # 練習と書かれていても通して歌っていれば演唱として残す
     text = BILINGUAL + "2:38:13   歌練習 (Practice) VAMPY / HIMEHINA\n"
-    assert not any("VAMPY" in s.title_raw for s in parse_comment(text))
+    s = parse_comment(text)[-1]
+    assert (s.title_raw, s.artist_raw) == ("VAMPY", "HIMEHINA")
