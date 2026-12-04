@@ -19,13 +19,13 @@
       "count": 38
     },
     {
-      "title": "グリグリメガネと月光蟲",
-      "artist": "古川本舗",
-      "count": 35
-    },
-    {
       "title": "月光食堂",
       "artist": "ぬー (古川本舗)",
+      "count": 36
+    },
+    {
+      "title": "グリグリメガネと月光蟲",
+      "artist": "古川本舗",
       "count": 35
     },
     {
@@ -54,6 +54,16 @@
       "count": 30
     },
     {
+      "title": "ロンリーユニバース",
+      "artist": "Aqu3ra",
+      "count": 29
+    },
+    {
+      "title": "Across the world !!",
+      "artist": "深淵組",
+      "count": 28
+    },
+    {
       "title": "Departures ~あなたにおくるアイの歌~",
       "artist": "EGOIST",
       "count": 28
@@ -64,19 +74,9 @@
       "count": 28
     },
     {
-      "title": "ロンリーユニバース",
-      "artist": "Aqu3ra",
-      "count": 28
-    },
-    {
       "title": "少女S",
       "artist": "SCANDAL",
       "count": 28
-    },
-    {
-      "title": "Across the world !!",
-      "artist": "深淵組",
-      "count": 27
     },
     {
       "title": "アルジャーノン",
@@ -229,6 +229,11 @@
       "count": 20
     },
     {
+      "title": "カラフル",
+      "artist": "ClariS",
+      "count": 20
+    },
+    {
       "title": "ハロ/ハワユ",
       "artist": "ナノウ",
       "count": 20
@@ -251,11 +256,6 @@
     {
       "title": "ぶっ飛びな!しとら流炒飯☆",
       "artist": "涼風しとら",
-      "count": 19
-    },
-    {
-      "title": "カラフル",
-      "artist": "ClariS",
       "count": 19
     },
     {
@@ -294,6 +294,11 @@
       "count": 19
     },
     {
+      "title": "花の塔",
+      "artist": "さユり",
+      "count": 19
+    },
+    {
       "title": "Cry Baby",
       "artist": "Official髭男dism",
       "count": 18
@@ -316,6 +321,11 @@
     {
       "title": "からくりピエロ",
       "artist": "40mP",
+      "count": 18
+    },
+    {
+      "title": "アクアテラリウム",
+      "artist": "やなぎなぎ",
       "count": 18
     },
     {
@@ -349,11 +359,6 @@
       "count": 18
     },
     {
-      "title": "花の塔",
-      "artist": "さユり",
-      "count": 18
-    },
-    {
       "title": "花泡沫",
       "artist": "ロクデナシ",
       "count": 18
@@ -376,11 +381,6 @@
     {
       "title": "The Everlasting Guilty Crown",
       "artist": "EGOIST",
-      "count": 17
-    },
-    {
-      "title": "アクアテラリウム",
-      "artist": "やなぎなぎ",
       "count": 17
     },
     {
@@ -419,6 +419,11 @@
       "count": 16
     },
     {
+      "title": "ネクロネイディア",
+      "artist": "渉海よひら",
+      "count": 16
+    },
+    {
       "title": "往け",
       "artist": "LiSA",
       "count": 16
@@ -439,12 +444,22 @@
       "count": 16
     },
     {
+      "title": "死にゆく季節のきみへ",
+      "artist": "麻枝准×やなぎなぎ",
+      "count": 16
+    },
+    {
       "title": "破滅の純情",
       "artist": "ワルキューレ",
       "count": 16
     },
     {
       "title": "祝福",
+      "artist": "YOASOBI",
+      "count": 16
+    },
+    {
+      "title": "群青",
       "artist": "YOASOBI",
       "count": 16
     },
@@ -484,11 +499,6 @@
       "count": 15
     },
     {
-      "title": "ネクロネイディア",
-      "artist": "渉海よひら",
-      "count": 15
-    },
-    {
       "title": "ノーチラス",
       "artist": "ヨルシカ",
       "count": 15
@@ -524,18 +534,8 @@
       "count": 15
     },
     {
-      "title": "死にゆく季節のきみへ",
-      "artist": "麻枝准×やなぎなぎ",
-      "count": 15
-    },
-    {
       "title": "私は最強",
       "artist": "Ado",
-      "count": 15
-    },
-    {
-      "title": "群青",
-      "artist": "YOASOBI",
       "count": 15
     },
     {
@@ -591,6 +591,11 @@
     {
       "title": "パレード",
       "artist": "ヨルシカ",
+      "count": 14
+    },
+    {
+      "title": "奏(かなで)",
+      "artist": "スキマスイッチ",
       "count": 14
     },
     {
@@ -706,11 +711,6 @@
     {
       "title": "夜に駆ける",
       "artist": "YOASOBI",
-      "count": 13
-    },
-    {
-      "title": "奏(かなで)",
-      "artist": "スキマスイッチ",
       "count": 13
     },
     {
@@ -1394,6 +1394,11 @@
       "count": 9
     },
     {
+      "title": "海色",
+      "artist": "AKINO from bless4",
+      "count": 9
+    },
+    {
       "title": "爆ぜて咲く",
       "artist": "トゲナシトゲアリ",
       "count": 9
@@ -1659,11 +1664,6 @@
       "count": 8
     },
     {
-      "title": "海色",
-      "artist": "AKINO from bless4",
-      "count": 8
-    },
-    {
       "title": "灼熱にて純情(wii-wii-woo)",
       "artist": "星街すいせい",
       "count": 8
@@ -1799,6 +1799,11 @@
       "count": 7
     },
     {
+      "title": "over and over",
+      "artist": "やなぎなぎ",
+      "count": 7
+    },
+    {
       "title": "say my nameの片想い",
       "artist": "LiSA",
       "count": 7
@@ -1931,6 +1936,11 @@
     {
       "title": "垂直落下",
       "artist": "傘村トータ",
+      "count": 7
+    },
+    {
+      "title": "奈落の花",
+      "artist": "島みやえい子",
       "count": 7
     },
     {
@@ -2119,13 +2129,13 @@
       "count": 6
     },
     {
-      "title": "irony",
-      "artist": "ClariS",
+      "title": "Weight of the World / 壊レタ世界ノ歌",
+      "artist": "河野万里奈",
       "count": 6
     },
     {
-      "title": "over and over",
-      "artist": "やなぎなぎ",
+      "title": "irony",
+      "artist": "ClariS",
       "count": 6
     },
     {
@@ -2329,11 +2339,6 @@
       "count": 6
     },
     {
-      "title": "奈落の花",
-      "artist": "島みやえい子",
-      "count": 6
-    },
-    {
       "title": "季節は次々死んでいく",
       "artist": "amazarashi",
       "count": 6
@@ -2421,6 +2426,11 @@
     {
       "title": "百花繚乱",
       "artist": "幾田りら",
+      "count": 6
+    },
+    {
+      "title": "私は、わたしの事が好き。",
+      "artist": "HoneyWorks",
       "count": 6
     },
     {
@@ -2589,11 +2599,6 @@
       "count": 5
     },
     {
-      "title": "Weight of the World / 壊レタ世界ノ歌",
-      "artist": "河野万里奈",
-      "count": 5
-    },
-    {
       "title": "disillusion",
       "artist": "タイナカサチ",
       "count": 5
@@ -2651,6 +2656,11 @@
     {
       "title": "イエスタデイ",
       "artist": "Official髭男dism",
+      "count": 5
+    },
+    {
+      "title": "エクストラ・マジック・アワー",
+      "artist": "AKINO with bless4",
       "count": 5
     },
     {
@@ -2741,6 +2751,11 @@
     {
       "title": "パラサイト",
       "artist": "DECO*27",
+      "count": 5
+    },
+    {
+      "title": "ヒトリゴト",
+      "artist": "ClariS",
       "count": 5
     },
     {
@@ -2929,8 +2944,8 @@
       "count": 5
     },
     {
-      "title": "私は、わたしの事が好き。",
-      "artist": "HoneyWorks",
+      "title": "瞬間、シンフォニー。",
+      "artist": "40mP",
       "count": 5
     },
     {
@@ -3054,6 +3069,11 @@
       "count": 4
     },
     {
+      "title": "OnyXXX",
+      "artist": "Black onyX",
+      "count": 4
+    },
+    {
       "title": "Ready Steady",
       "artist": "Giga",
       "count": 4
@@ -3126,6 +3146,11 @@
     {
       "title": "letter song",
       "artist": "doriko",
+      "count": 4
+    },
+    {
+      "title": "magnet —recall—",
+      "artist": "流星P",
       "count": 4
     },
     {
@@ -3244,11 +3269,6 @@
       "count": 4
     },
     {
-      "title": "エクストラ・マジック・アワー",
-      "artist": "AKINO with bless4",
-      "count": 4
-    },
-    {
       "title": "エンヴィーベイビー",
       "artist": "Kanaria",
       "count": 4
@@ -3341,11 +3361,6 @@
     {
       "title": "ヒカリヘ",
       "artist": "miwa",
-      "count": 4
-    },
-    {
-      "title": "ヒトリゴト",
-      "artist": "ClariS",
       "count": 4
     },
     {
@@ -3524,8 +3539,18 @@
       "count": 4
     },
     {
+      "title": "夢をみる島",
+      "artist": "yuigot",
+      "count": 4
+    },
+    {
       "title": "夢花火",
       "artist": "まふまふ",
+      "count": 4
+    },
+    {
+      "title": "天国",
+      "artist": "ひらぎ",
       "count": 4
     },
     {
@@ -3639,11 +3664,6 @@
       "count": 4
     },
     {
-      "title": "瞬間、シンフォニー。",
-      "artist": "40mP",
-      "count": 4
-    },
-    {
       "title": "瞬間ハートビート",
       "artist": "ReGLOSS",
       "count": 4
@@ -3681,6 +3701,11 @@
     {
       "title": "花瓶に触れた",
       "artist": "バルーン",
+      "count": 4
+    },
+    {
+      "title": "蝶々結び",
+      "artist": "Aimer",
       "count": 4
     },
     {
@@ -3864,11 +3889,6 @@
       "count": 3
     },
     {
-      "title": "OnyXXX",
-      "artist": "Black onyX",
-      "count": 3
-    },
-    {
       "title": "Phantom Minds",
       "artist": "水樹奈々",
       "count": 3
@@ -3966,11 +3986,6 @@
     {
       "title": "kiss",
       "artist": "みきーの (みきとP×keeno)",
-      "count": 3
-    },
-    {
-      "title": "magnet —recall—",
-      "artist": "流星P",
       "count": 3
     },
     {
@@ -4479,11 +4494,6 @@
       "count": 3
     },
     {
-      "title": "夢をみる島",
-      "artist": "yuigot",
-      "count": 3
-    },
-    {
       "title": "夢灯籠",
       "artist": "RADWIMPS",
       "count": 3
@@ -4491,11 +4501,6 @@
     {
       "title": "天体観測",
       "artist": "BUMP OF CHICKEN",
-      "count": 3
-    },
-    {
-      "title": "天国",
-      "artist": "ひらぎ",
       "count": 3
     },
     {
@@ -4556,6 +4561,11 @@
     {
       "title": "月に向かって撃て",
       "artist": "星街すいせい",
+      "count": 3
+    },
+    {
+      "title": "月光",
+      "artist": "鬼束ちひろ",
       "count": 3
     },
     {
@@ -4641,11 +4651,6 @@
     {
       "title": "脳裏上のクラッカー",
       "artist": "ずっと真夜中でいいのに。",
-      "count": 3
-    },
-    {
-      "title": "蝶々結び",
-      "artist": "Aimer",
       "count": 3
     },
     {
@@ -5776,11 +5781,6 @@
     {
       "title": "月亮代表我的心",
       "artist": "鄧麗君 (テレサ・テン)",
-      "count": 2
-    },
-    {
-      "title": "月光",
-      "artist": "鬼束ちひろ",
       "count": 2
     },
     {
