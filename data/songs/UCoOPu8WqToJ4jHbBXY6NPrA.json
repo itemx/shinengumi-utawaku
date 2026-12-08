@@ -1,7 +1,7 @@
 {
   "channelId": "UCoOPu8WqToJ4jHbBXY6NPrA",
   "channelName": "Yohira ch. 渉海よひら",
-  "lastFetched": "2026-12-06T01:09:12.407140+00:00",
+  "lastFetched": "2026-12-08T01:28:21.472243+00:00",
   "videos": [
     {
       "videoId": "219A9mHxvkw",
@@ -11586,7 +11586,8 @@
         }
       ],
       "sourceCommentId": "issue#51",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "sNY7vClSat0",
@@ -11919,7 +11920,8 @@
         }
       ],
       "sourceCommentId": "issue#52",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "s4gdSfwuVmU",
@@ -12786,7 +12788,8 @@
         }
       ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "CZZ9waIg2HE",
@@ -13273,7 +13276,8 @@
         }
       ],
       "sourceCommentId": "issue#58",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "ocGIIKPngTs",
@@ -13543,7 +13547,8 @@
         }
       ],
       "sourceCommentId": "issue#59",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "Rjkz4r_ktD0",
@@ -13876,7 +13881,8 @@
         }
       ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "hcasfCAw8P4",
@@ -14318,7 +14324,8 @@
         }
       ],
       "sourceCommentId": "issue#62",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "5NIwhlvOf2I",
@@ -14869,7 +14876,8 @@
         }
       ],
       "sourceCommentId": "issue#66",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "zMZ217rI7rE",
@@ -15443,7 +15451,8 @@
         }
       ],
       "sourceCommentId": "issue#72",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "P--gtuJAx90",
@@ -15659,7 +15668,8 @@
         }
       ],
       "sourceCommentId": "issue#73",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "PmvpsT5bZek",
@@ -15927,7 +15937,8 @@
         }
       ],
       "sourceCommentId": "issue#75",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "LHM0xpBf3DY",
@@ -16152,7 +16163,8 @@
         }
       ],
       "sourceCommentId": "issue#77",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "AvaNWYZSmSU",
@@ -16403,7 +16415,8 @@
         }
       ],
       "sourceCommentId": "issue#79",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "Bgjav_W7jQ4",
@@ -27352,6 +27365,267 @@
         }
       ],
       "sourceCommentId": "issue#188",
+      "type": "stream"
+    },
+    {
+      "videoId": "imcVapRl01Y",
+      "title": "ネクロネイディア",
+      "publishedAt": "2026-12-06T14:36:06Z",
+      "songs": [
+        {
+          "timestamp": "0:07:33",
+          "seconds": 453,
+          "title": "L.L.L",
+          "titleRaw": "L.L.L",
+          "artist": "MYTH & ROID",
+          "artistRaw": "MYTH & ROID",
+          "url": "https://youtu.be/imcVapRl01Y?t=453"
+        },
+        {
+          "timestamp": "0:16:02",
+          "seconds": 962,
+          "title": "一二三",
+          "titleRaw": "一二三",
+          "artist": "Penthouse",
+          "artistRaw": "Penthouse",
+          "url": "https://youtu.be/imcVapRl01Y?t=962"
+        },
+        {
+          "timestamp": "0:33:00",
+          "seconds": 1980,
+          "title": "ROCK-mode'18",
+          "titleRaw": "ROCK-mode'18",
+          "artist": "LiSA",
+          "artistRaw": "LiSA",
+          "url": "https://youtu.be/imcVapRl01Y?t=1980"
+        },
+        {
+          "timestamp": "0:37:59",
+          "seconds": 2279,
+          "title": "ADAMAS",
+          "titleRaw": "ADAMAS",
+          "artist": "LiSA",
+          "artistRaw": "LiSA",
+          "url": "https://youtu.be/imcVapRl01Y?t=2279"
+        },
+        {
+          "timestamp": "0:41:55",
+          "seconds": 2515,
+          "title": "Rally Go Round",
+          "titleRaw": "Rally Go Round",
+          "artist": "LiSA",
+          "artistRaw": "LiSA",
+          "url": "https://youtu.be/imcVapRl01Y?t=2515"
+        },
+        {
+          "timestamp": "0:47:08",
+          "seconds": 2828,
+          "title": "This game",
+          "titleRaw": "This game",
+          "artist": "鈴木このみ",
+          "artistRaw": "鈴木このみ",
+          "url": "https://youtu.be/imcVapRl01Y?t=2828"
+        },
+        {
+          "timestamp": "0:52:12",
+          "seconds": 3132,
+          "title": "AXIA ~ダイスキでダイキライ~",
+          "titleRaw": "AXIA～ダイスキでダイキライ～",
+          "artist": "ワルキューレ",
+          "artistRaw": "ワルキューレ",
+          "url": "https://youtu.be/imcVapRl01Y?t=3132"
+        },
+        {
+          "timestamp": "0:57:53",
+          "seconds": 3473,
+          "title": "創傷イノセンス",
+          "titleRaw": "創傷イノセンス",
+          "artist": "内田真礼",
+          "artistRaw": "内田真礼",
+          "url": "https://youtu.be/imcVapRl01Y?t=3473"
+        },
+        {
+          "timestamp": "1:13:53",
+          "seconds": 4433,
+          "title": "My Dearest",
+          "titleRaw": "My Dearest",
+          "artist": "ryo (supercell)",
+          "artistRaw": "supercell",
+          "url": "https://youtu.be/imcVapRl01Y?t=4433"
+        },
+        {
+          "timestamp": "1:19:40",
+          "seconds": 4780,
+          "title": "侵蝕",
+          "titleRaw": "侵蝕",
+          "artist": "niki",
+          "artistRaw": "niki feat.星界",
+          "url": "https://youtu.be/imcVapRl01Y?t=4780"
+        },
+        {
+          "timestamp": "1:22:36",
+          "seconds": 4956,
+          "title": "アンノウン・マザーグース",
+          "titleRaw": "アンノウン・マザーグース",
+          "artist": "wowaka",
+          "artistRaw": "wowaka feat. 初音ミク",
+          "url": "https://youtu.be/imcVapRl01Y?t=4956"
+        },
+        {
+          "timestamp": "1:27:26",
+          "seconds": 5246,
+          "title": "Rising Hope",
+          "titleRaw": "Rising Hope",
+          "artist": "LiSA",
+          "artistRaw": "LiSA",
+          "url": "https://youtu.be/imcVapRl01Y?t=5246"
+        },
+        {
+          "timestamp": "1:32:29",
+          "seconds": 5549,
+          "title": "VAMPY",
+          "titleRaw": "VAMPY",
+          "artist": "HIMEHINA",
+          "artistRaw": "HIMEHINA",
+          "url": "https://youtu.be/imcVapRl01Y?t=5549"
+        },
+        {
+          "timestamp": "1:37:24",
+          "seconds": 5844,
+          "title": "only my railgun",
+          "titleRaw": "only my railgun",
+          "artist": "fripSide",
+          "artistRaw": "fripSide",
+          "url": "https://youtu.be/imcVapRl01Y?t=5844"
+        },
+        {
+          "timestamp": "1:58:34",
+          "seconds": 7114,
+          "title": "ヒーロー",
+          "titleRaw": "ヒーロー",
+          "artist": "ryo (supercell)",
+          "artistRaw": "supercell",
+          "url": "https://youtu.be/imcVapRl01Y?t=7114"
+        },
+        {
+          "timestamp": "2:03:46",
+          "seconds": 7426,
+          "title": "地球最後の告白を",
+          "titleRaw": "地球最後の告白を",
+          "artist": "kemu",
+          "artistRaw": "kemu feat.GUMI",
+          "url": "https://youtu.be/imcVapRl01Y?t=7426"
+        },
+        {
+          "timestamp": "2:09:40",
+          "seconds": 7780,
+          "title": "命のユースティティア",
+          "titleRaw": "命のユースティティア",
+          "artist": "Neru",
+          "artistRaw": "Neru feat. 鏡音レン",
+          "url": "https://youtu.be/imcVapRl01Y?t=7780"
+        },
+        {
+          "timestamp": "2:14:50",
+          "seconds": 8090,
+          "title": "ANIMA",
+          "titleRaw": "ANIMA",
+          "artist": "ReoNa",
+          "artistRaw": "ReoNa",
+          "url": "https://youtu.be/imcVapRl01Y?t=8090"
+        },
+        {
+          "timestamp": "2:19:34",
+          "seconds": 8374,
+          "title": "さよならメモリーズ",
+          "titleRaw": "さよならメモリーズ",
+          "artist": "ryo (supercell)",
+          "artistRaw": "supercell",
+          "url": "https://youtu.be/imcVapRl01Y?t=8374"
+        },
+        {
+          "timestamp": "2:26:22",
+          "seconds": 8782,
+          "title": "あの夢をなぞって",
+          "titleRaw": "あの夢をなぞって",
+          "artist": "YOASOBI",
+          "artistRaw": "YOASOBI",
+          "url": "https://youtu.be/imcVapRl01Y?t=8782"
+        },
+        {
+          "timestamp": "2:44:57",
+          "seconds": 9897,
+          "title": "W-B-X ~W-Boiled Extreme~",
+          "titleRaw": "W-B-X ～W-Boiled Extreme～",
+          "artist": "Big Gadgets",
+          "artistRaw": "Big Gadgets feat.上木彩矢 wTAKUYA",
+          "url": "https://youtu.be/imcVapRl01Y?t=9897"
+        },
+        {
+          "timestamp": "2:48:57",
+          "seconds": 10137,
+          "title": "DANZEN!ふたりはプリキュア",
+          "titleRaw": "DANZEN！ふたりはプリキュア",
+          "artist": "五條真由美",
+          "artistRaw": "五條真由美",
+          "url": "https://youtu.be/imcVapRl01Y?t=10137"
+        },
+        {
+          "timestamp": "2:54:10",
+          "seconds": 10450,
+          "title": "特捜戦隊デカレンジャー",
+          "titleRaw": "特捜戦隊デカレンジャー",
+          "artist": "サイキックラバー",
+          "artistRaw": "サイキックラバー",
+          "url": "https://youtu.be/imcVapRl01Y?t=10450"
+        },
+        {
+          "timestamp": "3:01:21",
+          "seconds": 10881,
+          "title": "プラネテス",
+          "titleRaw": "プラネテス",
+          "artist": "seiza",
+          "artistRaw": "seiza",
+          "url": "https://youtu.be/imcVapRl01Y?t=10881"
+        },
+        {
+          "timestamp": "3:04:21",
+          "seconds": 11061,
+          "title": "あやふや",
+          "titleRaw": "あやふや/ロクデナシ",
+          "artist": "ロクデナシ",
+          "artistRaw": "",
+          "url": "https://youtu.be/imcVapRl01Y?t=11061"
+        },
+        {
+          "timestamp": "3:08:09",
+          "seconds": 11289,
+          "title": "リードコントロール",
+          "titleRaw": "リードコントロール",
+          "artist": "なるみや",
+          "artistRaw": "なるみや",
+          "url": "https://youtu.be/imcVapRl01Y?t=11289"
+        },
+        {
+          "timestamp": "3:10:43",
+          "seconds": 11443,
+          "title": "月のワルツ",
+          "titleRaw": "月のワルツ",
+          "artist": "諫山実生",
+          "artistRaw": "諫山実生",
+          "url": "https://youtu.be/imcVapRl01Y?t=11443"
+        },
+        {
+          "timestamp": "3:16:22",
+          "seconds": 11782,
+          "title": "ネクロネイディア",
+          "titleRaw": "ネクロネイディア",
+          "artist": "渉海よひら",
+          "artistRaw": "渉海よひら",
+          "url": "https://youtu.be/imcVapRl01Y?t=11782"
+        }
+      ],
+      "sourceCommentId": "",
       "type": "stream"
     }
   ]
