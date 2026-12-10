@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1591,
-  "uniqueTitles": 1581,
-  "uniqueArtists": 699,
+  "totalEntries": 1592,
+  "uniqueTitles": 1582,
+  "uniqueArtists": 700,
   "songs": [
     {
       "title": "All Alone With You",
@@ -29,6 +29,11 @@
       "count": 36
     },
     {
+      "title": "深海のリトルクライ",
+      "artist": "sasakure.UK",
+      "count": 33
+    },
+    {
       "title": "君の知らない物語",
       "artist": "ryo (supercell)",
       "count": 32
@@ -39,9 +44,9 @@
       "count": 32
     },
     {
-      "title": "深海のリトルクライ",
-      "artist": "sasakure.UK",
-      "count": 32
+      "title": "Departures ~あなたにおくるアイの歌~",
+      "artist": "EGOIST",
+      "count": 31
     },
     {
       "title": "残響散歌",
@@ -49,8 +54,8 @@
       "count": 31
     },
     {
-      "title": "Departures ~あなたにおくるアイの歌~",
-      "artist": "EGOIST",
+      "title": "ロンリーユニバース",
+      "artist": "Aqu3ra",
       "count": 30
     },
     {
@@ -59,19 +64,14 @@
       "count": 30
     },
     {
-      "title": "ロンリーユニバース",
-      "artist": "Aqu3ra",
-      "count": 29
-    },
-    {
       "title": "斜陽",
       "artist": "ヨルシカ",
-      "count": 29
+      "count": 30
     },
     {
       "title": "月のワルツ",
       "artist": "諫山実生",
-      "count": 29
+      "count": 30
     },
     {
       "title": "Across the world !!",
@@ -126,7 +126,12 @@
     {
       "title": "あいのけもの",
       "artist": "古川本舗",
-      "count": 24
+      "count": 25
+    },
+    {
+      "title": "忘れじの言の葉",
+      "artist": "未来古代楽団",
+      "count": 25
     },
     {
       "title": "だから僕は音楽を辞めた",
@@ -134,8 +139,13 @@
       "count": 24
     },
     {
-      "title": "忘れじの言の葉",
-      "artist": "未来古代楽団",
+      "title": "ウィアートル",
+      "artist": "rionos",
+      "count": 24
+    },
+    {
+      "title": "スーパー・ノヴァ",
+      "artist": "古川本舗",
       "count": 24
     },
     {
@@ -146,16 +156,6 @@
     {
       "title": "アポリア",
       "artist": "ヨルシカ",
-      "count": 23
-    },
-    {
-      "title": "ウィアートル",
-      "artist": "rionos",
-      "count": 23
-    },
-    {
-      "title": "スーパー・ノヴァ",
-      "artist": "古川本舗",
       "count": 23
     },
     {
@@ -229,6 +229,11 @@
       "count": 20
     },
     {
+      "title": "アクアテラリウム",
+      "artist": "やなぎなぎ",
+      "count": 20
+    },
+    {
       "title": "カラフル",
       "artist": "ClariS",
       "count": 20
@@ -249,6 +254,11 @@
       "count": 20
     },
     {
+      "title": "花泡沫",
+      "artist": "ロクデナシ",
+      "count": 20
+    },
+    {
       "title": "Tell Your World",
       "artist": "kz (livetune)",
       "count": 19
@@ -256,11 +266,6 @@
     {
       "title": "ぶっ飛びな!しとら流炒飯☆",
       "artist": "涼風しとら",
-      "count": 19
-    },
-    {
-      "title": "アクアテラリウム",
-      "artist": "やなぎなぎ",
       "count": 19
     },
     {
@@ -294,6 +299,11 @@
       "count": 19
     },
     {
+      "title": "死にゆく季節のきみへ",
+      "artist": "麻枝准×やなぎなぎ",
+      "count": 19
+    },
+    {
       "title": "花になって",
       "artist": "緑黄色社会",
       "count": 19
@@ -301,11 +311,6 @@
     {
       "title": "花の塔",
       "artist": "さユり",
-      "count": 19
-    },
-    {
-      "title": "花泡沫",
-      "artist": "ロクデナシ",
       "count": 19
     },
     {
@@ -364,11 +369,6 @@
       "count": 18
     },
     {
-      "title": "死にゆく季節のきみへ",
-      "artist": "麻枝准×やなぎなぎ",
-      "count": 18
-    },
-    {
       "title": "残酷な天使のテーゼ",
       "artist": "高橋洋子",
       "count": 18
@@ -421,6 +421,11 @@
     {
       "title": "HARUKAZE",
       "artist": "SCANDAL",
+      "count": 16
+    },
+    {
+      "title": "あぶく",
+      "artist": "ヨルシカ",
       "count": 16
     },
     {
@@ -479,6 +484,11 @@
       "count": 16
     },
     {
+      "title": "鏡面の波",
+      "artist": "YURiKA",
+      "count": 16
+    },
+    {
       "title": "青春コンプレックス",
       "artist": "結束バンド",
       "count": 16
@@ -496,11 +506,6 @@
     {
       "title": "Planetes",
       "artist": "EGOIST",
-      "count": 15
-    },
-    {
-      "title": "あぶく",
-      "artist": "ヨルシカ",
       "count": 15
     },
     {
@@ -551,11 +556,6 @@
     {
       "title": "私は最強",
       "artist": "Ado",
-      "count": 15
-    },
-    {
-      "title": "鏡面の波",
-      "artist": "YURiKA",
       "count": 15
     },
     {
@@ -616,6 +616,11 @@
     {
       "title": "心拍数♯0822",
       "artist": "蝶々P",
+      "count": 14
+    },
+    {
+      "title": "櫂",
+      "artist": "ヨルシカ",
       "count": 14
     },
     {
@@ -764,11 +769,6 @@
       "count": 13
     },
     {
-      "title": "櫂",
-      "artist": "ヨルシカ",
-      "count": 13
-    },
-    {
       "title": "死ぬにはいい日だった",
       "artist": "ピコン",
       "count": 13
@@ -829,6 +829,11 @@
       "count": 12
     },
     {
+      "title": "アルビレオ",
+      "artist": "ロクデナシ",
+      "count": 12
+    },
+    {
       "title": "アンノウン・マザーグース",
       "artist": "wowaka",
       "count": 12
@@ -836,6 +841,11 @@
     {
       "title": "エウテルペ",
       "artist": "EGOIST",
+      "count": 12
+    },
+    {
+      "title": "スピカ",
+      "artist": "ロクデナシ",
       "count": 12
     },
     {
@@ -909,6 +919,11 @@
       "count": 12
     },
     {
+      "title": "蜜月アン・ドゥ・トロワ",
+      "artist": "DATEKEN",
+      "count": 12
+    },
+    {
       "title": "CHAINSAW BLOOD",
       "artist": "Vaundy",
       "count": 11
@@ -944,11 +959,6 @@
       "count": 11
     },
     {
-      "title": "アルビレオ",
-      "artist": "ロクデナシ",
-      "count": 11
-    },
-    {
       "title": "インフェルノ",
       "artist": "Mrs. GREEN APPLE",
       "count": 11
@@ -976,11 +986,6 @@
     {
       "title": "スパークル",
       "artist": "RADWIMPS",
-      "count": 11
-    },
-    {
-      "title": "スピカ",
-      "artist": "ロクデナシ",
       "count": 11
     },
     {
@@ -1034,6 +1039,11 @@
       "count": 11
     },
     {
+      "title": "可愛いあの子が気にゐらない",
+      "artist": "なるみや",
+      "count": 11
+    },
+    {
       "title": "小夜子",
       "artist": "みきとP",
       "count": 11
@@ -1074,11 +1084,6 @@
       "count": 11
     },
     {
-      "title": "蜜月アン・ドゥ・トロワ",
-      "artist": "DATEKEN",
-      "count": 11
-    },
-    {
       "title": "言って。",
       "artist": "ヨルシカ",
       "count": 11
@@ -1101,6 +1106,11 @@
     {
       "title": "Ahoy!! 我ら宝鐘海賊団",
       "artist": "宝鐘マリン",
+      "count": 10
+    },
+    {
+      "title": "Burn My Universe",
+      "artist": "麻枝准×やなぎなぎ",
       "count": 10
     },
     {
@@ -1219,11 +1229,6 @@
       "count": 10
     },
     {
-      "title": "可愛いあの子が気にゐらない",
-      "artist": "なるみや",
-      "count": 10
-    },
-    {
       "title": "夕立のりぼん",
       "artist": "みきとP",
       "count": 10
@@ -1257,11 +1262,6 @@
       "title": "靴の花火",
       "artist": "ヨルシカ",
       "count": 10
-    },
-    {
-      "title": "Burn My Universe",
-      "artist": "麻枝准×やなぎなぎ",
-      "count": 9
     },
     {
       "title": "Crow Song",
@@ -1326,6 +1326,11 @@
     {
       "title": "クラクラ",
       "artist": "Ado",
+      "count": 9
+    },
+    {
+      "title": "グレゴリオ",
+      "artist": "古川本舗",
       "count": 9
     },
     {
@@ -1411,6 +1416,11 @@
     {
       "title": "正しくなれない",
       "artist": "ずっと真夜中でいいのに。",
+      "count": 9
+    },
+    {
+      "title": "水流のロック",
+      "artist": "日食なつこ",
       "count": 9
     },
     {
@@ -1589,11 +1599,6 @@
       "count": 8
     },
     {
-      "title": "グレゴリオ",
-      "artist": "古川本舗",
-      "count": 8
-    },
-    {
       "title": "サイレント・マジョリティ",
       "artist": "Heavenz",
       "count": 8
@@ -1631,6 +1636,11 @@
     {
       "title": "ラヴィ",
       "artist": "すりぃ",
+      "count": 8
+    },
+    {
+      "title": "リードコントロール",
+      "artist": "なるみや",
       "count": 8
     },
     {
@@ -1699,11 +1709,6 @@
       "count": 8
     },
     {
-      "title": "水流のロック",
-      "artist": "日食なつこ",
-      "count": 8
-    },
-    {
       "title": "灼熱にて純情(wii-wii-woo)",
       "artist": "星街すいせい",
       "count": 8
@@ -1734,6 +1739,11 @@
       "count": 8
     },
     {
+      "title": "躍動",
+      "artist": "坂本真綾",
+      "count": 8
+    },
+    {
       "title": "雑踏、僕らの街",
       "artist": "トゲナシトゲアリ",
       "count": 8
@@ -1741,6 +1751,11 @@
     {
       "title": "風のゆくえ",
       "artist": "Ado",
+      "count": 8
+    },
+    {
+      "title": "鯨の落ちる街",
+      "artist": "ロクデナシ",
       "count": 8
     },
     {
@@ -1874,6 +1889,11 @@
       "count": 7
     },
     {
+      "title": "イスカリオテの晩餐.log",
+      "artist": "春浅葱",
+      "count": 7
+    },
+    {
       "title": "カトレア",
       "artist": "ヨルシカ",
       "count": 7
@@ -1916,11 +1936,6 @@
     {
       "title": "ラプンツェル",
       "artist": "n-buna",
-      "count": 7
-    },
-    {
-      "title": "リードコントロール",
-      "artist": "なるみや",
       "count": 7
     },
     {
@@ -1999,6 +2014,11 @@
       "count": 7
     },
     {
+      "title": "深海ディスタンス",
+      "artist": "西憂花",
+      "count": 7
+    },
+    {
       "title": "深海少女",
       "artist": "ゆうゆ",
       "count": 7
@@ -2044,11 +2064,6 @@
       "count": 7
     },
     {
-      "title": "躍動",
-      "artist": "坂本真綾",
-      "count": 7
-    },
-    {
       "title": "輝夜の城で踊りたい",
       "artist": "μ's",
       "count": 7
@@ -2076,11 +2091,6 @@
     {
       "title": "高嶺の花子さん",
       "artist": "back number",
-      "count": 7
-    },
-    {
-      "title": "鯨の落ちる街",
-      "artist": "ロクデナシ",
       "count": 7
     },
     {
@@ -2231,11 +2241,6 @@
     {
       "title": "アゲハ蝶",
       "artist": "ポルノグラフィティ",
-      "count": 6
-    },
-    {
-      "title": "イスカリオテの晩餐.log",
-      "artist": "春浅葱",
       "count": 6
     },
     {
@@ -2451,11 +2456,6 @@
     {
       "title": "水平線",
       "artist": "back number",
-      "count": 6
-    },
-    {
-      "title": "深海ディスタンス",
-      "artist": "西憂花",
       "count": 6
     },
     {
@@ -2926,6 +2926,11 @@
     {
       "title": "敗北の少年",
       "artist": "kemu",
+      "count": 5
+    },
+    {
+      "title": "星を巡る",
+      "artist": "ロクデナシ",
       "count": 5
     },
     {
@@ -3656,11 +3661,6 @@
     {
       "title": "星に願いを",
       "artist": "flumpool",
-      "count": 4
-    },
-    {
-      "title": "星を巡る",
-      "artist": "ロクデナシ",
       "count": 4
     },
     {
@@ -7714,6 +7714,11 @@
       "count": 1
     },
     {
+      "title": "正体",
+      "artist": "kono",
+      "count": 1
+    },
+    {
       "title": "気分上々↑↑",
       "artist": "mihimaru GT",
       "count": 1
@@ -8213,6 +8218,7 @@
     "iroha",
     "jon-YAKITORY",
     "kemu",
+    "kono",
     "koyori (電ポルP)",
     "kz",
     "kz (livetune)",
