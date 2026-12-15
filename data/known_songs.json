@@ -31,7 +31,7 @@
     {
       "title": "君の知らない物語",
       "artist": "ryo (supercell)",
-      "count": 33
+      "count": 34
     },
     {
       "title": "晴る",
@@ -439,6 +439,11 @@
       "count": 17
     },
     {
+      "title": "鏡面の波",
+      "artist": "YURiKA",
+      "count": 17
+    },
+    {
       "title": "HARUKAZE",
       "artist": "SCANDAL",
       "count": 16
@@ -494,11 +499,6 @@
       "count": 16
     },
     {
-      "title": "鏡面の波",
-      "artist": "YURiKA",
-      "count": 16
-    },
-    {
       "title": "青春コンプレックス",
       "artist": "結束バンド",
       "count": 16
@@ -511,6 +511,11 @@
     {
       "title": "Planetes",
       "artist": "EGOIST",
+      "count": 15
+    },
+    {
+      "title": "ray",
+      "artist": "BUMP OF CHICKEN",
       "count": 15
     },
     {
@@ -541,6 +546,11 @@
     {
       "title": "一度だけの恋なら",
       "artist": "ワルキューレ",
+      "count": 15
+    },
+    {
+      "title": "世界は恋に落ちている",
+      "artist": "CHiCO with HoneyWorks",
       "count": 15
     },
     {
@@ -599,11 +609,6 @@
       "count": 14
     },
     {
-      "title": "ray",
-      "artist": "BUMP OF CHICKEN",
-      "count": 14
-    },
-    {
       "title": "ただ声一つ",
       "artist": "ロクデナシ",
       "count": 14
@@ -621,11 +626,6 @@
     {
       "title": "パレード",
       "artist": "ヨルシカ",
-      "count": 14
-    },
-    {
-      "title": "世界は恋に落ちている",
-      "artist": "CHiCO with HoneyWorks",
       "count": 14
     },
     {
@@ -889,6 +889,11 @@
       "count": 12
     },
     {
+      "title": "プライド革命",
+      "artist": "CHiCO with HoneyWorks",
+      "count": 12
+    },
+    {
       "title": "ミックスナッツ",
       "artist": "Official髭男dism",
       "count": 12
@@ -969,6 +974,16 @@
       "count": 11
     },
     {
+      "title": "EX-otogibanashi",
+      "artist": "ryo (supercell)",
+      "count": 11
+    },
+    {
+      "title": "Remember",
+      "artist": "月見ヤチヨ",
+      "count": 11
+    },
+    {
       "title": "Snow halation",
       "artist": "μ's",
       "count": 11
@@ -1039,11 +1054,6 @@
       "count": 11
     },
     {
-      "title": "プライド革命",
-      "artist": "CHiCO with HoneyWorks",
-      "count": 11
-    },
-    {
       "title": "ミカヅキ",
       "artist": "さユり",
       "count": 11
@@ -1061,6 +1071,11 @@
     {
       "title": "八月の夜",
       "artist": "SILENT SIREN",
+      "count": 11
+    },
+    {
+      "title": "千本桜",
+      "artist": "黒うさP",
       "count": 11
     },
     {
@@ -1154,11 +1169,6 @@
       "count": 10
     },
     {
-      "title": "EX-otogibanashi",
-      "artist": "ryo (supercell)",
-      "count": 10
-    },
-    {
       "title": "GIRAFFE BLUES",
       "artist": "ワルキューレ",
       "count": 10
@@ -1171,11 +1181,6 @@
     {
       "title": "My Soul,Your Beats!",
       "artist": "Lia",
-      "count": 10
-    },
-    {
-      "title": "Remember",
-      "artist": "月見ヤチヨ",
       "count": 10
     },
     {
@@ -1276,11 +1281,6 @@
     {
       "title": "ヴァンパイア",
       "artist": "DECO*27",
-      "count": 10
-    },
-    {
-      "title": "千本桜",
-      "artist": "黒うさP",
       "count": 10
     },
     {
@@ -1694,6 +1694,11 @@
       "count": 8
     },
     {
+      "title": "メランコリック",
+      "artist": "Junky",
+      "count": 8
+    },
+    {
       "title": "ラヴィ",
       "artist": "すりぃ",
       "count": 8
@@ -1914,6 +1919,11 @@
       "count": 7
     },
     {
+      "title": "アイのシナリオ",
+      "artist": "CHiCO with HoneyWorks",
+      "count": 7
+    },
+    {
       "title": "アイウエ",
       "artist": "MAISONdes",
       "count": 7
@@ -1969,11 +1979,6 @@
       "count": 7
     },
     {
-      "title": "メランコリック",
-      "artist": "Junky",
-      "count": 7
-    },
-    {
       "title": "メリュー",
       "artist": "n-buna",
       "count": 7
@@ -1981,6 +1986,11 @@
     {
       "title": "ラプンツェル",
       "artist": "n-buna",
+      "count": 7
+    },
+    {
+      "title": "ワールドイズマイン CPK! Remix",
+      "artist": "ryo (supercell)",
       "count": 7
     },
     {
@@ -2104,6 +2114,11 @@
       "count": 7
     },
     {
+      "title": "花筏",
+      "artist": "Orangestar",
+      "count": 7
+    },
+    {
       "title": "負け犬にアンコールはいらない",
       "artist": "ヨルシカ",
       "count": 7
@@ -2194,6 +2209,11 @@
       "count": 6
     },
     {
+      "title": "Petals",
+      "artist": "Orangestar",
+      "count": 6
+    },
+    {
       "title": "Realize",
       "artist": "鈴木このみ",
       "count": 6
@@ -2261,11 +2281,6 @@
     {
       "title": "もってけ!セーラーふく",
       "artist": "泉こなた (平野綾)、柊かがみ (加藤英美里)、柊つかさ (福原香織)、高良みゆき (遠藤綾)",
-      "count": 6
-    },
-    {
-      "title": "アイのシナリオ",
-      "artist": "CHiCO with HoneyWorks",
       "count": 6
     },
     {
@@ -2519,11 +2534,6 @@
       "count": 6
     },
     {
-      "title": "花筏",
-      "artist": "Orangestar",
-      "count": 6
-    },
-    {
       "title": "芽ぐみの雨",
       "artist": "やなぎなぎ",
       "count": 6
@@ -2631,11 +2641,6 @@
     {
       "title": "Part of Your World",
       "artist": "Jodi Benson",
-      "count": 5
-    },
-    {
-      "title": "Petals",
-      "artist": "Orangestar",
       "count": 5
     },
     {
@@ -2881,11 +2886,6 @@
     {
       "title": "ワルキューレがとまらない",
       "artist": "ワルキューレ",
-      "count": 5
-    },
-    {
-      "title": "ワールドイズマイン CPK! Remix",
-      "artist": "ryo (supercell)",
       "count": 5
     },
     {
@@ -3241,6 +3241,11 @@
     {
       "title": "Unhappy Light",
       "artist": "月村手毬",
+      "count": 4
+    },
+    {
+      "title": "adrenaline!!!",
+      "artist": "TrySail",
       "count": 4
     },
     {
@@ -4069,11 +4074,6 @@
       "count": 3
     },
     {
-      "title": "adrenaline!!!",
-      "artist": "TrySail",
-      "count": 3
-    },
-    {
       "title": "asphyxia",
       "artist": "Cö shu Nie",
       "count": 3
@@ -4636,6 +4636,11 @@
     {
       "title": "我只在乎你(時の流れに身をまかせ)",
       "artist": "鄧麗君 (テレサ・テン)",
+      "count": 3
+    },
+    {
+      "title": "晴天を穿つ",
+      "artist": "傘村トータ",
       "count": 3
     },
     {
@@ -5856,11 +5861,6 @@
     {
       "title": "春一番",
       "artist": "キャンディーズ",
-      "count": 2
-    },
-    {
-      "title": "晴天を穿つ",
-      "artist": "傘村トータ",
       "count": 2
     },
     {
