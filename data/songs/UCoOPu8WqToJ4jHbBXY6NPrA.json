@@ -1,7 +1,7 @@
 {
   "channelId": "UCoOPu8WqToJ4jHbBXY6NPrA",
   "channelName": "Yohira ch. 渉海よひら",
-  "lastFetched": "2026-12-15T02:05:18.034266+00:00",
+  "lastFetched": "2026-12-15T02:07:03.508508+00:00",
   "videos": [
     {
       "videoId": "219A9mHxvkw",
@@ -28499,6 +28499,141 @@
         }
       ],
       "sourceCommentId": "issue#196",
+      "type": "stream"
+    },
+    {
+      "videoId": "RxJNkKilYnY",
+      "title": "【歌枠】春歌収め第１弾🌸あなたの心をアツくさせる🔥土曜日の定期歌枠 🫧1曲聴いていってください🌟 SINGING STREAM【VTuber/配信中】",
+      "publishedAt": "2026-04-25T12:46:43Z",
+      "songs": [
+        {
+          "timestamp": "24:33",
+          "seconds": 1473,
+          "title": "ユキトキ",
+          "titleRaw": "ユキトキ",
+          "artist": "やなぎなぎ",
+          "artistRaw": "やなぎなぎ",
+          "url": "https://youtu.be/RxJNkKilYnY?t=1473"
+        },
+        {
+          "timestamp": "29:23",
+          "seconds": 1763,
+          "title": "春擬き",
+          "titleRaw": "春擬き",
+          "artist": "やなぎなぎ",
+          "artistRaw": "やなぎなぎ",
+          "url": "https://youtu.be/RxJNkKilYnY?t=1763"
+        },
+        {
+          "timestamp": "47:44",
+          "seconds": 2864,
+          "title": "創傷イノセンス",
+          "titleRaw": "創傷イノセンス",
+          "artist": "内田真礼",
+          "artistRaw": "内田真礼",
+          "url": "https://youtu.be/RxJNkKilYnY?t=2864"
+        },
+        {
+          "timestamp": "1:01:21",
+          "seconds": 3681,
+          "title": "さようなら、花泥棒さん",
+          "titleRaw": "さようなら、花泥棒さん",
+          "artist": "メル",
+          "artistRaw": "メル",
+          "url": "https://youtu.be/RxJNkKilYnY?t=3681"
+        },
+        {
+          "timestamp": "1:06:14",
+          "seconds": 3974,
+          "title": "春泥棒",
+          "titleRaw": "春泥棒",
+          "artist": "ヨルシカ",
+          "artistRaw": "ヨルシカ",
+          "url": "https://youtu.be/RxJNkKilYnY?t=3974"
+        },
+        {
+          "timestamp": "1:17:22",
+          "seconds": 4642,
+          "title": "春を告げる",
+          "titleRaw": "春を告げる",
+          "artist": "yama",
+          "artistRaw": "yama",
+          "url": "https://youtu.be/RxJNkKilYnY?t=4642"
+        },
+        {
+          "timestamp": "1:25:28",
+          "seconds": 5128,
+          "title": "マジックナンバー",
+          "titleRaw": "マジックナンバー",
+          "artist": "坂本真綾",
+          "artistRaw": "坂本真綾",
+          "url": "https://youtu.be/RxJNkKilYnY?t=5128"
+        },
+        {
+          "timestamp": "1:40:36",
+          "seconds": 6036,
+          "title": "CLEAR",
+          "titleRaw": "CLEAR",
+          "artist": "坂本真綾",
+          "artistRaw": "坂本真綾",
+          "url": "https://youtu.be/RxJNkKilYnY?t=6036"
+        },
+        {
+          "timestamp": "1:45:15",
+          "seconds": 6315,
+          "title": "プラチナ",
+          "titleRaw": "プラチナ",
+          "artist": "坂本真綾",
+          "artistRaw": "坂本真綾",
+          "url": "https://youtu.be/RxJNkKilYnY?t=6315"
+        },
+        {
+          "timestamp": "1:52:42",
+          "seconds": 6762,
+          "title": "Catch You Catch Me",
+          "titleRaw": "Catch You Catch Me",
+          "artist": "日向めぐみ",
+          "artistRaw": "日向めぐみ",
+          "url": "https://youtu.be/RxJNkKilYnY?t=6762"
+        },
+        {
+          "timestamp": "2:05:23",
+          "seconds": 7523,
+          "title": "Endless Story",
+          "titleRaw": "Endless Story",
+          "artist": "田村ゆかり",
+          "artistRaw": "田村ゆかり",
+          "url": "https://youtu.be/RxJNkKilYnY?t=7523"
+        },
+        {
+          "timestamp": "2:31:46",
+          "seconds": 9106,
+          "title": "恋は渾沌の隷也",
+          "titleRaw": "恋は渾沌の隷也",
+          "artist": "後ろから這いより隊G",
+          "artistRaw": "後ろから這いより隊G",
+          "url": "https://youtu.be/RxJNkKilYnY?t=9106"
+        },
+        {
+          "timestamp": "3:00:18",
+          "seconds": 10818,
+          "title": "七転八起☆至上主義!",
+          "titleRaw": "七転八起☆至上主義!",
+          "artist": "KOTOKO",
+          "artistRaw": "KOTOKO",
+          "url": "https://youtu.be/RxJNkKilYnY?t=10818"
+        },
+        {
+          "timestamp": "3:15:57",
+          "seconds": 11757,
+          "title": "READY!!",
+          "titleRaw": "READY!!",
+          "artist": "765PRO ALLSTARS",
+          "artistRaw": "765PRO ALLSTARS",
+          "url": "https://youtu.be/RxJNkKilYnY?t=11757"
+        }
+      ],
+      "sourceCommentId": "issue#198",
       "type": "stream"
     }
   ]

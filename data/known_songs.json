@@ -244,6 +244,11 @@
       "count": 20
     },
     {
+      "title": "プラチナ",
+      "artist": "坂本真綾",
+      "count": 20
+    },
+    {
       "title": "モニタリング",
       "artist": "DECO*27",
       "count": 20
@@ -284,6 +289,11 @@
       "count": 19
     },
     {
+      "title": "さようなら、花泥棒さん",
+      "artist": "メル",
+      "count": 19
+    },
+    {
       "title": "ぶっ飛びな!しとら流炒飯☆",
       "artist": "涼風しとら",
       "count": 19
@@ -296,11 +306,6 @@
     {
       "title": "ハイドアンド・シーク",
       "artist": "19's Sound Factory",
-      "count": 19
-    },
-    {
-      "title": "プラチナ",
-      "artist": "坂本真綾",
       "count": 19
     },
     {
@@ -356,11 +361,6 @@
     {
       "title": "からくりピエロ",
       "artist": "40mP",
-      "count": 18
-    },
-    {
-      "title": "さようなら、花泥棒さん",
-      "artist": "メル",
       "count": 18
     },
     {
@@ -424,6 +424,11 @@
       "count": 17
     },
     {
+      "title": "春泥棒",
+      "artist": "ヨルシカ",
+      "count": 17
+    },
+    {
       "title": "極楽浄土",
       "artist": "GARNiDELiA",
       "count": 17
@@ -471,11 +476,6 @@
     {
       "title": "振り向いてGOD",
       "artist": "涼風しとら",
-      "count": 16
-    },
-    {
-      "title": "春泥棒",
-      "artist": "ヨルシカ",
       "count": 16
     },
     {
@@ -769,6 +769,11 @@
       "count": 13
     },
     {
+      "title": "春擬き",
+      "artist": "やなぎなぎ",
+      "count": 13
+    },
+    {
       "title": "曖昧劣情Lover",
       "artist": "koyori (電ポルP)",
       "count": 13
@@ -931,11 +936,6 @@
     {
       "title": "明け星",
       "artist": "LiSA",
-      "count": 12
-    },
-    {
-      "title": "春擬き",
-      "artist": "やなぎなぎ",
       "count": 12
     },
     {
@@ -1394,6 +1394,11 @@
       "count": 9
     },
     {
+      "title": "ユキトキ",
+      "artist": "やなぎなぎ",
+      "count": 9
+    },
+    {
       "title": "ライオン",
       "artist": "May'n & 中島愛",
       "count": 9
@@ -1686,11 +1691,6 @@
     {
       "title": "ヒッチコック",
       "artist": "ヨルシカ",
-      "count": 8
-    },
-    {
-      "title": "ユキトキ",
-      "artist": "やなぎなぎ",
       "count": 8
     },
     {
@@ -2041,6 +2041,11 @@
     {
       "title": "恋風邪にのせて",
       "artist": "Vaundy",
+      "count": 7
+    },
+    {
+      "title": "春を告げる",
+      "artist": "yama",
       "count": 7
     },
     {
@@ -2454,11 +2459,6 @@
       "count": 6
     },
     {
-      "title": "春を告げる",
-      "artist": "yama",
-      "count": 6
-    },
-    {
       "title": "曇天",
       "artist": "DOES",
       "count": 6
@@ -2581,6 +2581,11 @@
     {
       "title": "Deep in Abyss",
       "artist": "リコ (富田美憂),レグ (伊瀬茉莉也)",
+      "count": 5
+    },
+    {
+      "title": "Endless Story",
+      "artist": "田村ゆかり",
       "count": 5
     },
     {
@@ -2904,6 +2909,11 @@
       "count": 5
     },
     {
+      "title": "創傷イノセンス",
+      "artist": "内田真礼",
+      "count": 5
+    },
+    {
       "title": "可愛くなりたい",
       "artist": "HoneyWorks",
       "count": 5
@@ -2941,6 +2951,11 @@
     {
       "title": "忘れてやらない",
       "artist": "結束バンド",
+      "count": 5
+    },
+    {
+      "title": "恋は渾沌の隷也",
+      "artist": "後ろから這いより隊G",
       "count": 5
     },
     {
@@ -3101,11 +3116,6 @@
     {
       "title": "Drawing days",
       "artist": "SPLAY",
-      "count": 4
-    },
-    {
-      "title": "Endless Story",
-      "artist": "田村ゆかり",
       "count": 4
     },
     {
@@ -3559,6 +3569,11 @@
       "count": 4
     },
     {
+      "title": "七転八起☆至上主義!",
+      "artist": "KOTOKO",
+      "count": 4
+    },
+    {
       "title": "三日月",
       "artist": "絢香",
       "count": 4
@@ -3596,11 +3611,6 @@
     {
       "title": "初音ミクの消失",
       "artist": "cosMo@暴走P",
-      "count": 4
-    },
-    {
-      "title": "創傷イノセンス",
-      "artist": "内田真礼",
       "count": 4
     },
     {
@@ -3686,11 +3696,6 @@
     {
       "title": "怪獣",
       "artist": "サカナクション",
-      "count": 4
-    },
-    {
-      "title": "恋は渾沌の隷也",
-      "artist": "後ろから這いより隊G",
       "count": 4
     },
     {
@@ -3866,6 +3871,16 @@
     {
       "title": "CHO-DARI-",
       "artist": "23.exe",
+      "count": 3
+    },
+    {
+      "title": "CLEAR",
+      "artist": "坂本真綾",
+      "count": 3
+    },
+    {
+      "title": "Catch You Catch Me",
+      "artist": "日向めぐみ",
       "count": 3
     },
     {
@@ -4414,6 +4429,11 @@
       "count": 3
     },
     {
+      "title": "マジックナンバー",
+      "artist": "坂本真綾",
+      "count": 3
+    },
+    {
       "title": "マリーゴールド",
       "artist": "あいみょん",
       "count": 3
@@ -4436,11 +4456,6 @@
     {
       "title": "一心不乱",
       "artist": "梅とら",
-      "count": 3
-    },
-    {
-      "title": "七転八起☆至上主義!",
-      "artist": "KOTOKO",
       "count": 3
     },
     {
@@ -4829,18 +4844,8 @@
       "count": 2
     },
     {
-      "title": "CLEAR",
-      "artist": "坂本真綾",
-      "count": 2
-    },
-    {
       "title": "CULT",
       "artist": "DUSTCELL",
-      "count": 2
-    },
-    {
-      "title": "Catch You Catch Me",
-      "artist": "日向めぐみ",
       "count": 2
     },
     {
@@ -5016,6 +5021,11 @@
     {
       "title": "RAGE OF DUST",
       "artist": "SPYAIR",
+      "count": 2
+    },
+    {
+      "title": "READY!!",
+      "artist": "765PRO ALLSTARS",
       "count": 2
     },
     {
@@ -5556,11 +5566,6 @@
     {
       "title": "マオ",
       "artist": "かいりきベア, まふまふ",
-      "count": 2
-    },
-    {
-      "title": "マジックナンバー",
-      "artist": "坂本真綾",
       "count": 2
     },
     {
@@ -6416,11 +6421,6 @@
     {
       "title": "Preserved Roses",
       "artist": "T.M.Revolution×水樹奈々",
-      "count": 1
-    },
-    {
-      "title": "READY!!",
-      "artist": "765PRO ALLSTARS",
       "count": 1
     },
     {
