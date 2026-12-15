@@ -6,12 +6,12 @@
     {
       "title": "All Alone With You",
       "artist": "EGOIST",
-      "count": 41
+      "count": 42
     },
     {
       "title": "花に亡霊",
       "artist": "ヨルシカ",
-      "count": 39
+      "count": 40
     },
     {
       "title": "少女レイ",
@@ -46,7 +46,12 @@
     {
       "title": "Departures ~あなたにおくるアイの歌~",
       "artist": "EGOIST",
-      "count": 31
+      "count": 32
+    },
+    {
+      "title": "月のワルツ",
+      "artist": "諫山実生",
+      "count": 32
     },
     {
       "title": "ロンリーユニバース",
@@ -56,11 +61,6 @@
     {
       "title": "斜陽",
       "artist": "ヨルシカ",
-      "count": 31
-    },
-    {
-      "title": "月のワルツ",
-      "artist": "諫山実生",
       "count": 31
     },
     {
@@ -114,13 +114,18 @@
       "count": 27
     },
     {
+      "title": "星降る海",
+      "artist": "月見ヤチヨ",
+      "count": 27
+    },
+    {
       "title": "空色デイズ",
       "artist": "中川翔子",
       "count": 27
     },
     {
-      "title": "星降る海",
-      "artist": "月見ヤチヨ",
+      "title": "忘れじの言の葉",
+      "artist": "未来古代楽団",
       "count": 26
     },
     {
@@ -129,8 +134,8 @@
       "count": 25
     },
     {
-      "title": "忘れじの言の葉",
-      "artist": "未来古代楽団",
+      "title": "ウィアートル",
+      "artist": "rionos",
       "count": 25
     },
     {
@@ -144,11 +149,6 @@
       "count": 24
     },
     {
-      "title": "ウィアートル",
-      "artist": "rionos",
-      "count": 24
-    },
-    {
       "title": "スーパー・ノヴァ",
       "artist": "古川本舗",
       "count": 24
@@ -156,6 +156,11 @@
     {
       "title": "ANIMA",
       "artist": "ReoNa",
+      "count": 23
+    },
+    {
+      "title": "Stellar Stellar",
+      "artist": "星街すいせい",
       "count": 23
     },
     {
@@ -176,11 +181,6 @@
     {
       "title": "Calc.",
       "artist": "ジミーサムP",
-      "count": 22
-    },
-    {
-      "title": "Stellar Stellar",
-      "artist": "星街すいせい",
       "count": 22
     },
     {
@@ -209,6 +209,11 @@
       "count": 21
     },
     {
+      "title": "アクアテラリウム",
+      "artist": "やなぎなぎ",
+      "count": 21
+    },
+    {
       "title": "ヒバナ",
       "artist": "DECO*27",
       "count": 21
@@ -219,6 +224,11 @@
       "count": 21
     },
     {
+      "title": "吉原ラメント",
+      "artist": "亜沙",
+      "count": 21
+    },
+    {
       "title": "星間飛行",
       "artist": "ランカ・リー",
       "count": 21
@@ -226,11 +236,6 @@
     {
       "title": "oath sign",
       "artist": "LiSA",
-      "count": 20
-    },
-    {
-      "title": "アクアテラリウム",
-      "artist": "やなぎなぎ",
       "count": 20
     },
     {
@@ -254,13 +259,13 @@
       "count": 20
     },
     {
-      "title": "吉原ラメント",
-      "artist": "亜沙",
+      "title": "名前のない怪物",
+      "artist": "EGOIST",
       "count": 20
     },
     {
-      "title": "名前のない怪物",
-      "artist": "EGOIST",
+      "title": "恋愛裁判",
+      "artist": "40mP",
       "count": 20
     },
     {
@@ -311,11 +316,6 @@
     {
       "title": "帝国少女",
       "artist": "R Sound Design",
-      "count": 19
-    },
-    {
-      "title": "恋愛裁判",
-      "artist": "40mP",
       "count": 19
     },
     {
@@ -399,6 +399,11 @@
       "count": 18
     },
     {
+      "title": "鏡面の波",
+      "artist": "YURiKA",
+      "count": 18
+    },
+    {
       "title": "雨とカプチーノ",
       "artist": "ヨルシカ",
       "count": 18
@@ -439,11 +444,6 @@
       "count": 17
     },
     {
-      "title": "鏡面の波",
-      "artist": "YURiKA",
-      "count": 17
-    },
-    {
       "title": "HARUKAZE",
       "artist": "SCANDAL",
       "count": 16
@@ -456,6 +456,11 @@
     {
       "title": "カワキヲアメク",
       "artist": "美波",
+      "count": 16
+    },
+    {
+      "title": "シリウスの心臓",
+      "artist": "ヰ世界情緒",
       "count": 16
     },
     {
@@ -526,11 +531,6 @@
     {
       "title": "サマータイムレコード",
       "artist": "じん",
-      "count": 15
-    },
-    {
-      "title": "シリウスの心臓",
-      "artist": "ヰ世界情緒",
       "count": 15
     },
     {
@@ -614,6 +614,11 @@
       "count": 14
     },
     {
+      "title": "アスノヨゾラ哨戒班",
+      "artist": "Orangestar",
+      "count": 14
+    },
+    {
       "title": "カタオモイ",
       "artist": "Aimer",
       "count": 14
@@ -626,6 +631,11 @@
     {
       "title": "パレード",
       "artist": "ヨルシカ",
+      "count": 14
+    },
+    {
+      "title": "ヤミタイガール",
+      "artist": "れるりり",
       "count": 14
     },
     {
@@ -709,11 +719,6 @@
       "count": 13
     },
     {
-      "title": "アスノヨゾラ哨戒班",
-      "artist": "Orangestar",
-      "count": 13
-    },
-    {
       "title": "キミソラキセキ",
       "artist": "EGOIST",
       "count": 13
@@ -731,11 +736,6 @@
     {
       "title": "ブラックロックシューター",
       "artist": "ryo (supercell)",
-      "count": 13
-    },
-    {
-      "title": "ヤミタイガール",
-      "artist": "れるりり",
       "count": 13
     },
     {
@@ -964,6 +964,11 @@
       "count": 12
     },
     {
+      "title": "言って。",
+      "artist": "ヨルシカ",
+      "count": 12
+    },
+    {
       "title": "CHAINSAW BLOOD",
       "artist": "Vaundy",
       "count": 11
@@ -996,6 +1001,11 @@
     {
       "title": "only my railgun",
       "artist": "fripSide",
+      "count": 11
+    },
+    {
+      "title": "きゅうくらりん",
+      "artist": "いよわ",
       "count": 11
     },
     {
@@ -1104,6 +1114,11 @@
       "count": 11
     },
     {
+      "title": "心做し",
+      "artist": "蝶々P",
+      "count": 11
+    },
+    {
       "title": "怪獣の花唄",
       "artist": "Vaundy",
       "count": 11
@@ -1131,11 +1146,6 @@
     {
       "title": "瞬間センチメンタル",
       "artist": "SCANDAL",
-      "count": 11
-    },
-    {
-      "title": "言って。",
-      "artist": "ヨルシカ",
       "count": 11
     },
     {
@@ -1201,11 +1211,6 @@
     {
       "title": "unlasting",
       "artist": "LiSA",
-      "count": 10
-    },
-    {
-      "title": "きゅうくらりん",
-      "artist": "いよわ",
       "count": 10
     },
     {
@@ -1281,11 +1286,6 @@
     {
       "title": "ヴァンパイア",
       "artist": "DECO*27",
-      "count": 10
-    },
-    {
-      "title": "心做し",
-      "artist": "蝶々P",
       "count": 10
     },
     {
@@ -1419,6 +1419,11 @@
       "count": 9
     },
     {
+      "title": "回る空うさぎ",
+      "artist": "Orangestar",
+      "count": 9
+    },
+    {
       "title": "夜もすがら君想ふ",
       "artist": "西沢さんP",
       "count": 9
@@ -1431,6 +1436,11 @@
     {
       "title": "妄想税",
       "artist": "DECO*27",
+      "count": 9
+    },
+    {
+      "title": "快晴",
+      "artist": "Orangestar",
       "count": 9
     },
     {
@@ -1744,18 +1754,8 @@
       "count": 8
     },
     {
-      "title": "回る空うさぎ",
-      "artist": "Orangestar",
-      "count": 8
-    },
-    {
       "title": "嵐の中で輝いて",
       "artist": "米倉千尋",
-      "count": 8
-    },
-    {
-      "title": "快晴",
-      "artist": "Orangestar",
       "count": 8
     },
     {
@@ -1796,6 +1796,11 @@
     {
       "title": "絶頂讃歌",
       "artist": "和ぬか",
+      "count": 8
+    },
+    {
+      "title": "花筏",
+      "artist": "Orangestar",
       "count": 8
     },
     {
@@ -1866,6 +1871,11 @@
     {
       "title": "POP IN 2",
       "artist": "B小町",
+      "count": 7
+    },
+    {
+      "title": "Petals",
+      "artist": "Orangestar",
       "count": 7
     },
     {
@@ -2114,11 +2124,6 @@
       "count": 7
     },
     {
-      "title": "花筏",
-      "artist": "Orangestar",
-      "count": 7
-    },
-    {
       "title": "負け犬にアンコールはいらない",
       "artist": "ヨルシカ",
       "count": 7
@@ -2206,11 +2211,6 @@
     {
       "title": "Paradisus-Paradoxum",
       "artist": "MYTH & ROID",
-      "count": 6
-    },
-    {
-      "title": "Petals",
-      "artist": "Orangestar",
       "count": 6
     },
     {
@@ -2934,6 +2934,11 @@
       "count": 5
     },
     {
+      "title": "天国",
+      "artist": "ひらぎ",
+      "count": 5
+    },
+    {
       "title": "妄想疾患■ガール",
       "artist": "もじゃ, れるりり",
       "count": 5
@@ -3374,6 +3379,11 @@
       "count": 4
     },
     {
+      "title": "オツキミリサイタル",
+      "artist": "じん",
+      "count": 4
+    },
+    {
       "title": "カーマイン",
       "artist": "ELLEGARDEN",
       "count": 4
@@ -3671,11 +3681,6 @@
     {
       "title": "夢花火",
       "artist": "まふまふ",
-      "count": 4
-    },
-    {
-      "title": "天国",
-      "artist": "ひらぎ",
       "count": 4
     },
     {
@@ -4241,11 +4246,6 @@
     {
       "title": "エンゼルフィッシュ",
       "artist": "パトリチェフ",
-      "count": 3
-    },
-    {
-      "title": "オツキミリサイタル",
-      "artist": "じん",
       "count": 3
     },
     {
