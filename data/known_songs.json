@@ -1,6 +1,6 @@
 {
-  "totalEntries": 1600,
-  "uniqueTitles": 1586,
+  "totalEntries": 1601,
+  "uniqueTitles": 1587,
   "uniqueArtists": 704,
   "songs": [
     {
@@ -9,13 +9,13 @@
       "count": 41
     },
     {
-      "title": "少女レイ",
-      "artist": "みきとP",
-      "count": 38
-    },
-    {
       "title": "花に亡霊",
       "artist": "ヨルシカ",
+      "count": 39
+    },
+    {
+      "title": "少女レイ",
+      "artist": "みきとP",
       "count": 38
     },
     {
@@ -29,6 +29,11 @@
       "count": 36
     },
     {
+      "title": "君の知らない物語",
+      "artist": "ryo (supercell)",
+      "count": 33
+    },
+    {
       "title": "晴る",
       "artist": "ヨルシカ",
       "count": 33
@@ -37,11 +42,6 @@
       "title": "深海のリトルクライ",
       "artist": "sasakure.UK",
       "count": 33
-    },
-    {
-      "title": "君の知らない物語",
-      "artist": "ryo (supercell)",
-      "count": 32
     },
     {
       "title": "Departures ~あなたにおくるアイの歌~",
@@ -89,6 +89,11 @@
       "count": 28
     },
     {
+      "title": "変わらないもの",
+      "artist": "奥華子",
+      "count": 28
+    },
+    {
       "title": "少女S",
       "artist": "SCANDAL",
       "count": 28
@@ -101,11 +106,6 @@
     {
       "title": "ビビデバ",
       "artist": "星街すいせい",
-      "count": 27
-    },
-    {
-      "title": "変わらないもの",
-      "artist": "奥華子",
       "count": 27
     },
     {
@@ -189,6 +189,11 @@
       "count": 22
     },
     {
+      "title": "トリノコシティ",
+      "artist": "40mP",
+      "count": 22
+    },
+    {
       "title": "フォニイ",
       "artist": "ツミキ",
       "count": 22
@@ -201,11 +206,6 @@
     {
       "title": "Butter-Fly",
       "artist": "和田光司",
-      "count": 21
-    },
-    {
-      "title": "トリノコシティ",
-      "artist": "40mP",
       "count": 21
     },
     {
@@ -269,6 +269,11 @@
       "count": 20
     },
     {
+      "title": "God knows...",
+      "artist": "平野綾",
+      "count": 19
+    },
+    {
       "title": "I beg you",
       "artist": "Aimer",
       "count": 19
@@ -296,6 +301,11 @@
     {
       "title": "プラチナ",
       "artist": "坂本真綾",
+      "count": 19
+    },
+    {
+      "title": "帝国少女",
+      "artist": "R Sound Design",
       "count": 19
     },
     {
@@ -329,11 +339,6 @@
       "count": 18
     },
     {
-      "title": "God knows...",
-      "artist": "平野綾",
-      "count": 18
-    },
-    {
       "title": "IRIS OUT",
       "artist": "米津玄師",
       "count": 18
@@ -364,6 +369,11 @@
       "count": 18
     },
     {
+      "title": "ネクロネイディア",
+      "artist": "渉海よひら",
+      "count": 18
+    },
+    {
       "title": "一番の宝物",
       "artist": "Girls Dead Monster",
       "count": 18
@@ -371,11 +381,6 @@
     {
       "title": "命に嫌われている",
       "artist": "カンザキイオリ",
-      "count": 18
-    },
-    {
-      "title": "帝国少女",
-      "artist": "R Sound Design",
       "count": 18
     },
     {
@@ -406,11 +411,6 @@
     {
       "title": "Ghost of a smile",
       "artist": "EGOIST",
-      "count": 17
-    },
-    {
-      "title": "ネクロネイディア",
-      "artist": "渉海よひら",
       "count": 17
     },
     {
@@ -644,6 +644,11 @@
       "count": 14
     },
     {
+      "title": "晩餐歌",
+      "artist": "tuki.",
+      "count": 14
+    },
+    {
       "title": "櫂",
       "artist": "ヨルシカ",
       "count": 14
@@ -761,11 +766,6 @@
     {
       "title": "忘れてください",
       "artist": "ヨルシカ",
-      "count": 13
-    },
-    {
-      "title": "晩餐歌",
-      "artist": "tuki.",
       "count": 13
     },
     {
@@ -1054,6 +1054,11 @@
       "count": 11
     },
     {
+      "title": "ヴィーナスとジーザス",
+      "artist": "やくしまるえつこ",
+      "count": 11
+    },
+    {
       "title": "八月の夜",
       "artist": "SILENT SIREN",
       "count": 11
@@ -1254,6 +1259,11 @@
       "count": 10
     },
     {
+      "title": "マーメイドシアター",
+      "artist": "奏音69",
+      "count": 10
+    },
+    {
       "title": "メイジ・オブ・ヴァイオレット",
       "artist": "紫咲シオン",
       "count": 10
@@ -1266,11 +1276,6 @@
     {
       "title": "ヴァンパイア",
       "artist": "DECO*27",
-      "count": 10
-    },
-    {
-      "title": "ヴィーナスとジーザス",
-      "artist": "やくしまるえつこ",
       "count": 10
     },
     {
@@ -1376,11 +1381,6 @@
     {
       "title": "テルーの唄",
       "artist": "手嶌葵",
-      "count": 9
-    },
-    {
-      "title": "マーメイドシアター",
-      "artist": "奏音69",
       "count": 9
     },
     {
@@ -1536,6 +1536,11 @@
     {
       "title": "One Last Kiss",
       "artist": "宇多田ヒカル",
+      "count": 8
+    },
+    {
+      "title": "Os 宇宙人",
+      "artist": "エリオをかまってちゃん",
       "count": 8
     },
     {
@@ -1714,6 +1719,11 @@
       "count": 8
     },
     {
+      "title": "ローリンガール",
+      "artist": "wowaka",
+      "count": 8
+    },
+    {
       "title": "世界のつづき",
       "artist": "Ado",
       "count": 8
@@ -1736,6 +1746,11 @@
     {
       "title": "嵐の中で輝いて",
       "artist": "米倉千尋",
+      "count": 8
+    },
+    {
+      "title": "快晴",
+      "artist": "Orangestar",
       "count": 8
     },
     {
@@ -1841,11 +1856,6 @@
     {
       "title": "Gimme×Gimme",
       "artist": "八王子P,Giga",
-      "count": 7
-    },
-    {
-      "title": "Os 宇宙人",
-      "artist": "エリオをかまってちゃん",
       "count": 7
     },
     {
@@ -1974,11 +1984,6 @@
       "count": 7
     },
     {
-      "title": "ローリンガール",
-      "artist": "wowaka",
-      "count": 7
-    },
-    {
       "title": "乙女解剖",
       "artist": "DECO*27",
       "count": 7
@@ -2026,11 +2031,6 @@
     {
       "title": "季節は次々死んでいく",
       "artist": "amazarashi",
-      "count": 7
-    },
-    {
-      "title": "快晴",
-      "artist": "Orangestar",
       "count": 7
     },
     {
@@ -2301,6 +2301,11 @@
     {
       "title": "シニカルナイトプラン",
       "artist": "Ayase",
+      "count": 6
+    },
+    {
+      "title": "シリョクケンサ",
+      "artist": "40mP",
       "count": 6
     },
     {
@@ -2771,11 +2776,6 @@
     {
       "title": "サラマンダー",
       "artist": "DECO*27",
-      "count": 5
-    },
-    {
-      "title": "シリョクケンサ",
-      "artist": "40mP",
       "count": 5
     },
     {
@@ -5394,6 +5394,11 @@
       "count": 2
     },
     {
+      "title": "シンデレラボーイ",
+      "artist": "Saucy Dog",
+      "count": 2
+    },
+    {
       "title": "ジャンキーダウン",
       "artist": "Fushi",
       "count": 2
@@ -6204,6 +6209,11 @@
       "count": 1
     },
     {
+      "title": "DOGMA",
+      "artist": "wotaku",
+      "count": 1
+    },
+    {
       "title": "Dear",
       "artist": "19's Sound Factory",
       "count": 1
@@ -6981,11 +6991,6 @@
     {
       "title": "シンクロマニカ",
       "artist": "ねごと",
-      "count": 1
-    },
-    {
-      "title": "シンデレラボーイ",
-      "artist": "Saucy Dog",
       "count": 1
     },
     {
