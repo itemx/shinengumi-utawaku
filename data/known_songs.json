@@ -1,12 +1,12 @@
 {
-  "totalEntries": 1604,
-  "uniqueTitles": 1594,
+  "totalEntries": 1605,
+  "uniqueTitles": 1595,
   "uniqueArtists": 705,
   "songs": [
     {
       "title": "All Alone With You",
       "artist": "EGOIST",
-      "count": 44
+      "count": 45
     },
     {
       "title": "花に亡霊",
@@ -16,6 +16,11 @@
     {
       "title": "少女レイ",
       "artist": "みきとP",
+      "count": 39
+    },
+    {
+      "title": "月光食堂",
+      "artist": "ぬー (古川本舗)",
       "count": 38
     },
     {
@@ -24,28 +29,28 @@
       "count": 37
     },
     {
-      "title": "月光食堂",
-      "artist": "ぬー (古川本舗)",
-      "count": 36
-    },
-    {
       "title": "君の知らない物語",
       "artist": "ryo (supercell)",
-      "count": 35
-    },
-    {
-      "title": "晴る",
-      "artist": "ヨルシカ",
-      "count": 34
+      "count": 36
     },
     {
       "title": "月のワルツ",
       "artist": "諫山実生",
-      "count": 34
+      "count": 35
     },
     {
       "title": "深海のリトルクライ",
       "artist": "sasakure.UK",
+      "count": 35
+    },
+    {
+      "title": "ロンリーユニバース",
+      "artist": "Aqu3ra",
+      "count": 34
+    },
+    {
+      "title": "晴る",
+      "artist": "ヨルシカ",
       "count": 34
     },
     {
@@ -54,9 +59,9 @@
       "count": 33
     },
     {
-      "title": "ロンリーユニバース",
-      "artist": "Aqu3ra",
-      "count": 33
+      "title": "おやすみ泣き声、さよなら歌姫",
+      "artist": "クリープハイプ",
+      "count": 31
     },
     {
       "title": "斜陽",
@@ -69,11 +74,6 @@
       "count": 31
     },
     {
-      "title": "おやすみ泣き声、さよなら歌姫",
-      "artist": "クリープハイプ",
-      "count": 30
-    },
-    {
       "title": "創聖のアクエリオン",
       "artist": "AKINO",
       "count": 30
@@ -84,23 +84,28 @@
       "count": 29
     },
     {
+      "title": "サリシノハラ",
+      "artist": "みきとP",
+      "count": 29
+    },
+    {
       "title": "変わらないもの",
       "artist": "奥華子",
       "count": 29
     },
     {
-      "title": "アルジャーノン",
-      "artist": "ヨルシカ",
-      "count": 28
-    },
-    {
-      "title": "サリシノハラ",
-      "artist": "みきとP",
-      "count": 28
-    },
-    {
       "title": "夜明けと蛍",
       "artist": "n-buna",
+      "count": 29
+    },
+    {
+      "title": "星降る海",
+      "artist": "月見ヤチヨ",
+      "count": 29
+    },
+    {
+      "title": "アルジャーノン",
+      "artist": "ヨルシカ",
       "count": 28
     },
     {
@@ -111,11 +116,6 @@
     {
       "title": "忘れじの言の葉",
       "artist": "未来古代楽団",
-      "count": 28
-    },
-    {
-      "title": "星降る海",
-      "artist": "月見ヤチヨ",
       "count": 28
     },
     {
@@ -169,8 +169,18 @@
       "count": 24
     },
     {
+      "title": "死にゆく季節のきみへ",
+      "artist": "麻枝准×やなぎなぎ",
+      "count": 24
+    },
+    {
       "title": "Calc.",
       "artist": "ジミーサムP",
+      "count": 23
+    },
+    {
+      "title": "アクアテラリウム",
+      "artist": "やなぎなぎ",
       "count": 23
     },
     {
@@ -204,8 +214,8 @@
       "count": 22
     },
     {
-      "title": "死にゆく季節のきみへ",
-      "artist": "麻枝准×やなぎなぎ",
+      "title": "吉原ラメント",
+      "artist": "亜沙",
       "count": 22
     },
     {
@@ -224,8 +234,13 @@
       "count": 21
     },
     {
-      "title": "アクアテラリウム",
-      "artist": "やなぎなぎ",
+      "title": "からくりピエロ",
+      "artist": "40mP",
+      "count": 21
+    },
+    {
+      "title": "ハロ/ハワユ",
+      "artist": "ナノウ",
       "count": 21
     },
     {
@@ -234,8 +249,8 @@
       "count": 21
     },
     {
-      "title": "吉原ラメント",
-      "artist": "亜沙",
+      "title": "帝国少女",
+      "artist": "R Sound Design",
       "count": 21
     },
     {
@@ -259,13 +274,13 @@
       "count": 20
     },
     {
-      "title": "ハイドアンド・シーク",
-      "artist": "19's Sound Factory",
+      "title": "コネクト",
+      "artist": "ClariS",
       "count": 20
     },
     {
-      "title": "ハロ/ハワユ",
-      "artist": "ナノウ",
+      "title": "ハイドアンド・シーク",
+      "artist": "19's Sound Factory",
       "count": 20
     },
     {
@@ -314,11 +329,6 @@
       "count": 19
     },
     {
-      "title": "からくりピエロ",
-      "artist": "40mP",
-      "count": 19
-    },
-    {
       "title": "さようなら、花泥棒さん",
       "artist": "メル",
       "count": 19
@@ -334,11 +344,6 @@
       "count": 19
     },
     {
-      "title": "コネクト",
-      "artist": "ClariS",
-      "count": 19
-    },
-    {
       "title": "ネクロネイディア",
       "artist": "渉海よひら",
       "count": 19
@@ -349,8 +354,8 @@
       "count": 19
     },
     {
-      "title": "帝国少女",
-      "artist": "R Sound Design",
+      "title": "鏡面の波",
+      "artist": "YURiKA",
       "count": 19
     },
     {
@@ -379,8 +384,18 @@
       "count": 18
     },
     {
+      "title": "ワールド・ランプシェード",
+      "artist": "buzzG",
+      "count": 18
+    },
+    {
       "title": "一番の宝物",
       "artist": "Girls Dead Monster",
+      "count": 18
+    },
+    {
+      "title": "夏恋花火",
+      "artist": "40mP",
       "count": 18
     },
     {
@@ -399,11 +414,6 @@
       "count": 18
     },
     {
-      "title": "鏡面の波",
-      "artist": "YURiKA",
-      "count": 18
-    },
-    {
       "title": "雨とカプチーノ",
       "artist": "ヨルシカ",
       "count": 18
@@ -419,13 +429,18 @@
       "count": 17
     },
     {
-      "title": "ワールド・ランプシェード",
-      "artist": "buzzG",
+      "title": "シリウスの心臓",
+      "artist": "ヰ世界情緒",
       "count": 17
     },
     {
-      "title": "夏恋花火",
-      "artist": "40mP",
+      "title": "ヒステリックナイトガール",
+      "artist": "PSYQUI",
+      "count": 17
+    },
+    {
+      "title": "心拍数♯0822",
+      "artist": "蝶々P",
       "count": 17
     },
     {
@@ -469,18 +484,8 @@
       "count": 16
     },
     {
-      "title": "シリウスの心臓",
-      "artist": "ヰ世界情緒",
-      "count": 16
-    },
-    {
       "title": "スカー",
       "artist": "キタニタツヤ",
-      "count": 16
-    },
-    {
-      "title": "ヒステリックナイトガール",
-      "artist": "PSYQUI",
       "count": 16
     },
     {
@@ -504,11 +509,6 @@
       "count": 16
     },
     {
-      "title": "心拍数♯0822",
-      "artist": "蝶々P",
-      "count": 16
-    },
-    {
       "title": "振り向いてGOD",
       "artist": "涼風しとら",
       "count": 16
@@ -529,6 +529,11 @@
       "count": 16
     },
     {
+      "title": "青のすみか",
+      "artist": "キタニタツヤ",
+      "count": 16
+    },
+    {
       "title": "青春コンプレックス",
       "artist": "結束バンド",
       "count": 16
@@ -546,6 +551,11 @@
     {
       "title": "アスノヨゾラ哨戒班",
       "artist": "Orangestar",
+      "count": 15
+    },
+    {
+      "title": "カタオモイ",
+      "artist": "Aimer",
       "count": 15
     },
     {
@@ -589,11 +599,6 @@
       "count": 15
     },
     {
-      "title": "青のすみか",
-      "artist": "キタニタツヤ",
-      "count": 15
-    },
-    {
       "title": "風になる",
       "artist": "つじあやの",
       "count": 15
@@ -626,11 +631,6 @@
     {
       "title": "ただ声一つ",
       "artist": "ロクデナシ",
-      "count": 14
-    },
-    {
-      "title": "カタオモイ",
-      "artist": "Aimer",
       "count": 14
     },
     {
@@ -789,6 +789,11 @@
       "count": 13
     },
     {
+      "title": "怪獣の花唄",
+      "artist": "Vaundy",
+      "count": 13
+    },
+    {
       "title": "春擬き",
       "artist": "やなぎなぎ",
       "count": 13
@@ -829,6 +834,11 @@
       "count": 13
     },
     {
+      "title": "言って。",
+      "artist": "ヨルシカ",
+      "count": 13
+    },
+    {
       "title": "ADAMAS",
       "artist": "LiSA",
       "count": 12
@@ -841,6 +851,11 @@
     {
       "title": "HOME",
       "artist": "古川本舗",
+      "count": 12
+    },
+    {
+      "title": "Hello, Worker",
+      "artist": "KEI",
       "count": 12
     },
     {
@@ -949,11 +964,6 @@
       "count": 12
     },
     {
-      "title": "怪獣の花唄",
-      "artist": "Vaundy",
-      "count": 12
-    },
-    {
       "title": "想いを巡らす100の事象",
       "artist": "EGOIST",
       "count": 12
@@ -984,11 +994,6 @@
       "count": 12
     },
     {
-      "title": "言って。",
-      "artist": "ヨルシカ",
-      "count": 12
-    },
-    {
       "title": "Burn My Universe",
       "artist": "麻枝准×やなぎなぎ",
       "count": 11
@@ -1001,11 +1006,6 @@
     {
       "title": "CHE.R.RY",
       "artist": "YUI",
-      "count": 11
-    },
-    {
-      "title": "Hello, Worker",
-      "artist": "KEI",
       "count": 11
     },
     {
@@ -1209,6 +1209,11 @@
       "count": 10
     },
     {
+      "title": "rain stops, good-bye",
+      "artist": "におP",
+      "count": 10
+    },
+    {
       "title": "unlasting",
       "artist": "LiSA",
       "count": 10
@@ -1284,13 +1289,33 @@
       "count": 10
     },
     {
+      "title": "ユキトキ",
+      "artist": "やなぎなぎ",
+      "count": 10
+    },
+    {
       "title": "ヴァンパイア",
       "artist": "DECO*27",
       "count": 10
     },
     {
+      "title": "回る空うさぎ",
+      "artist": "Orangestar",
+      "count": 10
+    },
+    {
+      "title": "夜もすがら君想ふ",
+      "artist": "西沢さんP",
+      "count": 10
+    },
+    {
       "title": "新時代",
       "artist": "Ado",
+      "count": 10
+    },
+    {
+      "title": "明日への手紙",
+      "artist": "手嶌葵",
       "count": 10
     },
     {
@@ -1336,11 +1361,6 @@
     {
       "title": "over and over",
       "artist": "やなぎなぎ",
-      "count": 9
-    },
-    {
-      "title": "rain stops, good-bye",
-      "artist": "におP",
       "count": 9
     },
     {
@@ -1409,11 +1429,6 @@
       "count": 9
     },
     {
-      "title": "ユキトキ",
-      "artist": "やなぎなぎ",
-      "count": 9
-    },
-    {
       "title": "ライオン",
       "artist": "May'n & 中島愛",
       "count": 9
@@ -1444,18 +1459,8 @@
       "count": 9
     },
     {
-      "title": "回る空うさぎ",
-      "artist": "Orangestar",
-      "count": 9
-    },
-    {
       "title": "垂直落下",
       "artist": "傘村トータ",
-      "count": 9
-    },
-    {
-      "title": "夜もすがら君想ふ",
-      "artist": "西沢さんP",
       "count": 9
     },
     {
@@ -1481,11 +1486,6 @@
     {
       "title": "愛言葉IV",
       "artist": "DECO*27",
-      "count": 9
-    },
-    {
-      "title": "明日への手紙",
-      "artist": "手嶌葵",
       "count": 9
     },
     {
@@ -1659,6 +1659,11 @@
       "count": 8
     },
     {
+      "title": "かくれんぼ",
+      "artist": "AliA",
+      "count": 8
+    },
+    {
       "title": "たばこ",
       "artist": "コレサワ",
       "count": 8
@@ -1804,6 +1809,16 @@
       "count": 8
     },
     {
+      "title": "水平線",
+      "artist": "back number",
+      "count": 8
+    },
+    {
+      "title": "海の幽霊",
+      "artist": "米津玄師",
+      "count": 8
+    },
+    {
       "title": "深海少女",
       "artist": "ゆうゆ",
       "count": 8
@@ -1939,11 +1954,6 @@
       "count": 7
     },
     {
-      "title": "かくれんぼ",
-      "artist": "AliA",
-      "count": 7
-    },
-    {
       "title": "それを愛と呼ぶなら",
       "artist": "Uru",
       "count": 7
@@ -2024,6 +2034,11 @@
       "count": 7
     },
     {
+      "title": "ワンダーステラ",
+      "artist": "fhána",
+      "count": 7
+    },
+    {
       "title": "乙女解剖",
       "artist": "DECO*27",
       "count": 7
@@ -2091,11 +2106,6 @@
     {
       "title": "気まぐれロマンティック",
       "artist": "いきものがかり",
-      "count": 7
-    },
-    {
-      "title": "水平線",
-      "artist": "back number",
       "count": 7
     },
     {
@@ -2256,6 +2266,11 @@
     {
       "title": "SAKURAグッバイ",
       "artist": "SCANDAL",
+      "count": 6
+    },
+    {
+      "title": "Unhappy Light",
+      "artist": "月村手毬",
       "count": 6
     },
     {
@@ -2434,11 +2449,6 @@
       "count": 6
     },
     {
-      "title": "ワンダーステラ",
-      "artist": "fhána",
-      "count": 6
-    },
-    {
       "title": "乱舞のメロディ",
       "artist": "シド",
       "count": 6
@@ -2521,11 +2531,6 @@
     {
       "title": "残機",
       "artist": "ずっと真夜中でいいのに。",
-      "count": 6
-    },
-    {
-      "title": "海の幽霊",
-      "artist": "米津玄師",
       "count": 6
     },
     {
@@ -2861,6 +2866,11 @@
     {
       "title": "トリカゴ",
       "artist": "XX:me",
+      "count": 5
+    },
+    {
+      "title": "ハナミズキ",
+      "artist": "一青窈",
       "count": 5
     },
     {
@@ -3254,11 +3264,6 @@
       "count": 4
     },
     {
-      "title": "Unhappy Light",
-      "artist": "月村手毬",
-      "count": 4
-    },
-    {
       "title": "adrenaline!!!",
       "artist": "TrySail",
       "count": 4
@@ -3451,11 +3456,6 @@
     {
       "title": "ノーザンクロス",
       "artist": "シェリル・ノーム starring May'n",
-      "count": 4
-    },
-    {
-      "title": "ハナミズキ",
-      "artist": "一青窈",
       "count": 4
     },
     {
@@ -4974,6 +4974,11 @@
       "count": 2
     },
     {
+      "title": "I LOVE YOU",
+      "artist": "クリス・ハート",
+      "count": 2
+    },
+    {
       "title": "L.L.L",
       "artist": "MYTH & ROID",
       "count": 2
@@ -6284,6 +6289,11 @@
       "count": 1
     },
     {
+      "title": "Flower Raft",
+      "artist": "Orangestar",
+      "count": 1
+    },
+    {
       "title": "Follow Me",
       "artist": "E-girls",
       "count": 1
@@ -6336,11 +6346,6 @@
     {
       "title": "Hi-Five",
       "artist": "ME:I",
-      "count": 1
-    },
-    {
-      "title": "I LOVE YOU",
-      "artist": "クリス・ハート",
       "count": 1
     },
     {
