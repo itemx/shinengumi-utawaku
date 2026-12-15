@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1615,
-  "uniqueTitles": 1600,
-  "uniqueArtists": 709,
+  "totalEntries": 1604,
+  "uniqueTitles": 1594,
+  "uniqueArtists": 705,
   "songs": [
     {
       "title": "All Alone With You",
@@ -39,13 +39,13 @@
       "count": 34
     },
     {
-      "title": "月のワルツ",
-      "artist": "諫山実生",
-      "count": 33
-    },
-    {
       "title": "深海のリトルクライ",
       "artist": "sasakure.UK",
+      "count": 34
+    },
+    {
+      "title": "月のワルツ",
+      "artist": "諫山実生",
       "count": 33
     },
     {
@@ -199,6 +199,11 @@
       "count": 22
     },
     {
+      "title": "死にゆく季節のきみへ",
+      "artist": "麻枝准×やなぎなぎ",
+      "count": 22
+    },
+    {
       "title": "眠れぬ月夜のランデブー",
       "artist": "涼風しとら",
       "count": 22
@@ -234,11 +239,6 @@
       "count": 21
     },
     {
-      "title": "死にゆく季節のきみへ",
-      "artist": "麻枝准×やなぎなぎ",
-      "count": 21
-    },
-    {
       "title": "花の塔",
       "artist": "さユり",
       "count": 21
@@ -256,6 +256,11 @@
     {
       "title": "カラフル",
       "artist": "ClariS",
+      "count": 20
+    },
+    {
+      "title": "ハイドアンド・シーク",
+      "artist": "19's Sound Factory",
       "count": 20
     },
     {
@@ -326,11 +331,6 @@
     {
       "title": "ネクロネイディア",
       "artist": "渉海よひら",
-      "count": 19
-    },
-    {
-      "title": "ハイドアンド・シーク",
-      "artist": "19's Sound Factory",
       "count": 19
     },
     {
@@ -649,6 +649,11 @@
       "count": 14
     },
     {
+      "title": "六兆年と一夜物語",
+      "artist": "kemu",
+      "count": 14
+    },
+    {
       "title": "勇者",
       "artist": "YOASOBI",
       "count": 14
@@ -761,11 +766,6 @@
     {
       "title": "ロミオとシンデレラ",
       "artist": "doriko",
-      "count": 13
-    },
-    {
-      "title": "六兆年と一夜物語",
-      "artist": "kemu",
       "count": 13
     },
     {
@@ -984,6 +984,11 @@
       "count": 12
     },
     {
+      "title": "Burn My Universe",
+      "artist": "麻枝准×やなぎなぎ",
+      "count": 11
+    },
+    {
       "title": "CHAINSAW BLOOD",
       "artist": "Vaundy",
       "count": 11
@@ -996,6 +1001,11 @@
     {
       "title": "Hello, Worker",
       "artist": "KEI",
+      "count": 11
+    },
+    {
+      "title": "My Soul,Your Beats!",
+      "artist": "Lia",
       "count": 11
     },
     {
@@ -1179,18 +1189,8 @@
       "count": 10
     },
     {
-      "title": "Burn My Universe",
-      "artist": "麻枝准×やなぎなぎ",
-      "count": 10
-    },
-    {
       "title": "GIRAFFE BLUES",
       "artist": "ワルキューレ",
-      "count": 10
-    },
-    {
-      "title": "My Soul,Your Beats!",
-      "artist": "Lia",
       "count": 10
     },
     {
@@ -1794,6 +1794,11 @@
       "count": 8
     },
     {
+      "title": "月陽 - ツキアカリ -",
+      "artist": "みきとP",
+      "count": 8
+    },
+    {
       "title": "水の星へ愛をこめて",
       "artist": "森口博子",
       "count": 8
@@ -2076,11 +2081,6 @@
     {
       "title": "春を告げる",
       "artist": "yama",
-      "count": 7
-    },
-    {
-      "title": "月陽 - ツキアカリ -",
-      "artist": "みきとP",
       "count": 7
     },
     {
@@ -3759,6 +3759,11 @@
       "count": 4
     },
     {
+      "title": "未来予想図II",
+      "artist": "DREAMS COME TRUE",
+      "count": 4
+    },
+    {
       "title": "未熟DREAMER",
       "artist": "Aqours",
       "count": 4
@@ -4056,6 +4061,11 @@
     {
       "title": "Super Driver",
       "artist": "平野綾",
+      "count": 3
+    },
+    {
+      "title": "VAMPY",
+      "artist": "HIMEHINA",
       "count": 3
     },
     {
@@ -4669,11 +4679,6 @@
       "count": 3
     },
     {
-      "title": "未来予想図II",
-      "artist": "DREAMS COME TRUE",
-      "count": 3
-    },
-    {
       "title": "東京フラッシュ",
       "artist": "Vaundy",
       "count": 3
@@ -4716,6 +4721,11 @@
     {
       "title": "特捜戦隊デカレンジャー",
       "artist": "サイキックラバー",
+      "count": 3
+    },
+    {
+      "title": "狂乱 Hey Kids!!",
+      "artist": "THE ORAL CIGARETTES",
       "count": 3
     },
     {
@@ -5114,11 +5124,6 @@
       "count": 2
     },
     {
-      "title": "VAMPY",
-      "artist": "HIMEHINA",
-      "count": 2
-    },
-    {
       "title": "Wherever you are",
       "artist": "ONE OK ROCK",
       "count": 2
@@ -5401,6 +5406,11 @@
     {
       "title": "ココロナンセンス",
       "artist": "かいりきベア",
+      "count": 2
+    },
+    {
+      "title": "コードレス☆照れ☆PHONE",
+      "artist": "草壁ゆか (田村ゆかり)",
       "count": 2
     },
     {
@@ -5959,11 +5969,6 @@
       "count": 2
     },
     {
-      "title": "狂乱 Hey Kids!!",
-      "artist": "THE ORAL CIGARETTES",
-      "count": 2
-    },
-    {
       "title": "生きてこそ",
       "artist": "Kiroro",
       "count": 2
@@ -6171,11 +6176,6 @@
     {
       "title": "Biri-Biri",
       "artist": "YOASOBI",
-      "count": 1
-    },
-    {
-      "title": "Burn My Universe",
-      "artist": "麻枝准 × やなぎなぎ",
       "count": 1
     },
     {
@@ -6409,11 +6409,6 @@
       "count": 1
     },
     {
-      "title": "My Soul, Your Beats!",
-      "artist": "Lia",
-      "count": 1
-    },
-    {
       "title": "New Romantic Sailors",
       "artist": "Guilty Kiss",
       "count": 1
@@ -6626,11 +6621,6 @@
     {
       "title": "to the beginning",
       "artist": "Kalafina",
-      "count": 1
-    },
-    {
-      "title": "vampy",
-      "artist": "HIMEHINA",
       "count": 1
     },
     {
@@ -6984,16 +6974,6 @@
       "count": 1
     },
     {
-      "title": "コードレス☆照れ☆PHONE",
-      "artist": "草壁ゆか (田村ゆかり)",
-      "count": 1
-    },
-    {
-      "title": "コードレス照れPHONE",
-      "artist": "草壁ゆか (田村ゆかり)",
-      "count": 1
-    },
-    {
       "title": "コールボーイ",
       "artist": "syudou",
       "count": 1
@@ -7176,11 +7156,6 @@
     {
       "title": "ハイタッチ!",
       "artist": "サトシ (松本梨香)&ヒカリ (豊口めぐみ)",
-      "count": 1
-    },
-    {
-      "title": "ハイドアンド・シーク",
-      "artist": "19 -iku-",
       "count": 1
     },
     {
@@ -7514,11 +7489,6 @@
       "count": 1
     },
     {
-      "title": "六兆年と一夜物語",
-      "artist": "KEMU VOXX",
-      "count": 1
-    },
-    {
       "title": "凛として咲く花の如く",
       "artist": "紅色リトマス",
       "count": 1
@@ -7779,11 +7749,6 @@
       "count": 1
     },
     {
-      "title": "月陽 -ツキアカリ-",
-      "artist": "みきとP",
-      "count": 1
-    },
-    {
       "title": "木綿のハンカチーフ",
       "artist": "太田裕美",
       "count": 1
@@ -7791,11 +7756,6 @@
     {
       "title": "未体験HORIZON",
       "artist": "Aqours",
-      "count": 1
-    },
-    {
-      "title": "未来予想図 II",
-      "artist": "DREAMS COME TRUE",
       "count": 1
     },
     {
@@ -7829,11 +7789,6 @@
       "count": 1
     },
     {
-      "title": "死にゆく季節のきみへ",
-      "artist": "麻枝准 × やなぎなぎ",
-      "count": 1
-    },
-    {
       "title": "気分上々↑↑",
       "artist": "mihimaru GT",
       "count": 1
@@ -7854,18 +7809,8 @@
       "count": 1
     },
     {
-      "title": "深海のリトルクライ",
-      "artist": "sasakure .UK",
-      "count": 1
-    },
-    {
       "title": "深淵のデカダンス",
       "artist": "岡田梨央",
-      "count": 1
-    },
-    {
-      "title": "狂乱 Hey Ki/ds!!",
-      "artist": "THE ORAL CIGARETTES",
       "count": 1
     },
     {
@@ -8084,7 +8029,6 @@
     "10-FEET",
     "164",
     "1640mP (164x40mP)",
-    "19 -iku-",
     "19's Sound Factory",
     "23.exe",
     "40mP",
@@ -8201,7 +8145,6 @@
     "KAT-TUN",
     "KEI",
     "KELUN",
-    "KEMU VOXX",
     "KIRA",
     "KOKIA",
     "KOTOKO",
@@ -8359,7 +8302,6 @@
     "saiB",
     "samayuzame",
     "samfree",
-    "sasakure .UK",
     "sasakure.UK",
     "seiza",
     "serial TV drama",
@@ -8782,7 +8724,6 @@
     "鷹嶺ルイ",
     "鷺沢文香 (M・A・O)、速水奏 (飯田友子)、橘ありす (佐藤亜美菜)、塩見周子 (ルゥティン)、二宮飛鳥 (青木志貴)",
     "麦わらの一味 (田中真弓,中井和哉,岡村明美,山口勝平,平田広明,大谷育江,山口由里子,矢尾一樹,チョー)",
-    "麻枝准 × やなぎなぎ",
     "麻枝准×やなぎなぎ",
     "黒うさP",
     "黒うさぎ",

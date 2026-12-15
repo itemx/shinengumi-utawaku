@@ -275,7 +275,8 @@
     ],
     "月陽 - ツキアカリ -": [
       "月陽 - ツキアカリ -",
-      "月陽-ツキアカリ-"
+      "月陽-ツキアカリ-",
+      "月陽 -ツキアカリ-"
     ],
     "粛聖!! ロリ神レクイエム": [
       "粛聖!! ロリ神レクイエム",
@@ -369,6 +370,26 @@
     ],
     "夜もすがら君想ふ": [
       "夜もすがら 君想ふ"
+    ],
+    "My Soul,Your Beats!": [
+      "My Soul,Your Beats!",
+      "My Soul, Your Beats!"
+    ],
+    "VAMPY": [
+      "VAMPY",
+      "vampy"
+    ],
+    "コードレス☆照れ☆PHONE": [
+      "コードレス☆照れ☆PHONE",
+      "コードレス照れPHONE"
+    ],
+    "未来予想図II": [
+      "未来予想図II",
+      "未来予想図 II"
+    ],
+    "狂乱 Hey Kids!!": [
+      "狂乱 Hey Kids!!",
+      "狂乱 Hey Ki/ds!!"
     ]
   },
   "artists": {
@@ -527,7 +548,8 @@
     ],
     "sasakure.UK": [
       "sasakure.UK",
-      "sasakure. UK"
+      "sasakure. UK",
+      "sasakure .UK"
     ],
     "koyori (電ポルP)": [
       "koyori (電ポルP)",
@@ -704,7 +726,8 @@
       "mao,ひまわりキッズ"
     ],
     "麻枝准×やなぎなぎ": [
-      "麻枝 准 × やなぎなぎ"
+      "麻枝 准 × やなぎなぎ",
+      "麻枝准 × やなぎなぎ"
     ],
     "buzzG": [
       "BuzzG"
@@ -717,6 +740,9 @@
     ],
     "Orangestar": [
       "orangester"
+    ],
+    "kemu": [
+      "KEMU VOXX"
     ]
   },
   "song_artists": {
@@ -776,6 +802,9 @@
     },
     "キューティーハニー": {
       "倖田來未": "前川陽子"
+    },
+    "ハイドアンド・シーク": {
+      "19 -iku-": "19's Sound Factory"
     }
   }
 }
