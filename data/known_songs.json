@@ -1,6 +1,6 @@
 {
-  "totalEntries": 1605,
-  "uniqueTitles": 1595,
+  "totalEntries": 1606,
+  "uniqueTitles": 1596,
   "uniqueArtists": 705,
   "songs": [
     {
@@ -34,6 +34,11 @@
       "count": 36
     },
     {
+      "title": "ロンリーユニバース",
+      "artist": "Aqu3ra",
+      "count": 35
+    },
+    {
       "title": "月のワルツ",
       "artist": "諫山実生",
       "count": 35
@@ -42,11 +47,6 @@
       "title": "深海のリトルクライ",
       "artist": "sasakure.UK",
       "count": 35
-    },
-    {
-      "title": "ロンリーユニバース",
-      "artist": "Aqu3ra",
-      "count": 34
     },
     {
       "title": "晴る",
@@ -99,6 +99,11 @@
       "count": 29
     },
     {
+      "title": "忘れじの言の葉",
+      "artist": "未来古代楽団",
+      "count": 29
+    },
+    {
       "title": "星降る海",
       "artist": "月見ヤチヨ",
       "count": 29
@@ -111,11 +116,6 @@
     {
       "title": "少女S",
       "artist": "SCANDAL",
-      "count": 28
-    },
-    {
-      "title": "忘れじの言の葉",
-      "artist": "未来古代楽団",
       "count": 28
     },
     {
@@ -624,6 +624,11 @@
       "count": 14
     },
     {
+      "title": "give it back",
+      "artist": "Cö shu Nie",
+      "count": 14
+    },
+    {
       "title": "それがあなたの幸せとしても",
       "artist": "Heavenz",
       "count": 14
@@ -684,6 +689,11 @@
       "count": 14
     },
     {
+      "title": "曖昧劣情Lover",
+      "artist": "koyori (電ポルP)",
+      "count": 14
+    },
+    {
       "title": "櫂",
       "artist": "ヨルシカ",
       "count": 14
@@ -734,13 +744,13 @@
       "count": 13
     },
     {
-      "title": "give it back",
-      "artist": "Cö shu Nie",
+      "title": "アイネクライネ",
+      "artist": "米津玄師",
       "count": 13
     },
     {
-      "title": "アイネクライネ",
-      "artist": "米津玄師",
+      "title": "アルビレオ",
+      "artist": "ロクデナシ",
       "count": 13
     },
     {
@@ -751,6 +761,11 @@
     {
       "title": "キミソラキセキ",
       "artist": "EGOIST",
+      "count": 13
+    },
+    {
+      "title": "スピカ",
+      "artist": "ロクデナシ",
       "count": 13
     },
     {
@@ -796,11 +811,6 @@
     {
       "title": "春擬き",
       "artist": "やなぎなぎ",
-      "count": 13
-    },
-    {
-      "title": "曖昧劣情Lover",
-      "artist": "koyori (電ポルP)",
       "count": 13
     },
     {
@@ -894,18 +904,8 @@
       "count": 12
     },
     {
-      "title": "アルビレオ",
-      "artist": "ロクデナシ",
-      "count": 12
-    },
-    {
       "title": "アンノウン・マザーグース",
       "artist": "wowaka",
-      "count": 12
-    },
-    {
-      "title": "スピカ",
-      "artist": "ロクデナシ",
       "count": 12
     },
     {
@@ -1219,6 +1219,11 @@
       "count": 10
     },
     {
+      "title": "いえない",
+      "artist": "ひらぎ",
+      "count": 10
+    },
+    {
       "title": "そばかす",
       "artist": "JUDY AND MARY",
       "count": 10
@@ -1374,11 +1379,6 @@
       "count": 9
     },
     {
-      "title": "いえない",
-      "artist": "ひらぎ",
-      "count": 9
-    },
-    {
       "title": "いろは唄",
       "artist": "銀サク",
       "count": 9
@@ -1431,6 +1431,11 @@
     {
       "title": "ライオン",
       "artist": "May'n & 中島愛",
+      "count": 9
+    },
+    {
+      "title": "リードコントロール",
+      "artist": "なるみや",
       "count": 9
     },
     {
@@ -1694,6 +1699,11 @@
       "count": 8
     },
     {
+      "title": "イスカリオテの晩餐.log",
+      "artist": "春浅葱",
+      "count": 8
+    },
+    {
       "title": "カサブタ",
       "artist": "千綿偉功",
       "count": 8
@@ -1746,11 +1756,6 @@
     {
       "title": "ラヴィ",
       "artist": "すりぃ",
-      "count": 8
-    },
-    {
-      "title": "リードコントロール",
-      "artist": "なるみや",
       "count": 8
     },
     {
@@ -1971,11 +1976,6 @@
     {
       "title": "アイディスマイル",
       "artist": "とあ",
-      "count": 7
-    },
-    {
-      "title": "イスカリオテの晩餐.log",
-      "artist": "春浅葱",
       "count": 7
     },
     {
@@ -2366,6 +2366,11 @@
     {
       "title": "ジェットロケット",
       "artist": "LiSA",
+      "count": 6
+    },
+    {
+      "title": "スキスキ絶頂症",
+      "artist": "koyori (電ポルP)",
       "count": 6
     },
     {
@@ -2826,11 +2831,6 @@
     {
       "title": "シンメトリー",
       "artist": "ReGLOSS",
-      "count": 5
-    },
-    {
-      "title": "スキスキ絶頂症",
-      "artist": "koyori (電ポルP)",
       "count": 5
     },
     {
@@ -4474,6 +4474,11 @@
       "count": 3
     },
     {
+      "title": "ラムネ",
+      "artist": "Aqu3ra",
+      "count": 3
+    },
+    {
       "title": "ロックな君とはお別れだ",
       "artist": "ツユ",
       "count": 3
@@ -5681,11 +5686,6 @@
     {
       "title": "ラムのラブソング",
       "artist": "松谷祐子",
-      "count": 2
-    },
-    {
-      "title": "ラムネ",
-      "artist": "Aqu3ra",
       "count": 2
     },
     {
@@ -7576,6 +7576,11 @@
     {
       "title": "夜撫でるメノウ",
       "artist": "Ayase",
+      "count": 1
+    },
+    {
+      "title": "夢をみせて",
+      "artist": "Cö shu Nie",
       "count": 1
     },
     {

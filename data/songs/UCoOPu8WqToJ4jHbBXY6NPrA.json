@@ -1,7 +1,7 @@
 {
   "channelId": "UCoOPu8WqToJ4jHbBXY6NPrA",
   "channelName": "Yohira ch. 渉海よひら",
-  "lastFetched": "2026-12-15T02:55:19.514974+00:00",
+  "lastFetched": "2026-12-15T04:43:05.328631+00:00",
   "videos": [
     {
       "videoId": "219A9mHxvkw",
@@ -30443,6 +30443,123 @@
         }
       ],
       "sourceCommentId": "manual",
+      "type": "stream"
+    },
+    {
+      "videoId": "nNB0DHe9qHU",
+      "title": "【歌枠】 眠れない夜、深い海へ🧊◦°  心が浄化される魅惑の歌声 ≀ Singing Stream【VTuber/配信中】",
+      "publishedAt": "2026-12-13T05:24:52Z",
+      "songs": [
+        {
+          "timestamp": "10:26",
+          "seconds": 626,
+          "title": "夢をみせて",
+          "titleRaw": "夢をみせて",
+          "artist": "Cö shu Nie",
+          "artistRaw": "Cö shu Nie",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=626"
+        },
+        {
+          "timestamp": "15:32",
+          "seconds": 932,
+          "title": "give it back",
+          "titleRaw": "give it back",
+          "artist": "Cö shu Nie",
+          "artistRaw": "Cö shu Nie",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=932"
+        },
+        {
+          "timestamp": "19:06",
+          "seconds": 1146,
+          "title": "忘れじの言の葉",
+          "titleRaw": "忘れじの言の葉",
+          "artist": "未来古代楽団",
+          "artistRaw": "未来古代楽団",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=1146"
+        },
+        {
+          "timestamp": "23:01",
+          "seconds": 1381,
+          "title": "ロンリーユニバース",
+          "titleRaw": "ロンリーユニバース",
+          "artist": "Aqu3ra",
+          "artistRaw": "Aqu3ra",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=1381"
+        },
+        {
+          "timestamp": "26:41",
+          "seconds": 1601,
+          "title": "ラムネ",
+          "titleRaw": "ラムネ",
+          "artist": "Aqu3ra",
+          "artistRaw": "Aqu3ra",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=1601"
+        },
+        {
+          "timestamp": "41:41",
+          "seconds": 2501,
+          "title": "リードコントロール",
+          "titleRaw": "リードコントロール",
+          "artist": "なるみや",
+          "artistRaw": "なるみや",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=2501"
+        },
+        {
+          "timestamp": "45:23",
+          "seconds": 2723,
+          "title": "スピカ",
+          "titleRaw": "スピカ",
+          "artist": "ロクデナシ",
+          "artistRaw": "ロクデナシ",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=2723"
+        },
+        {
+          "timestamp": "48:18",
+          "seconds": 2898,
+          "title": "アルビレオ",
+          "titleRaw": "アルビレオ",
+          "artist": "ロクデナシ",
+          "artistRaw": "ロクデナシ",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=2898"
+        },
+        {
+          "timestamp": "52:37",
+          "seconds": 3157,
+          "title": "曖昧劣情Lover",
+          "titleRaw": "曖昧劣情Lover",
+          "artist": "koyori (電ポルP)",
+          "artistRaw": "koyori (電ポルP)",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=3157"
+        },
+        {
+          "timestamp": "56:41",
+          "seconds": 3401,
+          "title": "スキスキ絶頂症",
+          "titleRaw": "スキスキ絶頂症",
+          "artist": "koyori (電ポルP)",
+          "artistRaw": "koyori (電ポルP)",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=3401"
+        },
+        {
+          "timestamp": "1:03:23",
+          "seconds": 3803,
+          "title": "イスカリオテの晩餐.log",
+          "titleRaw": "イスカリオテの晩餐.log",
+          "artist": "春浅葱",
+          "artistRaw": "春浅葱",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=3803"
+        },
+        {
+          "timestamp": "1:07:35",
+          "seconds": 4055,
+          "title": "いえない",
+          "titleRaw": "いえない",
+          "artist": "ひらぎ",
+          "artistRaw": "ひらぎ",
+          "url": "https://youtu.be/nNB0DHe9qHU?t=4055"
+        }
+      ],
+      "sourceCommentId": "issue#206",
       "type": "stream"
     }
   ]
