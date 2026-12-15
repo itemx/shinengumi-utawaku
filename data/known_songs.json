@@ -31,7 +31,7 @@
     {
       "title": "君の知らない物語",
       "artist": "ryo (supercell)",
-      "count": 34
+      "count": 35
     },
     {
       "title": "晴る",
@@ -76,7 +76,7 @@
     {
       "title": "Across the world !!",
       "artist": "深淵組",
-      "count": 28
+      "count": 29
     },
     {
       "title": "おやすみ泣き声、さよなら歌姫",
@@ -99,6 +99,16 @@
       "count": 28
     },
     {
+      "title": "星降る海",
+      "artist": "月見ヤチヨ",
+      "count": 28
+    },
+    {
+      "title": "空色デイズ",
+      "artist": "中川翔子",
+      "count": 28
+    },
+    {
       "title": "サリシノハラ",
       "artist": "みきとP",
       "count": 27
@@ -111,16 +121,6 @@
     {
       "title": "夜明けと蛍",
       "artist": "n-buna",
-      "count": 27
-    },
-    {
-      "title": "星降る海",
-      "artist": "月見ヤチヨ",
-      "count": 27
-    },
-    {
-      "title": "空色デイズ",
-      "artist": "中川翔子",
       "count": 27
     },
     {
@@ -269,8 +269,18 @@
       "count": 20
     },
     {
+      "title": "死にゆく季節のきみへ",
+      "artist": "麻枝准×やなぎなぎ",
+      "count": 20
+    },
+    {
       "title": "紅蓮華",
       "artist": "LiSA",
+      "count": 20
+    },
+    {
+      "title": "花の塔",
+      "artist": "さユり",
       "count": 20
     },
     {
@@ -309,6 +319,16 @@
       "count": 19
     },
     {
+      "title": "コネクト",
+      "artist": "ClariS",
+      "count": 19
+    },
+    {
+      "title": "ネクロネイディア",
+      "artist": "渉海よひら",
+      "count": 19
+    },
+    {
       "title": "ハイドアンド・シーク",
       "artist": "19's Sound Factory",
       "count": 19
@@ -319,18 +339,8 @@
       "count": 19
     },
     {
-      "title": "死にゆく季節のきみへ",
-      "artist": "麻枝准×やなぎなぎ",
-      "count": 19
-    },
-    {
       "title": "花になって",
       "artist": "緑黄色社会",
-      "count": 19
-    },
-    {
-      "title": "花の塔",
-      "artist": "さユり",
       "count": 19
     },
     {
@@ -361,16 +371,6 @@
     {
       "title": "からくりピエロ",
       "artist": "40mP",
-      "count": 18
-    },
-    {
-      "title": "コネクト",
-      "artist": "ClariS",
-      "count": 18
-    },
-    {
-      "title": "ネクロネイディア",
-      "artist": "渉海よひら",
       "count": 18
     },
     {
@@ -444,6 +444,11 @@
       "count": 17
     },
     {
+      "title": "Catch the Moment",
+      "artist": "LiSA",
+      "count": 16
+    },
+    {
       "title": "HARUKAZE",
       "artist": "SCANDAL",
       "count": 16
@@ -451,6 +456,11 @@
     {
       "title": "Happiness Umbrella",
       "artist": "ロクデナシ",
+      "count": 16
+    },
+    {
+      "title": "ray",
+      "artist": "BUMP OF CHICKEN",
       "count": 16
     },
     {
@@ -476,6 +486,11 @@
     {
       "title": "ホタルノヒカリ",
       "artist": "いきものがかり",
+      "count": 16
+    },
+    {
+      "title": "地球最後の告白を",
+      "artist": "kemu",
       "count": 16
     },
     {
@@ -509,18 +524,8 @@
       "count": 16
     },
     {
-      "title": "Catch the Moment",
-      "artist": "LiSA",
-      "count": 15
-    },
-    {
       "title": "Planetes",
       "artist": "EGOIST",
-      "count": 15
-    },
-    {
-      "title": "ray",
-      "artist": "BUMP OF CHICKEN",
       "count": 15
     },
     {
@@ -556,11 +561,6 @@
     {
       "title": "二息歩行",
       "artist": "DECO*27",
-      "count": 15
-    },
-    {
-      "title": "地球最後の告白を",
-      "artist": "kemu",
       "count": 15
     },
     {
@@ -819,6 +819,11 @@
       "count": 12
     },
     {
+      "title": "EX-otogibanashi",
+      "artist": "ryo (supercell)",
+      "count": 12
+    },
+    {
       "title": "HOME",
       "artist": "古川本舗",
       "count": 12
@@ -831,6 +836,11 @@
     {
       "title": "ROCK-mode'18",
       "artist": "LiSA",
+      "count": 12
+    },
+    {
+      "title": "Remember",
+      "artist": "月見ヤチヨ",
       "count": 12
     },
     {
@@ -976,16 +986,6 @@
     {
       "title": "CHE.R.RY",
       "artist": "YUI",
-      "count": 11
-    },
-    {
-      "title": "EX-otogibanashi",
-      "artist": "ryo (supercell)",
-      "count": 11
-    },
-    {
-      "title": "Remember",
-      "artist": "月見ヤチヨ",
       "count": 11
     },
     {
@@ -1334,6 +1334,11 @@
       "count": 9
     },
     {
+      "title": "over and over",
+      "artist": "やなぎなぎ",
+      "count": 9
+    },
+    {
       "title": "secret base~君がくれたもの~",
       "artist": "ZONE",
       "count": 9
@@ -1559,6 +1564,11 @@
       "count": 8
     },
     {
+      "title": "Petals",
+      "artist": "Orangestar",
+      "count": 8
+    },
+    {
       "title": "Pray",
       "artist": "水樹奈々",
       "count": 8
@@ -1596,11 +1606,6 @@
     {
       "title": "more than words",
       "artist": "羊文学",
-      "count": 8
-    },
-    {
-      "title": "over and over",
-      "artist": "やなぎなぎ",
       "count": 8
     },
     {
@@ -1739,6 +1744,11 @@
       "count": 8
     },
     {
+      "title": "ワールドイズマイン CPK! Remix",
+      "artist": "ryo (supercell)",
+      "count": 8
+    },
+    {
       "title": "世界のつづき",
       "artist": "Ado",
       "count": 8
@@ -1874,11 +1884,6 @@
       "count": 7
     },
     {
-      "title": "Petals",
-      "artist": "Orangestar",
-      "count": 7
-    },
-    {
       "title": "Together",
       "artist": "あきよしふみえ",
       "count": 7
@@ -1999,11 +2004,6 @@
       "count": 7
     },
     {
-      "title": "ワールドイズマイン CPK! Remix",
-      "artist": "ryo (supercell)",
-      "count": 7
-    },
-    {
       "title": "乙女解剖",
       "artist": "DECO*27",
       "count": 7
@@ -2096,6 +2096,11 @@
     {
       "title": "真赤",
       "artist": "My Hair is Bad",
+      "count": 7
+    },
+    {
+      "title": "私は、わたしの事が好き。",
+      "artist": "HoneyWorks",
       "count": 7
     },
     {
@@ -2524,11 +2529,6 @@
       "count": 6
     },
     {
-      "title": "私は、わたしの事が好き。",
-      "artist": "HoneyWorks",
-      "count": 6
-    },
-    {
       "title": "紅蓮の弓矢",
       "artist": "Linked Horizon",
       "count": 6
@@ -2631,6 +2631,11 @@
     {
       "title": "MAD HEAD LOVE",
       "artist": "米津玄師",
+      "count": 5
+    },
+    {
+      "title": "OnyXXX",
+      "artist": "Black onyX",
       "count": 5
     },
     {
@@ -3181,11 +3186,6 @@
     {
       "title": "Meteor -ミーティア-",
       "artist": "T.M.Revolution",
-      "count": 4
-    },
-    {
-      "title": "OnyXXX",
-      "artist": "Black onyX",
       "count": 4
     },
     {
