@@ -29,6 +29,11 @@
       "count": 36
     },
     {
+      "title": "晴る",
+      "artist": "ヨルシカ",
+      "count": 33
+    },
+    {
       "title": "深海のリトルクライ",
       "artist": "sasakure.UK",
       "count": 33
@@ -36,11 +41,6 @@
     {
       "title": "君の知らない物語",
       "artist": "ryo (supercell)",
-      "count": 32
-    },
-    {
-      "title": "晴る",
-      "artist": "ヨルシカ",
       "count": 32
     },
     {
@@ -114,13 +114,13 @@
       "count": 27
     },
     {
-      "title": "星降る海",
-      "artist": "月見ヤチヨ",
-      "count": 26
-    },
-    {
       "title": "空色デイズ",
       "artist": "中川翔子",
+      "count": 27
+    },
+    {
+      "title": "星降る海",
+      "artist": "月見ヤチヨ",
       "count": 26
     },
     {
@@ -354,6 +354,11 @@
       "count": 18
     },
     {
+      "title": "さようなら、花泥棒さん",
+      "artist": "メル",
+      "count": 18
+    },
+    {
       "title": "コネクト",
       "artist": "ClariS",
       "count": 18
@@ -401,11 +406,6 @@
     {
       "title": "Ghost of a smile",
       "artist": "EGOIST",
-      "count": 17
-    },
-    {
-      "title": "さようなら、花泥棒さん",
-      "artist": "メル",
       "count": 17
     },
     {
@@ -549,6 +549,11 @@
       "count": 15
     },
     {
+      "title": "地球最後の告白を",
+      "artist": "kemu",
+      "count": 15
+    },
+    {
       "title": "心拍数♯0822",
       "artist": "蝶々P",
       "count": 15
@@ -594,6 +599,11 @@
       "count": 14
     },
     {
+      "title": "ray",
+      "artist": "BUMP OF CHICKEN",
+      "count": 14
+    },
+    {
       "title": "ただ声一つ",
       "artist": "ロクデナシ",
       "count": 14
@@ -614,13 +624,13 @@
       "count": 14
     },
     {
-      "title": "勇者",
-      "artist": "YOASOBI",
+      "title": "世界は恋に落ちている",
+      "artist": "CHiCO with HoneyWorks",
       "count": 14
     },
     {
-      "title": "地球最後の告白を",
-      "artist": "kemu",
+      "title": "勇者",
+      "artist": "YOASOBI",
       "count": 14
     },
     {
@@ -664,6 +674,11 @@
       "count": 13
     },
     {
+      "title": "SOS",
+      "artist": "黛冬優子",
+      "count": 13
+    },
+    {
       "title": "Song of journey",
       "artist": "涼風しとら",
       "count": 13
@@ -676,11 +691,6 @@
     {
       "title": "give it back",
       "artist": "Cö shu Nie",
-      "count": 13
-    },
-    {
-      "title": "ray",
-      "artist": "BUMP OF CHICKEN",
       "count": 13
     },
     {
@@ -731,11 +741,6 @@
     {
       "title": "ロミオとシンデレラ",
       "artist": "doriko",
-      "count": 13
-    },
-    {
-      "title": "世界は恋に落ちている",
-      "artist": "CHiCO with HoneyWorks",
       "count": 13
     },
     {
@@ -794,6 +799,11 @@
       "count": 13
     },
     {
+      "title": "蜜月アン・ドゥ・トロワ",
+      "artist": "DATEKEN",
+      "count": 13
+    },
+    {
       "title": "ADAMAS",
       "artist": "LiSA",
       "count": 12
@@ -816,11 +826,6 @@
     {
       "title": "ROCK-mode'18",
       "artist": "LiSA",
-      "count": 12
-    },
-    {
-      "title": "SOS",
-      "artist": "黛冬優子",
       "count": 12
     },
     {
@@ -954,11 +959,6 @@
       "count": 12
     },
     {
-      "title": "蜜月アン・ドゥ・トロワ",
-      "artist": "DATEKEN",
-      "count": 12
-    },
-    {
       "title": "CHAINSAW BLOOD",
       "artist": "Vaundy",
       "count": 11
@@ -1069,6 +1069,11 @@
       "count": 11
     },
     {
+      "title": "夕立のりぼん",
+      "artist": "みきとP",
+      "count": 11
+    },
+    {
       "title": "天ノ弱",
       "artist": "164",
       "count": 11
@@ -1141,6 +1146,11 @@
     {
       "title": "Burn My Universe",
       "artist": "麻枝准×やなぎなぎ",
+      "count": 10
+    },
+    {
+      "title": "EX-otogibanashi",
+      "artist": "ryo (supercell)",
       "count": 10
     },
     {
@@ -1269,11 +1279,6 @@
       "count": 10
     },
     {
-      "title": "夕立のりぼん",
-      "artist": "みきとP",
-      "count": 10
-    },
-    {
       "title": "心做し",
       "artist": "蝶々P",
       "count": 10
@@ -1309,8 +1314,8 @@
       "count": 9
     },
     {
-      "title": "EX-otogibanashi",
-      "artist": "ryo (supercell)",
+      "title": "G4L",
+      "artist": "Giga",
       "count": 9
     },
     {
@@ -1409,6 +1414,11 @@
       "count": 9
     },
     {
+      "title": "夜もすがら君想ふ",
+      "artist": "西沢さんP",
+      "count": 9
+    },
+    {
       "title": "妄想感傷代償連盟",
       "artist": "DECO*27",
       "count": 9
@@ -1489,11 +1499,6 @@
       "count": 8
     },
     {
-      "title": "G4L",
-      "artist": "Giga",
-      "count": 8
-    },
-    {
       "title": "GLAMOROUS SKY",
       "artist": "NANA starring MIKA NAKASHIMA",
       "count": 8
@@ -1544,6 +1549,11 @@
       "count": 8
     },
     {
+      "title": "RESISTER",
+      "artist": "ASCA",
+      "count": 8
+    },
+    {
       "title": "Rally Go Round",
       "artist": "LiSA",
       "count": 8
@@ -1555,6 +1565,11 @@
     },
     {
       "title": "Shouted Serenade",
+      "artist": "LiSA",
+      "count": 8
+    },
+    {
+      "title": "Thrill, Risk, Heartless",
       "artist": "LiSA",
       "count": 8
     },
@@ -1611,6 +1626,11 @@
     {
       "title": "ないない",
       "artist": "ReoNa",
+      "count": 8
+    },
+    {
+      "title": "アカイト",
+      "artist": "みきとP",
       "count": 8
     },
     {
@@ -1711,11 +1731,6 @@
     {
       "title": "回る空うさぎ",
       "artist": "Orangestar",
-      "count": 8
-    },
-    {
-      "title": "夜もすがら君想ふ",
-      "artist": "西沢さんP",
       "count": 8
     },
     {
@@ -1829,18 +1844,13 @@
       "count": 7
     },
     {
+      "title": "Os 宇宙人",
+      "artist": "エリオをかまってちゃん",
+      "count": 7
+    },
+    {
       "title": "POP IN 2",
       "artist": "B小町",
-      "count": 7
-    },
-    {
-      "title": "RESISTER",
-      "artist": "ASCA",
-      "count": 7
-    },
-    {
-      "title": "Thrill, Risk, Heartless",
-      "artist": "LiSA",
       "count": 7
     },
     {
@@ -1904,13 +1914,13 @@
       "count": 7
     },
     {
-      "title": "アカイト",
-      "artist": "みきとP",
+      "title": "イスカリオテの晩餐.log",
+      "artist": "春浅葱",
       "count": 7
     },
     {
-      "title": "イスカリオテの晩餐.log",
-      "artist": "春浅葱",
+      "title": "インタビュア",
+      "artist": "クワガタP",
       "count": 7
     },
     {
@@ -2174,11 +2184,6 @@
       "count": 6
     },
     {
-      "title": "Os 宇宙人",
-      "artist": "エリオをかまってちゃん",
-      "count": 6
-    },
-    {
       "title": "Paradisus-Paradoxum",
       "artist": "MYTH & ROID",
       "count": 6
@@ -2276,11 +2281,6 @@
     {
       "title": "イマジネーション",
       "artist": "SPYAIR",
-      "count": 6
-    },
-    {
-      "title": "インタビュア",
-      "artist": "クワガタP",
       "count": 6
     },
     {
@@ -3474,6 +3474,11 @@
       "count": 4
     },
     {
+      "title": "プレパレード",
+      "artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
+      "count": 4
+    },
+    {
       "title": "プロポーズ",
       "artist": "内緒のピアス",
       "count": 4
@@ -4404,11 +4409,6 @@
       "count": 3
     },
     {
-      "title": "プレパレード",
-      "artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
-      "count": 3
-    },
-    {
       "title": "ポニーテールとシュシュ",
       "artist": "AKB48",
       "count": 3
@@ -5094,6 +5094,11 @@
       "count": 2
     },
     {
+      "title": "a.m.3：21",
+      "artist": "yama",
+      "count": 2
+    },
+    {
       "title": "best day, best way",
       "artist": "LiSA",
       "count": 2
@@ -5106,6 +5111,11 @@
     {
       "title": "ignited -イグナイテッド-",
       "artist": "T.M.Revolution",
+      "count": 2
+    },
+    {
+      "title": "key plus words",
+      "artist": "平田志穂子",
       "count": 2
     },
     {
@@ -6534,11 +6544,6 @@
       "count": 1
     },
     {
-      "title": "a.m.3：21",
-      "artist": "yama",
-      "count": 1
-    },
-    {
       "title": "chocolate box",
       "artist": "dezzy (一億円P)",
       "count": 1
@@ -6561,11 +6566,6 @@
     {
       "title": "from the edge",
       "artist": "FictionJunction",
-      "count": 1
-    },
-    {
-      "title": "key plus words",
-      "artist": "平田志穂子",
       "count": 1
     },
     {
