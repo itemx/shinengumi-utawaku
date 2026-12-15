@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1601,
-  "uniqueTitles": 1587,
-  "uniqueArtists": 704,
+  "totalEntries": 1613,
+  "uniqueTitles": 1599,
+  "uniqueArtists": 707,
   "songs": [
     {
       "title": "All Alone With You",
@@ -139,6 +139,11 @@
       "count": 25
     },
     {
+      "title": "ANIMA",
+      "artist": "ReoNa",
+      "count": 24
+    },
+    {
       "title": "だから僕は音楽を辞めた",
       "artist": "ヨルシカ",
       "count": 24
@@ -152,11 +157,6 @@
       "title": "スーパー・ノヴァ",
       "artist": "古川本舗",
       "count": 24
-    },
-    {
-      "title": "ANIMA",
-      "artist": "ReoNa",
-      "count": 23
     },
     {
       "title": "Stellar Stellar",
@@ -234,6 +234,11 @@
       "count": 21
     },
     {
+      "title": "Tell Your World",
+      "artist": "kz (livetune)",
+      "count": 20
+    },
+    {
       "title": "oath sign",
       "artist": "LiSA",
       "count": 20
@@ -296,11 +301,6 @@
     {
       "title": "I beg you",
       "artist": "Aimer",
-      "count": 19
-    },
-    {
-      "title": "Tell Your World",
-      "artist": "kz (livetune)",
       "count": 19
     },
     {
@@ -639,6 +639,11 @@
       "count": 14
     },
     {
+      "title": "ロウワー",
+      "artist": "ぬゆり",
+      "count": 14
+    },
+    {
       "title": "勇者",
       "artist": "YOASOBI",
       "count": 14
@@ -671,6 +676,11 @@
     {
       "title": "-ERROR",
       "artist": "niki",
+      "count": 13
+    },
+    {
+      "title": "EX-otogibanashi",
+      "artist": "ryo (supercell)",
       "count": 13
     },
     {
@@ -739,8 +749,8 @@
       "count": 13
     },
     {
-      "title": "ロウワー",
-      "artist": "ぬゆり",
+      "title": "ルミナス",
+      "artist": "ClariS",
       "count": 13
     },
     {
@@ -816,11 +826,6 @@
     {
       "title": "Booo!",
       "artist": "西沢さんP",
-      "count": 12
-    },
-    {
-      "title": "EX-otogibanashi",
-      "artist": "ryo (supercell)",
       "count": 12
     },
     {
@@ -911,11 +916,6 @@
     {
       "title": "メリッサ",
       "artist": "ポルノグラフィティ",
-      "count": 12
-    },
-    {
-      "title": "ルミナス",
-      "artist": "ClariS",
       "count": 12
     },
     {
@@ -1409,6 +1409,16 @@
       "count": 9
     },
     {
+      "title": "レディメイド",
+      "artist": "Ado",
+      "count": 9
+    },
+    {
+      "title": "ワールドイズマイン CPK! Remix",
+      "artist": "ryo (supercell)",
+      "count": 9
+    },
+    {
       "title": "会いたくて",
       "artist": "Ado",
       "count": 9
@@ -1491,6 +1501,11 @@
     {
       "title": "秒針を噛む",
       "artist": "ずっと真夜中でいいのに。",
+      "count": 9
+    },
+    {
+      "title": "螺旋",
+      "artist": "9Lana",
       "count": 9
     },
     {
@@ -1734,18 +1749,8 @@
       "count": 8
     },
     {
-      "title": "レディメイド",
-      "artist": "Ado",
-      "count": 8
-    },
-    {
       "title": "ローリンガール",
       "artist": "wowaka",
-      "count": 8
-    },
-    {
-      "title": "ワールドイズマイン CPK! Remix",
-      "artist": "ryo (supercell)",
       "count": 8
     },
     {
@@ -1811,11 +1816,6 @@
     {
       "title": "花筏",
       "artist": "Orangestar",
-      "count": 8
-    },
-    {
-      "title": "螺旋",
-      "artist": "9Lana",
       "count": 8
     },
     {
@@ -1974,6 +1974,11 @@
       "count": 7
     },
     {
+      "title": "ドーナツホール 2024",
+      "artist": "米津玄師",
+      "count": 7
+    },
+    {
       "title": "バグ",
       "artist": "かいりきベア",
       "count": 7
@@ -2051,6 +2056,11 @@
     {
       "title": "季節は次々死んでいく",
       "artist": "amazarashi",
+      "count": 7
+    },
+    {
+      "title": "射手座午後九時Don't be late",
+      "artist": "シェリル・ノーム starring May'n",
       "count": 7
     },
     {
@@ -2359,11 +2369,6 @@
       "count": 6
     },
     {
-      "title": "ドーナツホール 2024",
-      "artist": "米津玄師",
-      "count": 6
-    },
-    {
       "title": "ハルジオン",
       "artist": "YOASOBI",
       "count": 6
@@ -2384,8 +2389,18 @@
       "count": 6
     },
     {
+      "title": "プラネテス",
+      "artist": "seiza",
+      "count": 6
+    },
+    {
       "title": "ホムンクルス",
       "artist": "Vaundy",
+      "count": 6
+    },
+    {
+      "title": "メルト CPK! Remix",
+      "artist": "ryo (supercell)",
       "count": 6
     },
     {
@@ -2451,11 +2466,6 @@
     {
       "title": "失敗作少女",
       "artist": "かいりきベア",
-      "count": 6
-    },
-    {
-      "title": "射手座午後九時Don't be late",
-      "artist": "シェリル・ノーム starring May'n",
       "count": 6
     },
     {
@@ -2629,6 +2639,11 @@
       "count": 5
     },
     {
+      "title": "Luna say maybe",
+      "artist": "月村手毬",
+      "count": 5
+    },
+    {
       "title": "MAD HEAD LOVE",
       "artist": "米津玄師",
       "count": 5
@@ -2676,6 +2691,11 @@
     {
       "title": "Thunder Seeker",
       "artist": "小滝らいり",
+      "count": 5
+    },
+    {
+      "title": "Tulip",
+      "artist": "速水奏 (飯田友子)、塩見周子 (ルゥティン)、城ヶ崎美嘉 (佳村はるか)、宮本フレデリカ (高野麻美)、一ノ瀬志希 (藍原ことみ)",
       "count": 5
     },
     {
@@ -2859,11 +2879,6 @@
       "count": 5
     },
     {
-      "title": "プラネテス",
-      "artist": "seiza",
-      "count": 5
-    },
-    {
       "title": "ボルテッカー",
       "artist": "DECO*27",
       "count": 5
@@ -2871,11 +2886,6 @@
     {
       "title": "マーシャル・マキシマイザー",
       "artist": "柊マグネタイト",
-      "count": 5
-    },
-    {
-      "title": "メルト CPK! Remix",
-      "artist": "ryo (supercell)",
       "count": 5
     },
     {
@@ -2926,6 +2936,11 @@
     {
       "title": "君のそばで~ヒカリのテーマ~",
       "artist": "グリン",
+      "count": 5
+    },
+    {
+      "title": "命のユースティティア",
+      "artist": "Neru",
       "count": 5
     },
     {
@@ -3179,11 +3194,6 @@
       "count": 4
     },
     {
-      "title": "Luna say maybe",
-      "artist": "月村手毬",
-      "count": 4
-    },
-    {
       "title": "Meteor -ミーティア-",
       "artist": "T.M.Revolution",
       "count": 4
@@ -3236,11 +3246,6 @@
     {
       "title": "Touch off",
       "artist": "UVERworld",
-      "count": 4
-    },
-    {
-      "title": "Tulip",
-      "artist": "速水奏 (飯田友子)、塩見周子 (ルゥティン)、城ヶ崎美嘉 (佳村はるか)、宮本フレデリカ (高野麻美)、一ノ瀬志希 (藍原ことみ)",
       "count": 4
     },
     {
@@ -3649,11 +3654,6 @@
       "count": 4
     },
     {
-      "title": "命のユースティティア",
-      "artist": "Neru",
-      "count": 4
-    },
-    {
       "title": "夏祭り",
       "artist": "Whiteberry",
       "count": 4
@@ -3736,6 +3736,11 @@
     {
       "title": "春はゆく",
       "artist": "Aimer",
+      "count": 4
+    },
+    {
+      "title": "月に向かって撃て",
+      "artist": "星街すいせい",
       "count": 4
     },
     {
@@ -4224,6 +4229,11 @@
       "count": 3
     },
     {
+      "title": "アンチ・クイーンオブハート",
+      "artist": "Royal Scandal",
+      "count": 3
+    },
+    {
       "title": "イガク",
       "artist": "原口沙輔",
       "count": 3
@@ -4644,11 +4654,6 @@
       "count": 3
     },
     {
-      "title": "月に向かって撃て",
-      "artist": "星街すいせい",
-      "count": 3
-    },
-    {
       "title": "朝を呑む",
       "artist": "バルーン",
       "count": 3
@@ -4676,6 +4681,11 @@
     {
       "title": "欲望に満ちた青年団",
       "artist": "ONE OK ROCK",
+      "count": 3
+    },
+    {
+      "title": "正体",
+      "artist": "kono",
       "count": 3
     },
     {
@@ -4954,6 +4964,11 @@
       "count": 2
     },
     {
+      "title": "L.L.L",
+      "artist": "MYTH & ROID",
+      "count": 2
+    },
+    {
       "title": "LOVEずっきゅん",
       "artist": "相対性理論",
       "count": 2
@@ -5031,6 +5046,11 @@
     {
       "title": "READY!!",
       "artist": "765PRO ALLSTARS",
+      "count": 2
+    },
+    {
+      "title": "REVOLVER",
+      "artist": "Royal Scandal",
       "count": 2
     },
     {
@@ -5281,11 +5301,6 @@
     {
       "title": "アルコーブ",
       "artist": "バルーン",
-      "count": 2
-    },
-    {
-      "title": "アンチ・クイーンオブハート",
-      "artist": "Royal Scandal",
       "count": 2
     },
     {
@@ -5654,6 +5669,11 @@
       "count": 2
     },
     {
+      "title": "ラムネ",
+      "artist": "Aqu3ra",
+      "count": 2
+    },
+    {
       "title": "リバーシブル・キャンペーン",
       "artist": "DECO*27",
       "count": 2
@@ -5899,11 +5919,6 @@
       "count": 2
     },
     {
-      "title": "正体",
-      "artist": "kono",
-      "count": 2
-    },
-    {
       "title": "残酷な夜に輝け",
       "artist": "LiSA",
       "count": 2
@@ -5941,6 +5956,11 @@
     {
       "title": "炉心融解",
       "artist": "iroha",
+      "count": 2
+    },
+    {
+      "title": "狂乱 Hey Kids!!",
+      "artist": "THE ORAL CIGARETTES",
       "count": 2
     },
     {
@@ -6304,6 +6324,11 @@
       "count": 1
     },
     {
+      "title": "Hello,world!",
+      "artist": "BUMP OF CHICKEN",
+      "count": 1
+    },
+    {
       "title": "Hi FiVE!",
       "artist": "LiSA",
       "count": 1
@@ -6331,11 +6356,6 @@
     {
       "title": "I♡",
       "artist": "リリぴ",
-      "count": 1
-    },
-    {
-      "title": "L.L.L",
-      "artist": "MYTH & ROID",
       "count": 1
     },
     {
@@ -6426,11 +6446,6 @@
     {
       "title": "REASON",
       "artist": "ゆず",
-      "count": 1
-    },
-    {
-      "title": "REVOLVER",
-      "artist": "Royal Scandal",
       "count": 1
     },
     {
@@ -6609,6 +6624,11 @@
       "count": 1
     },
     {
+      "title": "vampy",
+      "artist": "HIMEHINA",
+      "count": 1
+    },
+    {
       "title": "あったかいんだからぁ",
       "artist": "クマムシ",
       "count": 1
@@ -6686,6 +6706,11 @@
     {
       "title": "こちら、幸福安心委員会です。",
       "artist": "うたたP",
+      "count": 1
+    },
+    {
+      "title": "ご主人様 ロックのお時間にございます",
+      "artist": "Neru",
       "count": 1
     },
     {
@@ -7034,6 +7059,11 @@
       "count": 1
     },
     {
+      "title": "スーサイドパレヱド",
+      "artist": "ユリイ・カノン",
+      "count": 1
+    },
+    {
       "title": "セイデンキニンゲン",
       "artist": "かいりきベア",
       "count": 1
@@ -7214,6 +7244,11 @@
       "count": 1
     },
     {
+      "title": "ビーストインザビューティ",
+      "artist": "Royal Scandal",
+      "count": 1
+    },
+    {
       "title": "ビースト・ダンス",
       "artist": "和田たけあき (くらげP)",
       "count": 1
@@ -7334,11 +7369,6 @@
       "count": 1
     },
     {
-      "title": "ラムネ",
-      "artist": "Aqu3ra",
-      "count": 1
-    },
-    {
       "title": "ラヴァーズ",
       "artist": "7!!",
       "count": 1
@@ -7444,8 +7474,18 @@
       "count": 1
     },
     {
+      "title": "九尾",
+      "artist": "9Lana",
+      "count": 1
+    },
+    {
       "title": "人生リセットボタン",
       "artist": "kemu",
+      "count": 1
+    },
+    {
+      "title": "仮装狂騒曲",
+      "artist": "月村手毬・篠澤広・倉本千奈",
       "count": 1
     },
     {
@@ -7566,6 +7606,11 @@
     {
       "title": "天天天国地獄国",
       "artist": "Aiobahn +81",
+      "count": 1
+    },
+    {
+      "title": "天樂 双響",
+      "artist": "ゆうゆ",
       "count": 1
     },
     {
@@ -7729,6 +7774,11 @@
       "count": 1
     },
     {
+      "title": "月陽 -ツキアカリ-",
+      "artist": "みきとP",
+      "count": 1
+    },
+    {
       "title": "木綿のハンカチーフ",
       "artist": "太田裕美",
       "count": 1
@@ -7764,6 +7814,11 @@
       "count": 1
     },
     {
+      "title": "桜前線異常ナシ",
+      "artist": "ワタルP",
+      "count": 1
+    },
+    {
       "title": "次回予告",
       "artist": "キタニタツヤ",
       "count": 1
@@ -7789,17 +7844,17 @@
       "count": 1
     },
     {
+      "title": "洗脳",
+      "artist": "DECO*27",
+      "count": 1
+    },
+    {
       "title": "深淵のデカダンス",
       "artist": "岡田梨央",
       "count": 1
     },
     {
       "title": "狂乱 Hey Ki/ds!!",
-      "artist": "THE ORAL CIGARETTES",
-      "count": 1
-    },
-    {
-      "title": "狂乱 Hey Kids!!",
       "artist": "THE ORAL CIGARETTES",
       "count": 1
     },
@@ -7906,6 +7961,11 @@
     {
       "title": "花降らし",
       "artist": "n-buna",
+      "count": 1
+    },
+    {
+      "title": "華蕾夢ミル狂詩曲~魂ノ導~",
+      "artist": "神崎蘭子",
       "count": 1
     },
     {
@@ -8466,6 +8526,7 @@
     "レム (水瀬いのり)",
     "ロクデナシ",
     "ロボ子さん",
+    "ワタルP",
     "ワルキューレ",
     "ヰ世界情緒",
     "一青窈",
@@ -8578,6 +8639,7 @@
     "月島きらり starring 久住小春",
     "月島きらり starring 久住小春 (モーニング娘。)",
     "月村手毬",
+    "月村手毬・篠澤広・倉本千奈",
     "月見ヤチヨ",
     "木村わいP",
     "木村弓",
@@ -8637,6 +8699,7 @@
     "石風呂",
     "砂粒",
     "神宿",
+    "神崎蘭子",
     "神聖かまってちゃん",
     "秘密結社holoX",
     "秦基博",
