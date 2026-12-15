@@ -78,7 +78,8 @@
     "命に嫌われている": [
       "命に嫌われている",
       "Hated by life itself",
-      "命に嫌われている。"
+      "命に嫌われている。",
+      "命に嫌われる。"
     ],
     "ロウワー": [
       "ロウワー",
@@ -743,6 +744,10 @@
     ],
     "kemu": [
       "KEMU VOXX"
+    ],
+    "河野万里奈": [
+      "Marina Kawano",
+      "Marina Kawano (NieR:Automata Original Soundtrack)"
     ]
   },
   "song_artists": {

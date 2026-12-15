@@ -108,8 +108,9 @@ def _is_likely_song(title: str, has_artist: bool = True) -> bool:
         return False
 
     if has_artist:
-        # 有歌手的情況: 寬鬆判定 (只排除超長標題)
-        if len(stripped) > 50:
+        # 有歌手的情況: 寬鬆判定 (只排除超長標題)。行末の英訳括弧は長さに数えない
+        # （"それがあなたの幸せとしても (Sorega anata no shiawase to shitemo)"）
+        if len(re.sub(r"\s*[(（][\x20-\x7E]+[)）]\s*$", "", stripped)) > 50:
             return False
     else:
         # 無歌手的情況: 嚴格判定
@@ -179,6 +180,12 @@ def _split_title_artist(text: str) -> tuple[str, str]:
     loose_match = re.search(r"(.+)\s*[/／]\s+(.+)", text)
     if loose_match:
         return loose_match.group(1).strip(), loose_match.group(2).strip()
+
+    # 「曲名 /【初音ミク】歌手」: / の後ろに空白がない。前に空白があれば区切りとみなす
+    # （ハロ/ハワユ のように前後とも空白なしの / は曲名の一部）
+    tight_match = re.search(r"(.+)\s[/／](\S.*)", text)
+    if tight_match:
+        return tight_match.group(1).strip(), tight_match.group(2).strip()
 
     return text, ""
 

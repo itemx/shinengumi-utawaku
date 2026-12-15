@@ -177,3 +177,11 @@ def test_song_artist_alias_only_touches_that_song():
           "song_artists": {"マーメイドシアター": {"royal scandal": "奏音69"}}}
     assert normalize("マーメイドシアター", "Royal Scandal", al).artist == "奏音69"
     assert normalize("REVOLVER", "Royal Scandal", al).artist == "Royal Scandal"   # 他の曲はそのまま
+
+
+def test_vocaloid_bracket_and_numeric_translation():
+    al = {"songs": {}, "artists": {}}
+    assert normalize("心拍数♯0822 (Heart Beat ♯0822)", "【初音ミク】蝶々P", al).title == "心拍数♯0822"
+    assert normalize("心拍数♯0822", "【初音ミク】蝶々P", al).artist == "蝶々P"
+    assert normalize("からくりピエロ", "【初音ミク40㍍】 (40mP)", al).artist == "40mP"
+    assert normalize("366日 (366 Days)", "HY", al).title == "366日"

@@ -71,7 +71,7 @@ _MEDIA_SOURCE_RE = re.compile(
 # 羅馬拼音/英文翻譯括號: 尾部 (Latin text)
 # 括號內容為純 Latin (含帶變音符的拉丁字母如 ā ō ū)，且標題中含有日文字時才移除
 _ROMANIZATION_PAREN_RE = re.compile(
-    r"\s*[\(（]([A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F\s,.\-'’!?&]+)[\)）]\s*$",
+    r"\s*[\(（]([A-Za-z0-9\u00C0-\u024F][A-Za-z0-9\u00C0-\u024F\s,.\-'’!?&♯#★☆]+)[\)）]\s*$",
 )
 _HAS_JAPANESE_RE = re.compile(r"[\u3000-\u9FFF\u30A0-\u30FF\u3040-\u309F]")
 
@@ -169,6 +169,9 @@ def _clean_text(text: str, is_title: bool = False) -> str:
         text = _FEAT_IN_TITLE_RE.sub("", text)
     # 歌手欄清理
     if not is_title:
+        # 「【初音ミク】蝶々P」: 頭の【】はボカロ名の注記。残りが括弧だけなら外す（【初音ミク40㍍】 (40mP)）
+        text = re.sub(r"^【[^】]*】\s*", "", text)
+        text = re.sub(r"^[(（]([^()（）]+)[)）]$", r"\1", text)
         # 先移除 feat. 及之後的內容 (Vocaloid 名等)
         text = re.sub(_FEAT_TAIL, "", text, flags=re.IGNORECASE)
         # 「キャラ(声優)」の括弧前に半角空白を入れる。曲庫は 52 種が空白あり、

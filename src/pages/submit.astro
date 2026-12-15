@@ -320,6 +320,9 @@ for (const [k, v] of Object.entries(titleArtists)) {
       if (slashIdx >= 0) {
         return [text.slice(0, slashIdx).trim(), text.slice(slashIdx + 3).trim()];
       }
+      // 「曲名 /【初音ミク】歌手」: / の前にだけ空白（ハロ/ハワユ は曲名の一部）
+      var tm = text.match(/^(.+)\s[\/／](\S.*)$/);
+      if (tm) return [tm[1].trim(), tm[2].trim()];
       return [text, ""];
     }
     function parseSetlist(text) {

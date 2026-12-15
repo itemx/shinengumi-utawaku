@@ -369,3 +369,17 @@ def test_practice_prefix_is_dropped_but_song_kept():
     text = BILINGUAL + "2:38:13   歌練習 (Practice) VAMPY / HIMEHINA\n"
     s = parse_comment(text)[-1]
     assert (s.title_raw, s.artist_raw) == ("VAMPY", "HIMEHINA")
+
+
+def test_slash_without_trailing_space_and_long_translation():
+    text = (
+        "1:11:47　10.  心拍数♯0822 (Heart Beat ♯0822) /【初音ミク】蝶々P(Chouchou-P / papiyon)\n"
+        "1:55:33　17.  それがあなたの幸せとしても (Sorega anata no shiawase to shitemo) / Heavenz feat. 巡音ルカ\n"
+        "2:00:00　ハロ/ハワユ / ナノウ\n"
+    )
+    got = [(s.title_raw, s.artist_raw) for s in parse_comment(text, min_songs=1)]
+    assert got == [
+        ("心拍数♯0822 (Heart Beat ♯0822)", "【初音ミク】蝶々P"),
+        ("それがあなたの幸せとしても (Sorega anata no shiawase to shitemo)", "Heavenz feat. 巡音ルカ"),
+        ("ハロ/ハワユ", "ナノウ"),
+    ]
