@@ -244,11 +244,12 @@ def main():
                     song_entries = []
                     for s in songs:
                         nr = normalize(s.title_raw, s.artist_raw, aliases)
-                        title, artist = split_bare_slash(nr.title, nr.artist, known)   # 「あやふや/ロクデナシ」
-                        artist = fill_missing_artist(title, artist, known)
+                        # song_title: 不可重用 title（影片標題），否則影片標題會被最後一首蓋掉
+                        song_title, artist = split_bare_slash(nr.title, nr.artist, known)   # 「あやふや/ロクデナシ」
+                        artist = fill_missing_artist(song_title, artist, known)
                         song_entries.append({
                             "timestamp": s.timestamp, "seconds": s.seconds,
-                            "title": title, "titleRaw": s.title_raw,
+                            "title": song_title, "titleRaw": s.title_raw,
                             "artist": artist, "artistRaw": s.artist_raw,
                             "url": f"https://youtu.be/{vid_id}?t={s.seconds}",
                         })
