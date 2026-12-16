@@ -23,14 +23,10 @@ const channels = getChannels();
 const config = channels.find((c) => c.channelId === channelId);
 
 const { streams, shorts, covers } = getVideosByType(data);
-// /ch/{id}.json の版。ページと同じ build のデータを取らせる
-// （GitHub Pages は 10 分キャッシュするので、版が無いと新しいページに古い JSON が当たり、
-//   新しく入った配信のセトリが「…」のまま出なかった）
 const dataVer = Date.now().toString(36);
 const staleMsg = { zh: translations.zh["channel.stale_data"], ja: translations.ja["channel.stale_data"] };
 const missing = getMissingSetlists(channelId);
 
-// 歌曲統計 (用於曲目 tab)
 const songMap = new Map<string, {
   title: string;
   artist: string;
@@ -59,14 +55,12 @@ for (const video of data.videos) {
 
 const songStats = Array.from(songMap.values()).sort((a, b) => b.count - a.count);
 
-// 排序: 新→舊
 const sortedStreams = [...streams].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 const sortedShorts = [...shorts].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 ---
 
 <Base title={data.channelName} description={`${data.channelName} の歌枠セトリ`}>
-  <!-- Header -->
   <div class="flex items-center gap-4 mb-8">
     {config?.avatar && (
       <img src={config.avatar} alt={data.channelName} class="w-16 h-16 rounded-full" />
@@ -93,8 +87,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
     </button>
   </div>
 
-  <!-- セトリと演唱紀錄は HTML に書かず、/ch/{id}.json を 1 回取って開いたときに描く。
-       全部書くと 1 ページ 9 MB を超えていた（ほとんど閉じた <details> の中身） -->
   <script is:inline define:vars={{ channelId, dataVer, staleMsg }}>
     (function () {
       var dataP = fetch("/ch/" + channelId + ".json?v=" + dataVer).then(function (r) { return r.json(); });
@@ -106,14 +98,12 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
           return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
         });
       }
-      /** 配信内の位置。lib/format.ts の formatTimestamp と同じ表記 */
       function fmtTs(sec) {
         if (!sec) return "";
         var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
         var ss = String(s).padStart(2, "0");
         return h ? h + ":" + String(m).padStart(2, "0") + ":" + ss : m + ":" + ss;
       }
-      /** PlayerBar が拾う再生リンク（data-play）。JS が無くても YouTube に飛べる */
       function playLink(j, vid, sec, title, artist, date, text, cls) {
         var dur = j.d[title + "\t" + artist] || "";
         return '<a href="https://youtu.be/' + esc(vid) + (sec ? "?t=" + sec : "") + '" target="_blank" rel="noopener" data-play'
@@ -128,7 +118,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
       function renderSetlist(j, box) {
         if (!byVideo) { byVideo = {}; j.v.forEach(function (v) { byVideo[v[0]] = v; }); }
         var v = byVideo[box.dataset.setlist];
-        // 見つからないのはデータが古いとき。「…」のまま止めずに理由を出す
         if (!v) { box.innerHTML = '<span class="text-xs text-text-muted">' + esc(staleMsg[lang()] || staleMsg.zh) + "</span>"; return; }
         box.innerHTML = v[3].map(function (s) {
           return '<div class="flex items-center gap-2 text-sm">'
@@ -161,7 +150,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
         }).join("");
       }
 
-      // <details> の toggle は泡立たないので capture で拾う
       document.addEventListener("toggle", function (e) {
         var d = e.target;
         if (!d.open) return;
@@ -174,8 +162,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
         }).catch(function () { box.textContent = "⚠"; delete box.dataset.done; });
       }, true);
 
-      // PlayerBar：直播セトリ播到最後一首 → 接著播「直播」分頁裡下一個有セトリ的直播（列表順）。
-      // 有下一個就開始播並回傳 true；沒有就回傳 false 讓 PlayerBar 停下。
       var J = null;
       dataP.then(function (j) { J = j; });
       window.__nextStream = function (videoId) {
@@ -188,7 +174,7 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
           var v = byVideo[boxes[i].dataset.setlist];
           if (!v || !v[3].length) continue;
           var d = boxes[i].closest("details");
-          if (d) d.open = true;   // 讓使用者看得到正在播哪一場
+          if (d) d.open = true;
           window.__playQueue(v[3].map(function (s) {
             return { videoId: v[0], start: s[1], title: s[2], artist: s[3], date: v[2],
                      dur: J.d[s[2] + "\t" + s[3]] || null };
@@ -208,19 +194,16 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
             });
           });
           if (!tracks.length) return;
-          // Fisher-Yates（sort(() => Math.random() - 0.5) 分佈不均）
           for (var i = tracks.length - 1; i > 0; i--) {
             var r = Math.floor(Math.random() * (i + 1));
             var t = tracks[i]; tracks[i] = tracks[r]; tracks[r] = t;
           }
-          // 播整個洗好的佇列，而非只播一首
           if (window.__playQueue) window.__playQueue(tracks, 0);
         });
       });
     })();
   </script>
 
-  <!-- Tabs -->
   <div class="border-b border-border mb-6">
     <nav class="flex gap-0 -mb-px" id="channel-tabs">
       <button
@@ -264,8 +247,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
     </nav>
   </div>
 
-  <!-- Tab: 直播 -->
-  <!-- data-queue: 曲をクリックしたとき、連続再生はこのタブの中だけで続ける -->
   <section id="tab-streams" class="tab-content" data-queue>
     <div class="space-y-3">
       {sortedStreams.map((video) => (
@@ -274,7 +255,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
     </div>
   </section>
 
-  <!-- Tab: 投稿動畫 -->
   <section id="tab-covers" class="tab-content hidden" data-queue>
     <div class="space-y-2">
       {sortedCovers.map((video) => (
@@ -283,7 +263,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
     </div>
   </section>
 
-  <!-- Tab: Short -->
   <section id="tab-shorts" class="tab-content hidden" data-queue>
     <div class="grid gap-2 sm:grid-cols-2">
       {sortedShorts.map((video) => (
@@ -292,12 +271,10 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
     </div>
   </section>
 
-  <!-- Tab: 全曲目 -->
   <section id="tab-songs" class="tab-content hidden" data-queue>
     <SongTable songs={songStats} />
   </section>
 
-  <!-- Tab: 待補 -->
   {missing.length > 0 && (
     <section id="tab-missing" class="tab-content hidden">
       <p class="text-sm text-text-muted mb-4" data-i18n="missing.desc">
@@ -329,7 +306,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
     </section>
   )}
 
-  <!-- Tab: 統計 -->
   <section id="tab-stats" class="tab-content hidden">
     {stats && (
       <div class="space-y-8">
@@ -357,7 +333,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
     )}
   </section>
 
-  <!-- Tab 切換 JS -->
   <script>
     const buttons = document.querySelectorAll<HTMLButtonElement>(".tab-btn");
     const contents = document.querySelectorAll<HTMLElement>(".tab-content");
@@ -380,7 +355,6 @@ const sortedCovers = [...covers].sort((a, b) => b.publishedAt.localeCompare(a.pu
       btn.addEventListener("click", () => switchTab(btn.dataset.tab!));
     });
 
-    // URL hash 初始化
     const hash = location.hash.slice(1);
     if (hash && document.getElementById(`tab-${hash}`)) {
       switchTab(hash);

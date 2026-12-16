@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""統計產生器。
-
-讀取 data/songs/*.json，產生 data/_stats.json。
-供 Astro 頁面在 build 時讀取。
-"""
 
 from __future__ import annotations
 
@@ -18,7 +13,6 @@ OUTPUT = DATA_DIR / "_stats.json"
 
 
 def build_channel_stats(data: dict) -> dict:
-    """建立單一頻道的統計。"""
     videos = data.get("videos", [])
     song_counter: Counter = Counter()
     artist_counter: Counter = Counter()
@@ -33,19 +27,16 @@ def build_channel_stats(data: dict) -> dict:
             if artist:
                 artist_counter[artist] += 1
 
-    # Top songs（サイトは title/count しか読まない）
     top_songs = []
     for key, count in song_counter.most_common(20):
         title, artist = key.split("||", 1)
         top_songs.append({"title": title, "artist": artist, "count": count})
 
-    # Top artists
     top_artists = [
         {"artist": a, "count": c}
         for a, c in artist_counter.most_common(15)
     ]
 
-    # 分類計數
     streams = [v for v in videos if v.get("type", "stream") == "stream"]
     shorts = [v for v in videos if v.get("type") == "short"]
     covers = [v for v in videos if v.get("type") == "cover"]
@@ -95,14 +86,12 @@ def main():
     )
     print(f"\n✓ 統計已寫入 {OUTPUT}")
 
-    # 清理 missing: 移除已入庫的影片
     missing_dir = DATA_DIR / "missing"
     if missing_dir.exists():
         for mpath in missing_dir.glob("*.json"):
             try:
                 channel_id = mpath.stem
                 mdata = json.loads(mpath.read_text(encoding="utf-8"))
-                # 取得該頻道已收錄的 videoId
                 songs_path = SONGS_DIR / f"{channel_id}.json"
                 existing_ids = set()
                 if songs_path.exists():

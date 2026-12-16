@@ -1,8 +1,3 @@
-"""YouTube Data API v3 封裝。
-
-提供頻道、影片、留言、播放清單的查詢方法。
-"""
-
 from __future__ import annotations
 
 import os
@@ -11,10 +6,6 @@ from googleapiclient.discovery import build
 
 
 def _is_short_duration(duration_iso: str) -> bool:
-    """判斷 ISO 8601 duration 是否 ≤ 60 秒 (Short)。
-
-    Examples: "PT45S" → True, "PT1M30S" → False, "PT1H" → False
-    """
     if not duration_iso:
         return False
     m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", duration_iso)
@@ -28,7 +19,6 @@ def _is_short_duration(duration_iso: str) -> bool:
 
 
 class YouTubeClient:
-    """YouTube Data API v3 用戶端。"""
 
     def __init__(self, api_key: str | None = None):
         key = api_key or os.environ.get("YOUTUBE_API_KEY", "")
@@ -42,7 +32,6 @@ class YouTubeClient:
         return self._units
 
     def resolve_handle(self, handle: str) -> str:
-        """@handle → channelId (1 unit)。"""
         clean = handle.lstrip("@")
         resp = self._service.channels().list(
             part="id", forHandle=clean, maxResults=1
@@ -54,7 +43,6 @@ class YouTubeClient:
         return items[0]["id"]
 
     def get_channel_info(self, channel_id: str) -> dict:
-        """取得頻道名稱與縮圖 (1 unit)。"""
         resp = self._service.channels().list(
             part="snippet", id=channel_id
         ).execute()
@@ -70,7 +58,6 @@ class YouTubeClient:
         }
 
     def get_video_info(self, video_id: str) -> dict:
-        """取得影片 metadata (1 unit)。含 duration 和直播狀態。"""
         resp = self._service.videos().list(
             part="snippet,contentDetails,liveStreamingDetails,status", id=video_id
         ).execute()
@@ -82,8 +69,8 @@ class YouTubeClient:
         content = items[0].get("contentDetails", {})
         live = items[0].get("liveStreamingDetails", {})
         status = items[0].get("status", {})
-        duration_iso = content.get("duration", "")  # e.g. "PT1M30S", "PT45S"
-        broadcast = snippet.get("liveBroadcastContent", "none")  # "upcoming", "live", "none"
+        duration_iso = content.get("duration", "")
+        broadcast = snippet.get("liveBroadcastContent", "none")
         return {
             "videoId": video_id,
             "channelId": snippet.get("channelId", ""),
@@ -94,7 +81,6 @@ class YouTubeClient:
             "isShort": _is_short_duration(duration_iso),
             "isUpcoming": broadcast == "upcoming",
             "isLive": broadcast == "live",
-            # public / unlisted / private
             "privacyStatus": status.get("privacyStatus", "public"),
         }
 
@@ -102,17 +88,6 @@ class YouTubeClient:
         self, channel_id: str, keywords: list[str] | None = None,
         published_after: str | None = None,
     ) -> list[str]:
-        """搜尋頻道的歌枠影片 (100 units/page)。
-
-        Args:
-            channel_id: YouTube 頻道 ID。
-            keywords: 搜尋關鍵字。
-            published_after: ISO 8601 日期 (e.g. "2026-04-01T00:00:00Z")，
-                只搜此日期之後的影片。
-
-        Returns:
-            videoId 列表。
-        """
         if keywords is None:
             keywords = ["歌枠", "singing", "karaoke", "歌ってみた"]
 
@@ -147,7 +122,6 @@ class YouTubeClient:
         return video_ids
 
     def get_playlist_items(self, playlist_id: str) -> list[str]:
-        """取得播放清單內所有影片 (1 unit/page)。"""
         video_ids: list[str] = []
         page_token = None
 
@@ -172,11 +146,6 @@ class YouTubeClient:
         return video_ids
 
     def get_comments(self, video_id: str, max_results: int = 100) -> list[dict]:
-        """取得影片留言 (1 unit/page)。
-
-        Returns:
-            commentThread 原始資料列表。
-        """
         comments: list[dict] = []
         page_token = None
         fetched = 0
@@ -192,7 +161,6 @@ class YouTubeClient:
                     pageToken=page_token,
                 ).execute()
             except Exception:
-                # 留言區關閉或無法存取
                 break
             self._units += 1
 
@@ -207,14 +175,6 @@ class YouTubeClient:
         return comments
 
     def check_availability(self, video_ids: list[str]) -> dict[str, str]:
-        """批次檢查影片可用性 (1 unit / 50 部)。
-
-        Returns:
-            {videoId: "public" | "unlisted" | "unavailable"}
-
-        注意: YouTube API 無法區分「非公開」與「已刪除」——
-        兩者都不會出現在回傳結果中，一律歸為 "unavailable"。
-        """
         result: dict[str, str] = {}
         for i in range(0, len(video_ids), 50):
             batch = video_ids[i:i + 50]

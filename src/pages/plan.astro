@@ -8,7 +8,6 @@ const meta = getSongMeta();
 
 const pool = all.map((s) => {
   const m = meta.get(`${s.title}\t${s.artist}`);
-  // チャンネルごとの最後に歌った日。キーがそのまま「歌ったことのあるチャンネル」になる
   const last: Record<string, string> = {};
   for (const a of s.appearances) {
     const d = a.date.slice(0, 10);
@@ -34,7 +33,6 @@ const allTags = [...new Set(pool.flatMap((s) => s.tags))].sort();
 const allChannels = [...new Set(pool.flatMap((s) => Object.keys(s.last)))].sort();
 const metaFilled = pool.filter((s) => s.tags.length || s.dur).length;
 
-// 只在 inline script 需要的訊息（無對應 DOM 元素可讀，故直接帶兩種語言）
 const MSG_KEYS = ["plan.need_target", "plan.autofill_none"] as const;
 const msgs = Object.fromEntries(
   (["zh", "ja"] as const).map((loc) => [
@@ -64,7 +62,6 @@ const msgs = Object.fromEntries(
   </div>
 
   <div class="grid md:grid-cols-[1fr_320px] gap-6 items-start">
-    <!-- 左：曲池 -->
     <div>
       <div id="filters" class="flex flex-wrap gap-2 mb-3">
         <input id="q" type="search" placeholder="搜尋曲名 / 歌手…" data-i18n-placeholder="plan.search"
@@ -73,8 +70,6 @@ const msgs = Object.fromEntries(
           <option value="" data-i18n="plan.all_channels">全部頻道</option>
           {allChannels.map((c) => <option value={c}>{c}</option>)}
         </select>
-        <!-- 最近歌った曲を外す。頻道を選んでいればそのチャンネルで最後に歌った日で判定する。
-             補滿／重新抽選も filtered() を使うので、この条件がそのまま効く -->
         <select id="since" class="px-3 py-2 border border-border rounded-md text-sm">
           <option value="" data-i18n="plan.since_any">不限演唱時間</option>
           <option value="1" data-i18n="plan.since_1m">1 個月以上沒唱</option>
@@ -96,7 +91,6 @@ const msgs = Object.fromEntries(
       <ul id="pool" class="divide-y divide-border border border-border rounded-md max-h-[62vh] overflow-y-auto"></ul>
     </div>
 
-    <!-- 右：已選清單 -->
     <div class="md:sticky md:top-4 border border-border rounded-md p-3 bg-white">
       <div class="flex items-baseline justify-between mb-2">
         <h2 class="font-bold text-purple" data-i18n="plan.selected">已選</h2>
@@ -126,8 +120,6 @@ const msgs = Object.fromEntries(
       <p id="autofill-msg" class="hidden text-[11px] text-primary mt-1 mb-1" role="alert"></p>
       <div class="mb-2"></div>
 
-      <!-- 排序控制 — 暫時隱藏（保留元素，維持預設值：手動順序、不分組）。
-           要重新啟用只需移除下面的 hidden。 -->
       <div class="hidden flex-wrap items-center gap-2 mb-2 text-xs">
         <label class="flex items-center gap-1 cursor-pointer text-text-muted">
           <input type="checkbox" id="group-artist" />
@@ -147,7 +139,6 @@ const msgs = Object.fromEntries(
     </div>
   </div>
 
-  <!-- 輸出彈出視窗 -->
   <div id="out-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
     <div class="bg-white rounded-lg shadow-xl w-full max-w-lg p-4">
       <div class="flex items-baseline justify-between mb-2">
@@ -170,7 +161,7 @@ const msgs = Object.fromEntries(
   </div>
 
   <script is:inline define:vars={{ pool, avgDur, msgs }}>
-    var selected = []; // list of pool indices (click order)
+    var selected = [];
     var activeTags = new Set();
     var poolEl = document.getElementById("pool");
     var q = document.getElementById("q");
@@ -178,18 +169,12 @@ const msgs = Object.fromEntries(
     var sinceSel = document.getElementById("since");
 
     function kana(s){ return s.replace(/[ァ-ヶ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0)-0x60); }); }
-    // 発音記号を落として traumerei でも träumerei に当たるようにする。
-    // 日本語の濁点・半濁点は U+3099/309A でこの範囲外なので、が→か にはならない
     function deaccent(s){ return s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
     function norm(s){ return deaccent(kana((s||"").toLowerCase())); }
-    // 單曲長度: 分:秒 (例 366 -> 6:06)
     function fmtMS(sec){ var m=Math.floor(sec/60), s=sec%60; return m+":"+String(s).padStart(2,"0"); }
-    // 清單總長: 時:分 (例 7260 -> 2:01)
     function fmtHM(sec){ var m=Math.round(sec/60), h=Math.floor(m/60); m=m%60; return h+":"+String(m).padStart(2,"0"); }
 
-    /** 最後に歌った日。頻道を選んでいればそのチャンネルでの日付 */
     function lastOf(s){ var ch=channelSel.value; return ch ? (s.last[ch]||"") : s.lastAll; }
-    /** 「N ヶ月以上歌っていない」の境目（YYYY-MM-DD）。これより後に歌った曲は外す */
     function sinceCutoff(){
       var m=parseInt(sinceSel.value,10);
       if (!m) return "";
@@ -223,7 +208,6 @@ const msgs = Object.fromEntries(
           '<span class="flex-1 min-w-0 text-sm"><span class="font-medium">'+esc(s.title)+'</span>'+
           (s.artist?' <span class="text-text-muted">/ '+esc(s.artist)+'</span>':'')+
           (s.dur?' <span class="text-xs text-text-muted">('+fmtMS(s.dur)+')</span>':'')+'</span>'+
-          // tag と最後に歌った日は右端に縦に積む（横に並べるとスマホで日付が画面外に出た）
           '<span class="shrink-0 flex flex-col items-end leading-tight">'+
             (s.tags.length?'<span class="text-[10px] text-purple">'+s.tags.map(function(t){
               return '<span data-i18n="tag.'+esc(t)+'">'+esc(t)+'</span>';
@@ -233,7 +217,6 @@ const msgs = Object.fromEntries(
         li.onclick=function(){ toggle(i); };
         poolEl.appendChild(li);
       });
-      // 動態產生的 tag 節點需重新套翻譯
       if (window.__applyI18n) window.__applyI18n();
     }
 
@@ -243,7 +226,6 @@ const msgs = Object.fromEntries(
       renderPool(); renderSelected();
     }
 
-    /** 依目前排序設定回傳顯示用的順序 (不改動 selected 本身，除了手動搬移)。 */
     function orderedSelection(){
       var mode=document.getElementById("sort-by").value;
       var group=document.getElementById("group-artist").checked;
@@ -257,7 +239,6 @@ const msgs = Object.fromEntries(
       } else if (mode==="title"){
         arr.sort(function(a,b){ return norm(pool[a].title).localeCompare(norm(pool[b].title)); });
       } else if (group){
-        // 手動順序 + 同歌手集中：保留各歌手首次出現的先後，把同歌手的聚在一起
         var order=[], buckets={};
         arr.forEach(function(i){
           var k=pool[i].artist||"￿";
@@ -279,7 +260,6 @@ const msgs = Object.fromEntries(
       view.forEach(function(i, pos){
         var s=pool[i]; totalSec += (s.dur||avgDur);
 
-        // 同歌手集中/依歌手排序時，加上歌手分組標頭
         var grouping=(mode==="artist") || (mode==="manual" && document.getElementById("group-artist").checked);
         if (grouping && s.artist!==prevArtist){
           var h=document.createElement("li");
@@ -298,7 +278,6 @@ const msgs = Object.fromEntries(
             ? '<span data-act="grip" class="shrink-0 cursor-grab select-none text-text-muted/50 hover:text-primary leading-none px-0.5" title="拖曳排序">⠿</span>'
             : '<span class="shrink-0 w-3"></span>')+
           '<span class="w-5 shrink-0 text-right text-[10px] text-text-muted">'+(pos+1)+'</span>'+
-          // 兩行顯示：曲名 (時間) / 換行 / 歌手 — 面板較窄，單行會被擠壓
           '<span class="flex-1 min-w-0 leading-snug">'+
             '<span class="block truncate">'+esc(s.title)+
               (s.dur?' <span class="text-[10px] text-text-muted font-normal">('+fmtMS(s.dur)+')</span>':'')+
@@ -312,7 +291,6 @@ const msgs = Object.fromEntries(
 
         var up=li.querySelector('[data-act="up"]');
         var down=li.querySelector('[data-act="down"]');
-        // 只有手動順序才能重新排序
         if (mode!=="manual"){ up.disabled=true; down.disabled=true; }
         else {
           up.disabled = realIdx<=0;
@@ -320,7 +298,6 @@ const msgs = Object.fromEntries(
           up.onclick=function(){ move(realIdx,-1); };
           down.onclick=function(){ move(realIdx,1); };
 
-          // 拖曳排序：只有按住把手才可拖，避免誤觸
           var grip=li.querySelector('[data-act="grip"]');
           grip.addEventListener("mousedown", function(){ li.draggable=true; });
           li.addEventListener("dragend", function(){ li.draggable=false; clearDropMarks(); });
@@ -335,7 +312,6 @@ const msgs = Object.fromEntries(
             e.preventDefault();
             e.dataTransfer.dropEffect="move";
             clearDropMarks();
-            // 依游標在上下半部決定插入位置
             var r=li.getBoundingClientRect();
             li.classList.add(e.clientY < r.top + r.height/2 ? "border-t-primary" : "border-b-primary");
           });
@@ -354,7 +330,6 @@ const msgs = Object.fromEntries(
       });
 
       document.getElementById("sel-count").textContent=selected.length;
-      // 清單為空時沒有東西可「重新」隨機，隱藏該鈕（autofill 會自動撐滿寬度）
       document.getElementById("reroll").classList.toggle("hidden", selected.length===0);
       document.getElementById("sel-time").textContent=fmtHM(totalSec);
       var titleOnly=document.getElementById("out-title-only").checked;
@@ -365,14 +340,12 @@ const msgs = Object.fromEntries(
         selected.length+" "+txt("plan.songs_unit","首")+" · "+
         txt("plan.est_time","預估時長約")+" "+fmtHM(totalSec);
 
-      // target
       var t=parseInt(document.getElementById("target").value,10);
       var diff=document.getElementById("target-diff");
       if (t>0){ var d=Math.round(totalSec/60)-t; diff.textContent=(d>=0?"+":"")+d+"分"; diff.className=Math.abs(d)<=10?"text-green-600":"text-primary"; }
       else diff.textContent="";
     }
 
-    /** 手動搬移 selected 內的項目 (上下鍵，相鄰互換) */
     function move(idx, delta){
       var to=idx+delta;
       if (to<0 || to>=selected.length) return;
@@ -380,7 +353,6 @@ const msgs = Object.fromEntries(
       renderSelected();
     }
 
-    // --- 拖曳排序 ---
     var dragFrom=null;
 
     function clearDropMarks(){
@@ -389,11 +361,10 @@ const msgs = Object.fromEntries(
       });
     }
 
-    /** 把 from 位置的項目插入到 to 位置 (插入語意，非互換) */
     function moveTo(from, to){
       if (from===to || from===to-1) { clearDropMarks(); return; }
       var item=selected.splice(from,1)[0];
-      if (from < to) to--;          // 移除後索引前移
+      if (from < to) to--;
       selected.splice(to,0,item);
       clearDropMarks();
       renderSelected();
@@ -401,7 +372,6 @@ const msgs = Object.fromEntries(
 
     function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
 
-    /** 取已套用翻譯的文字（從頁面上帶該 data-i18n 的元素讀，語言切換後自動跟著變） */
     function txt(key, fallback){
       var el=document.querySelector('[data-i18n="'+key+'"]');
       return (el && el.textContent.trim()) || fallback;
@@ -421,7 +391,6 @@ const msgs = Object.fromEntries(
     });
     document.getElementById("clear").onclick=function(){ selected=[]; renderPool(); renderSelected(); };
 
-    // 反推模式: 依目標分鐘數 + 目前篩選條件，從曲池隨機組合到接近目標
     var autofillMsg=document.getElementById("autofill-msg");
     function msg(key){
       var loc=(window.__i18nLocale==="ja"||window.__i18nLocale==="zh")
@@ -440,10 +409,8 @@ const msgs = Object.fromEntries(
       autofillMsg.classList.add("hidden");
       autofillMsg.textContent="";
     }
-    // 使用者一開始輸入目標就把錯誤訊息收掉
     document.getElementById("target").addEventListener("input", clearAutofillMsg);
 
-    /** 依目標時長補歌。fresh=true 會先清空(重新隨機)，否則保留已選往上補。 */
     function autofillToTarget(fresh){
       clearAutofillMsg();
       var t=parseInt(document.getElementById("target").value,10);
@@ -452,15 +419,12 @@ const msgs = Object.fromEntries(
 
       if (fresh) selected=[];
 
-      // 候選 = 目前篩選結果，排除已選
       var cand=filtered().map(function(o){return o.i;}).filter(function(i){return selected.indexOf(i)<0;});
-      // 洗牌 (Fisher-Yates)
       for(var k=cand.length-1;k>0;k--){ var j=Math.floor(Math.random()*(k+1)); var tmp=cand[k]; cand[k]=cand[j]; cand[j]=tmp; }
       var cur=selected.reduce(function(a,i){return a+(pool[i].dur||avgDur);},0);
       var added=0;
       for(var n=0;n<cand.length && cur<targetSec;n++){
         var d=pool[cand[n]].dur||avgDur;
-        // 加了會超過目標一半以上的歌就跳過，讓總長更貼近目標
         if(cur+d>targetSec+d/2) continue;
         selected.push(cand[n]); cur+=d;
         added++;
@@ -471,7 +435,6 @@ const msgs = Object.fromEntries(
 
     document.getElementById("autofill").onclick=function(){ autofillToTarget(false); };
     document.getElementById("reroll").onclick=function(){ autofillToTarget(true); };
-    // 出力形式の好みは配信者ごとに固定しがちなので localStorage に覚えておく
     var titleOnlyBox=document.getElementById("out-title-only");
     try { titleOnlyBox.checked = localStorage.getItem("plan-title-only")==="1"; } catch(e){}
     titleOnlyBox.addEventListener("change", function(){
@@ -483,11 +446,9 @@ const msgs = Object.fromEntries(
       var b=document.getElementById("copy"); var o=b.textContent; b.textContent="✓"; setTimeout(function(){ b.textContent=o; },1000);
     };
 
-    // 排序控制
     document.getElementById("group-artist").addEventListener("change", renderSelected);
     document.getElementById("sort-by").addEventListener("change", renderSelected);
 
-    // 輸出彈出視窗
     var outModal=document.getElementById("out-modal");
     function openOut(){ outModal.classList.remove("hidden"); outModal.classList.add("flex"); }
     function closeOut(){ outModal.classList.add("hidden"); outModal.classList.remove("flex"); }
@@ -499,7 +460,6 @@ const msgs = Object.fromEntries(
     outModal.addEventListener("click", function(e){ if (e.target===outModal) closeOut(); });
     document.addEventListener("keydown", function(e){ if (e.key==="Escape") closeOut(); });
 
-    // 切換語言時重繪 (讓動態 tag 跟著換)
     window.addEventListener("langchange", function(){
       renderPool();
       if (autofillMsgKey) autofillMsg.textContent=msg(autofillMsgKey);

@@ -1,14 +1,9 @@
-/**
- * i18n 翻譯系統 — 繁體中文 / 日本語
- */
 
 export type Locale = "zh" | "ja";
 
 export const translations: Record<Locale, Record<string, string>> = {
   zh: {
-    // Header
     "nav.home": "首頁",
-    // Index
     "index.page_title": "SEG-V UtaList — 深淵組成員非公式歌回曲目資料庫",
     "index.subtitle": "深淵組成員非公式歌回曲目資料庫",
     "index.no_channels": "尚未登錄任何頻道",
@@ -38,28 +33,23 @@ export const translations: Record<Locale, Record<string, string>> = {
     "label.songs": "曲",
     "label.unique_songs": "曲目",
     "label.performances": "次演唱",
-    // Channel page
     "tab.streams": "直播",
     "tab.covers": "投稿動畫",
     "tab.shorts": "Short",
     "tab.songs": "全曲目",
     "tab.missing": "待補",
     "tab.stats": "統計",
-    // SongTable
     "table.song": "曲名",
     "table.artist": "歌手",
     "table.count": "次數",
     "table.last_sung": "最後演唱",
     "btn.shuffle": "隨機播放",
     "search.placeholder": "以曲名或歌手搜尋...",
-    // Stats
     "stats.top_songs": "Top 歌曲",
     "stats.top_artists": "Top 歌手",
-    // Missing
     "missing.desc": "以下歌枠尚未有 timestamp 歌單，需要手動補充。",
     "channel.stale_data": "資料正在更新，請稍後重新整理頁面。",
     "missing.label": "待補",
-    // Submit page
     "submit.page_title": "投稿 | SEG-V UtaList",
     "submit.title": "投稿",
 
@@ -89,19 +79,15 @@ export const translations: Record<Locale, Record<string, string>> = {
     "submit.type_unknown": "未知類型",
     "submit.auto_detected": "自動偵測為單曲投稿：",
     "submit.submit_btn_issue": "投稿（建立 Issue）",
-    // Song page
     "song.performances": "次演唱",
-    // Types
     "type.stream": "直播",
     "type.cover": "投稿",
     "type.short": "Short",
     "type.original": "Original",
-    // VideoCard
     "video.youtube": "在 YouTube 觀看",
     "video.songs_unit": "曲",
     "video.status_unlisted": "限定公開",
     "video.status_unavailable": "無法觀看",
-    // Footer
     "footer.desc": "SEG-V UtaList — 深淵組成員非公式歌回曲目資料庫",
     "footer.contact": "聯絡管理人",
     "plan.page_title": "排歌單 | SEG-V UtaList",
@@ -136,7 +122,6 @@ export const translations: Record<Locale, Record<string, string>> = {
     "plan.since_3m": "3 個月以上沒唱",
     "plan.since_6m": "半年以上沒唱",
     "plan.since_12m": "1 年以上沒唱",
-    // Tags
     "tag.anime": "動畫",
     "tag.vocaloid": "VOCALOID",
     "tag.game": "遊戲",
@@ -269,7 +254,6 @@ export const translations: Record<Locale, Record<string, string>> = {
     "plan.since_3m": "3ヶ月以上歌っていない",
     "plan.since_6m": "半年以上歌っていない",
     "plan.since_12m": "1年以上歌っていない",
-    // Tags
     "tag.anime": "アニメ",
     "tag.vocaloid": "ボカロ",
     "tag.game": "ゲーム",
@@ -285,10 +269,8 @@ export const translations: Record<Locale, Record<string, string>> = {
   },
 };
 
-/** Build 時用的預設 locale */
 export const defaultLocale: Locale = "zh";
 
-/** Build 時取得翻譯 (server-side) */
 export function t(key: string, locale: Locale = defaultLocale): string {
   return translations[locale]?.[key] ?? translations[defaultLocale]?.[key] ?? key;
 }

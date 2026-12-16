@@ -1,5 +1,3 @@
-"""data_store 測試。"""
-
 import json
 import pytest
 from scripts.lib.data_store import (
@@ -17,10 +15,8 @@ from scripts.lib.data_store import (
 
 @pytest.fixture
 def data_dir(tmp_path):
-    """建立測試用資料目錄。"""
     songs_dir = tmp_path / "songs"
     songs_dir.mkdir()
-    # 空 channels.json
     (tmp_path / "channels.json").write_text("[]", encoding="utf-8")
     return tmp_path
 
@@ -55,9 +51,7 @@ class TestChannelData:
         data = new_channel_data("UCxxx", "テストチャンネル")
         write_channel_data(data, data_dir)
         raw = (data_dir / "songs" / "UCxxx.json").read_text(encoding="utf-8")
-        # ensure_ascii=False: 日文直接存
         assert "テストチャンネル" in raw
-        # indent=2
         assert "  " in raw
 
 
@@ -73,7 +67,7 @@ class TestMergeVideo:
         data = new_channel_data("UCxxx", "Test")
         video = _make_video("vid1")
         merge_video(data, video)
-        merge_video(data, video)  # 重複
+        merge_video(data, video)
         assert len(data["videos"]) == 1
 
     def test_merge_new_songs_to_existing_video(self, data_dir):

@@ -1,8 +1,4 @@
-/**
- * 格式化工具。
- */
 
-/** 秒數 → hh:mm:ss 或 mm:ss */
 export function formatTimestamp(seconds: number): string {
   if (!seconds || seconds <= 0) return "";
   const h = Math.floor(seconds / 3600);
@@ -13,7 +9,6 @@ export function formatTimestamp(seconds: number): string {
   return h > 0 ? `${h}:${mm}:${ss}` : `${m}:${ss}`;
 }
 
-/** 從 URL 的 ?t= 參數提取秒數 */
 export function extractSeconds(url: string): number {
   try {
     const u = new URL(url);

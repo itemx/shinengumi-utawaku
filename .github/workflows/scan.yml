@@ -2,8 +2,8 @@ name: Scan New Videos
 
 on:
   schedule:
-    - cron: '0 12 */3 * *'  # Every 3 days at UTC 12:00 (JST 21:00)
-  workflow_dispatch:          # Allow manual trigger
+    - cron: '0 12 */3 * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -30,7 +30,6 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python scripts/scan_new.py --days 7
 
-      # 削除・非公開になった動画を player の曲池から外す（1 unit / 50 本）
       - name: Check video availability
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -65,7 +64,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: ./scripts/ci/song_meta_issue.sh
 
-      # 同じ曲が別表記で 2 曲に割れていないか（丸の内／丸ノ内 等）
       - name: Report suspected duplicate songs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

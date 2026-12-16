@@ -1,10 +1,7 @@
-"""title_parser 測試 — 歌ってみた cover 標題解析。"""
-
 from scripts.lib.title_parser import parse_cover_title
 
 
 class TestPattern1KamiNoKenzoku:
-    """「神の眷属が {曲名} 歌ってみた」模式。"""
 
     def test_basic(self):
         r = parse_cover_title("神の眷属が ビビデバ 歌ってみた #shorts")
@@ -23,7 +20,7 @@ class TestPattern1KamiNoKenzoku:
         )
         assert r is not None
         assert r.title == "シンデレラ"
-        assert r.artist == "deco27"  # 從 hashtag 正確提取原唱
+        assert r.artist == "deco27"
 
     def test_remix(self):
         r = parse_cover_title("神の眷属が メルト CPK！remix 歌ってみた 【#渉海よひら / 深淵組】")
@@ -42,7 +39,6 @@ class TestPattern1KamiNoKenzoku:
 
 
 class TestPattern2BracketUttemita:
-    """「【 #歌ってみた 】{曲名}【 VTuber 】」模式。"""
 
     def test_basic(self):
         r = parse_cover_title("【 #歌ってみた 】ビビデバ【 渉海よひら 】")
@@ -72,12 +68,10 @@ class TestPattern2BracketUttemita:
     def test_song_slash_artist_in_title(self):
         r = parse_cover_title("【 #歌ってみた 】 ビビデバ/星待すいせい  【 #渉海よひら 深淵組 】")
         assert r is not None
-        # この場合、"ビビデバ/星待すいせい" がそのまま取れる
         assert "ビビデバ" in r.title
 
 
 class TestPattern3NewVtuber:
-    """「【 #新人vtuber 】{曲名-歌手}【 VTuber 】歌ってみた」模式。"""
 
     def test_with_dash_artist(self):
         r = parse_cover_title("【 #新人vtuber 】   極楽浄土-GARNiDELiA    【 渉海よひら 】 歌ってみた")
@@ -87,7 +81,6 @@ class TestPattern3NewVtuber:
 
 
 class TestPattern4CoverHashtag:
-    """「{曲名} cover #shorts #歌ってみた」模式。"""
 
     def test_basic(self):
         r = parse_cover_title("ビビデバ cover #shorts #歌ってみた #渉海よひら")
@@ -96,7 +89,6 @@ class TestPattern4CoverHashtag:
 
 
 class TestNonCover:
-    """非 cover 影片應返回 None。"""
 
     def test_singing_stream(self):
         assert parse_cover_title("【 #歌枠 】SINGING STREAM！初見さん大歓迎！") is None

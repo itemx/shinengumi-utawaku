@@ -1,11 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 
-/**
- * セトリ作成ツールの使い方ガイド（日本語）。
- * 内容の元原稿は docs/SETLIST_GUIDE_ja.md。
- * スクリーンショットは scripts/guide/capture.mjs で再生成できる。
- */
 const shots = {
   overview: "/guide/01-overview.png",
   channel: "/guide/02-channel.png",
@@ -292,19 +287,16 @@ const shots = {
   .guide dd { margin: 0.3rem 0 0 1.6rem; line-height: 1.85; }
   .guide dd::before { content: "A. "; color: #5e2a89; font-weight: 700; }
 
-  /* PDF / 印刷時 */
   @media print {
     header, footer, #player-bar { display: none !important; }
     .guide { max-width: 100%; font-size: 10.5pt; }
 
-    /* 見出しは中で割らない＋直後で改ページしない（丸番号が切れるのを防ぐ） */
     .guide h2, .guide h3 {
       break-inside: avoid; page-break-inside: avoid;
       break-after: avoid;  page-break-after: avoid;
     }
     .guide h3 .num { break-inside: avoid; page-break-inside: avoid; }
 
-    /* 見出しの直後の本文までは一緒に置く */
     .guide h3 + p, .guide h3 + ol, .guide h3 + ul {
       break-before: avoid; page-break-before: avoid;
     }
@@ -315,14 +307,11 @@ const shots = {
     }
     .guide p { orphans: 2; widows: 2; }
 
-    /* 圖片限高，避免單張圖佔滿整頁、頁數與檔案暴增 */
     .guide figure img { max-height: 8.5cm; width: auto; margin: 0 auto; }
     .guide figure { text-align: center; box-shadow: none; }
 
-    /* 背景（丸番号のグラデーション等）を確実に出す */
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
-    /* PDF 裡按鈕連結沒有意義 */
     .guide a[href="/plan"] { display: none !important; }
   }
 </style>

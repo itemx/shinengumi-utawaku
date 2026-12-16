@@ -8,7 +8,6 @@ const channelNames = channels.map(ch => ch.name);
 const channelMap = Object.fromEntries(channels.map(ch => [ch.name, ch.channelId]));
 const GITHUB_REPO = "itemx/shinengumi-utawaku";
 
-// Build reverse alias lookup for client-side normalization
 const aliasRaw = JSON.parse(fs.readFileSync("data/aliases.json", "utf-8"));
 function buildReverseLookup(section: Record<string, string[]>): Record<string, string> {
   const rev: Record<string, string> = {};
@@ -22,7 +21,6 @@ function buildReverseLookup(section: Record<string, string[]>): Record<string, s
 const songAliases = buildReverseLookup(aliasRaw.songs || {});
 const artistAliases = buildReverseLookup(aliasRaw.artists || {});
 
-// Build known_songs lookup (title_lower → artist) for auto-fill
 const knownSongsRaw = JSON.parse(fs.readFileSync("data/known_songs.json", "utf-8"));
 const knownSongs: Record<string, string> = {};
 const titleArtists: Record<string, Set<string>> = {};
@@ -46,9 +44,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       貼上 YouTube 影片網址和曲目清單，預覽確認後提交。
     </p>
 
-    <!-- 熱心的觀眾開始投稿了。說明放在貼 URL 之前就看得到的位置，
-         但預設摺疊，免得每次投稿的老手都要滑過去。
-         i18n 用 textContent 套用，所以不放 inline HTML（切語言時會被洗掉）。 -->
     <details class="mb-5 rounded-lg border border-border bg-border/10 text-xs text-text-muted">
       <summary class="cursor-pointer px-3 py-2 font-medium text-text hover:text-primary"
         data-i18n="submit.format_help">格式說明</summary>
@@ -71,7 +66,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       </ul>
     </details>
 
-    <!-- YouTube URL -->
     <div class="mb-4">
       <label class="block text-sm font-medium mb-1" data-i18n="submit.url_label">YouTube URL</label>
       <input
@@ -80,14 +74,12 @@ for (const [k, v] of Object.entries(titleArtists)) {
         placeholder="https://www.youtube.com/watch?v=..."
         class="w-full px-4 py-2 border border-border rounded-lg text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
       />
-      <!-- Video preview -->
       <div id="video-preview" class="mt-2 hidden">
         <div class="flex items-center gap-3 p-3 bg-border/30 rounded-lg">
           <img id="preview-thumb" class="w-20 h-15 rounded object-cover shrink-0" src="" alt="" />
           <div class="flex-1 min-w-0">
             <div id="preview-title" class="font-medium text-sm truncate"></div>
             <div id="preview-author" class="text-xs text-text-muted"></div>
-            <!-- Video type badge -->
             <div id="video-type-badge" class="mt-1"></div>
           </div>
           <div id="channel-status" class="shrink-0"></div>
@@ -96,7 +88,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       <div id="url-error" class="text-xs text-red-500 mt-1 hidden"></div>
     </div>
 
-    <!-- Video type selector -->
     <div id="type-selector" class="mb-4 hidden">
       <label class="block text-sm font-medium mb-2" data-i18n="submit.type_label">類型</label>
       <div class="flex gap-2 flex-wrap">
@@ -115,7 +106,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       </div>
     </div>
 
-    <!-- Single song auto-detect (for cover/original/short) -->
     <div id="single-song-section" class="mb-4 hidden">
       <div class="p-4 border border-border rounded-lg bg-border/10">
         <p class="text-sm text-text-muted mb-2" data-i18n="submit.auto_detected">自動偵測為單曲投稿：</p>
@@ -126,7 +116,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       </div>
     </div>
 
-    <!-- Setlist text (for streams only) -->
     <div id="setlist-section" class="mb-4 hidden">
       <label class="block text-sm font-medium mb-1" data-i18n="submit.setlist_label">曲目清單（每行一曲）</label>
       <textarea
@@ -147,7 +136,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       </button>
     </div>
 
-    <!-- Preview table -->
     <div id="preview-section" class="hidden mb-6">
       <h3 class="font-bold mb-2" data-i18n="submit.preview_title">解析結果</h3>
       <p id="preview-count" class="text-sm text-text-muted mb-2"></p>
@@ -165,7 +153,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       </div>
     </div>
 
-    <!-- Submit button -->
     <button
       id="btn-submit"
       class="hidden px-6 py-2 rounded-full text-sm font-medium text-white transition-colors"
@@ -177,32 +164,22 @@ for (const [k, v] of Object.entries(titleArtists)) {
   </div>
 
   <script is:inline define:vars={{ GITHUB_REPO, channelNames, channelMap, songAliases, artistAliases, knownSongs }}>
-    // 既知の歌手（空白なしの / を分けるときに使う）
     var KNOWN_ARTISTS = {};
     Object.keys(knownSongs).forEach(function (k) { KNOWN_ARTISTS[knownSongs[k]] = true; });
 
-    // --- Light normalizer (mirrors Python normalizer's most impactful rules) ---
     var QUOTE_OPEN = /^[「」『』""'']+/;
     var QUOTE_CLOSE = /[「」『』""'']+$/;
     var FEAT_PAREN_RE = /\s*[\(（]feat\.?\s+.+?[\)）]\s*$/i;
-    // 日本語や閉じ括弧の直後なら空白なしでも feat（normalizer.py の _FEAT_TAIL と同じ）
     var FEAT_RE = /(?:\s+|(?<=[^\x00-\x28\x2A-\x7F]))(?:feat|ft)(?:\.\s*|\s+).+$/i;
 
     function normalizeText(text, isTitle) {
-      // NFKC (fullwidth → halfwidth etc.)
       text = text.normalize("NFKC");
-      // Remove zero-width characters
       text = text.replace(/[\u200B-\u200D\uFEFF\u00AD\u2060\u180E]/g, "");
-      // Wave dash → ASCII tilde
       text = text.replace(/\u301C/g, "~").replace(/\uFF5E/g, "~");
-      // Strip + collapse whitespace
       text = text.trim().replace(/\s+/g, " ");
-      // Remove wrapping quotes only when both ends are quoted
-      // (preserve legitimate inner/trailing quotes like Don't say "lazy")
       if (QUOTE_OPEN.test(text) && QUOTE_CLOSE.test(text)) {
         text = text.replace(QUOTE_OPEN, "").replace(QUOTE_CLOSE, "");
       }
-      // Remove (feat. xxx) and feat. xxx from both titles and artists
       text = text.replace(FEAT_PAREN_RE, "");
       text = text.replace(FEAT_RE, "");
       return text.trim();
@@ -211,18 +188,14 @@ for (const [k, v] of Object.entries(titleArtists)) {
     function normalizeSong(title, artist) {
       title = normalizeText(title, true);
       artist = normalizeText(artist, false);
-      // Alias lookup
       var ct = songAliases[title.toLowerCase()];
       if (ct) title = ct;
       var ca = artistAliases[artist.toLowerCase()];
       if (ca) artist = ca;
-      // 「あやふや/ロクデナシ」: 空白なしの / は、右側が既知の歌手のときだけ分ける
-      // （"1/6" のような曲名を切らないため。normalizer.py の split_bare_slash と同じ）
       if (!artist && /[\/／]/.test(title)) {
         var m = title.match(/^(.+?)\s*[\/／]\s*([^\/／]+)$/);
         if (m && KNOWN_ARTISTS[m[2].trim()]) { title = m[1].trim(); artist = m[2].trim(); }
       }
-      // Auto-fill missing artist from known_songs
       var autoFilled = false;
       if (!artist) {
         var ka = knownSongs[title.toLowerCase()];
@@ -234,7 +207,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       return { title: title, artist: artist, autoFilled: autoFilled };
     }
 
-    // --- URL parser ---
     function parseYouTubeUrl(input) {
       var text = input.trim();
       if (!text) return null;
@@ -250,51 +222,38 @@ for (const [k, v] of Object.entries(titleArtists)) {
       return null;
     }
 
-    // --- Video type detection from title ---
     function detectVideoType(title, urlIsShort) {
       if (urlIsShort) return "short";
       if (/歌枠|karaoke|[Ss]inging\s*[Ss]tream|歌回/.test(title)) return "stream";
       if (/[Oo]riginal\s*[Ss]ong|オリジナル/.test(title)) return "original";
       if (/歌ってみた|[Cc]over/.test(title)) return "cover";
-      // 含【】且像直播標題
       if (/【.*(?:歌|sing|#).*】/.test(title)) return "stream";
       return "unknown";
     }
 
-    // --- Title parser for single songs ---
     function parseSingleSongTitle(title) {
-      // 「曲名 / 歌手 Covered by VTuber」
       var m = title.match(/^(?:【[^】]*】\s*)?(.+?)\s*\/\s*(.+?)\s+[Cc]overed/);
       if (m) return { title: m[1].trim(), artist: m[2].replace(/\s*[Cc]overed.*$/,"").trim() };
-      // 「【歌ってみた】曲名【VTuber】」
       m = title.match(/【\s*#?歌ってみた\s*】\s*(.+?)\s*【/);
       if (m) { var s = m[1].trim(); return { title: s.split(/\s*\/\s*/)[0], artist: "" }; }
-      // 「【Original Song】曲名 / VTuber」
       m = title.match(/【[^】]*[Oo]riginal[^】]*】\s*(.+?)(?:\s*\/\s*.+)?$/);
       if (m) return { title: m[1].replace(/\s*(?:Official\s*MV|MV).*$/i,"").trim(), artist: "" };
-      // 「曲名 / 歌手」
       m = title.match(/^(.+?)\s*\/\s*(.+?)(?:\s*【|$)/);
       if (m) return { title: m[1].trim(), artist: m[2].trim() };
       return { title: title.replace(/\s*【.*】\s*/g,"").trim(), artist: "" };
     }
 
-    // --- Setlist parser ---
     var TIMESTAMP_RE = /^\s*(\d{1,2}:\d{2}(?::\d{2})?)\s+(.+)$/;
     var RANGE_TS_RE = /^\s*(\d{1,2}:\d{2}(?::\d{2})?)\s*-\s*\d{1,2}:\d{2}(?::\d{2})?\s+(.+)$/;
-    // 點後面緊接數字時不算編號 —— 曲名本身就是小數的情況 (例: "8.32")
-    // scripts/lib/comment_parser.py の _NUMBERING_RE と同じ規則
     var NUMBERING_RE = /^\d{1,3}[\.\)](?!\d)\s*/;
     var PREFIX_RE = /^(?:アンコール|encore|EN)[：:\s]+\s*/i;
     var SEPARATORS = [" / ", " ／ ", " - ", " − ", " ー "];
     var SKIP_TITLES = ["スタート","start","START","エンディング","ending","ENDING","雑談","トーク","休憩","配信開始","配信終了","開始","はじまり","始まり","オープニングトーク","エンディングトーク","MC","オープニング","OP","ED","おしゃべり","フリートーク","Free Talk","free talk"];
-    // 「おしゃべり (Free Talk)🫧」「エンディング (ED)」も標記と判定する（括弧と絵文字を落として比べる）
     function isMarker(t) {
       return SKIP_TITLES.indexOf(t) >= 0 ||
         SKIP_TITLES.indexOf(t.replace(/\s*[(（][^()（）]*[)）]|[^\p{L}\p{N}\s]+/gu, "").trim()) >= 0;
     }
-    // YouTube の画面からコピーした "[0:06:48](https://…)" → "0:06:48"
     var MD_TS_LINK_RE = /\[(\d{1,2}:\d{2}(?::\d{2})?)\]\([^)\s]*\)/g;
-    // 行末の英訳括弧 "(Ambiguous / Rokudenashi)"。中身に " / " があり日本語を含まないものだけ
     var TRANSLATION_PAREN_RE = /\s*[(（]([^()（）\u3040-\u30FF\u3400-\u9FFF]*\s[\/／]\s[^()（）\u3040-\u30FF\u3400-\u9FFF]*)[)）]\s*$/;
 
     function tsToSec(ts) {
@@ -307,20 +266,17 @@ for (const [k, v] of Object.entries(titleArtists)) {
       var bm = text.match(/[「『](.+?)[」』]\s*[/／\-]?\s*(.+)?/);
       if (bm) return [bm[1].trim(), (bm[2]||"").trim()];
       for (var i=0;i<SEPARATORS.length;i++) {
-        // ー 收尾為裝飾括號 (例: 1/6 ー out of the gravity ー)，不當分隔符
         if (SEPARATORS[i] === " ー " && /ー\s*$/.test(text)) continue;
         var lastIdx = text.lastIndexOf(SEPARATORS[i]);
         if (lastIdx >= 0) {
           return [text.slice(0, lastIdx).trim(), text.slice(lastIdx + SEPARATORS[i].length).trim()];
         }
       }
-      // 寬鬆 / : 最後一個 / 分割
       var slashIdx = text.lastIndexOf(" / ");
       if (slashIdx < 0) slashIdx = text.lastIndexOf(" ／ ");
       if (slashIdx >= 0) {
         return [text.slice(0, slashIdx).trim(), text.slice(slashIdx + 3).trim()];
       }
-      // 「曲名 /【初音ミク】歌手」: / の前にだけ空白（ハロ/ハワユ は曲名の一部）
       var tm = text.match(/^(.+)\s[\/／](\S.*)$/);
       if (tm) return [tm[1].trim(), tm[2].trim()];
       return [text, ""];
@@ -342,7 +298,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
         var rest = m[2].replace(/[🎵🎶🎤🎸🎹🎼🎧♪♫★☆▶►]+/g, "").trim();
         rest = rest.replace(NUMBERING_RE, "").trim();
         rest = rest.replace(TRANSLATION_PAREN_RE, "").trim();
-        // 「歌練習 (Practice) VAMPY」: 練習でも一曲通して歌うことがあるので、前置きだけ落とす
         rest = rest.replace(/^歌練習\s*(?:[(（]Practice[)）])?\s*/i, "").trim();
         var ta = splitTA(rest);
         if (!ta[0] || isMarker(ta[0])) continue;
@@ -351,8 +306,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       return dedupeByTimestamp(songs);
     }
 
-    // 同じ時間に複数曲があるのは、日本語セトリとローマ字/英訳セトリの併記が原因。
-    // 日本語を含む方を原題として優先する。comment_parser.py の _dedupe_by_timestamp と同じ規則
     var JP_CHARS_RE = /[぀-ヿ㐀-鿿]/;
     function dedupeByTimestamp(songs) {
       var kept = {}, out = [];
@@ -374,7 +327,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
       });
     }
 
-    // --- DOM ---
     var inputUrl = document.getElementById("input-url");
     var inputSetlist = document.getElementById("input-setlist");
     var btnPreview = document.getElementById("btn-preview");
@@ -400,7 +352,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
     var currentChannelId = "";
     var channelAllowed = false;
     var detectedType = "unknown";
-    var autoDetected = null; // { title, artist }
+    var autoDetected = null;
     var parsedSongs = [];
 
     var typeLabels = {
@@ -411,18 +363,15 @@ for (const [k, v] of Object.entries(titleArtists)) {
       unknown: { zh: "未知類型", ja: "不明", color: "bg-border text-text-muted" },
     };
 
-    // --- Switch type (auto or manual) ---
     function switchToType(type) {
       detectedType = type;
 
-      // Update badge with i18n key
       var label = typeLabels[type] || typeLabels.unknown;
       var i18nKey = "submit.type_" + type;
       videoTypeBadge.innerHTML =
         '<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold ' + label.color + '" data-i18n="' + i18nKey + '">' +
         label.zh + '</span>';
 
-      // Highlight active type button
       document.querySelectorAll(".type-btn").forEach(function(btn) {
         var active = btn.getAttribute("data-type-btn") === type;
         btn.classList.toggle("border-primary", active);
@@ -431,7 +380,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
         btn.classList.toggle("border-border", !active);
       });
 
-      // Show/hide sections
       if (type === "stream" || type === "unknown") {
         setlistSection.classList.remove("hidden");
         singleSongSection.classList.add("hidden");
@@ -450,18 +398,15 @@ for (const [k, v] of Object.entries(titleArtists)) {
         if (channelAllowed) btnSubmit.classList.remove("hidden");
       }
 
-      // 重新套用 i18n（動態產生的 DOM 需要更新）
       if (window.__applyI18n) window.__applyI18n();
     }
 
-    // --- Type button clicks ---
     document.querySelectorAll(".type-btn").forEach(function(btn) {
       btn.addEventListener("click", function() {
         switchToType(btn.getAttribute("data-type-btn"));
       });
     });
 
-    // --- URL input ---
     var urlTimer;
     inputUrl.addEventListener("input", function() {
       clearTimeout(urlTimer);
@@ -495,7 +440,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
             currentVideoTitle = data.title || "";
             videoPreview.classList.remove("hidden");
 
-            // 頻道驗證
             var authorName = data.author_name || "";
             channelAllowed = channelNames.indexOf(authorName) >= 0;
             currentChannelId = channelMap[authorName] || "";
@@ -511,7 +455,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
                 '<span data-i18n="submit.channel_rejected">此頻道未開放提交</span></span>';
             }
 
-            // 顯示類型選擇器 + 自動偵測預選
             typeSelector.classList.remove("hidden");
             var autoType = detectVideoType(currentVideoTitle, result.isShort);
             switchToType(autoType);
@@ -528,10 +471,8 @@ for (const [k, v] of Object.entries(titleArtists)) {
       }, 500);
     });
 
-    // --- Preview (stream mode) ---
     btnPreview.addEventListener("click", function() {
       parsedSongs = parseSetlist(inputSetlist.value);
-      // Normalize all parsed songs
       for (var i=0;i<parsedSongs.length;i++) {
         var n = normalizeSong(parsedSongs[i].title, parsedSongs[i].artist);
         parsedSongs[i].title = n.title;
@@ -566,14 +507,12 @@ for (const [k, v] of Object.entries(titleArtists)) {
       }
     });
 
-    // --- Submit ---
     btnSubmit.addEventListener("click", function() {
       if (!currentVideoId || !channelAllowed) return;
 
       var issueBody, issueTitle;
 
       if (autoDetected && (detectedType === "cover" || detectedType === "original" || detectedType === "short")) {
-        // 單曲模式
         issueBody =
           "---\n" +
           "video_id: " + currentVideoId + "\n" +
@@ -585,7 +524,6 @@ for (const [k, v] of Object.entries(titleArtists)) {
           "0:00 " + autoDetected.title + (autoDetected.artist ? " / " + autoDetected.artist : "");
         issueTitle = "[" + detectedType + "] " + autoDetected.title;
       } else {
-        // セトリ模式
         if (parsedSongs.length === 0) return;
         var setlistBody = parsedSongs.map(function(s) {
           return s.timestamp + " " + s.title + (s.artist ? " / " + s.artist : "");

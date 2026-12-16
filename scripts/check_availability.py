@@ -1,21 +1,4 @@
 #!/usr/bin/env python3
-"""既存の全動画の公開状態をチェックして data/songs/*.json に記録する。
-
-付与するフィールド (video エントリ直下):
-    videoStatus: "unlisted" | "unavailable"
-
-「公開」は正常なので **フィールドを付けない**（既存データを汚さないため）。
-
-YouTube API の制約:
-    非公開 (private) と 削除済み (deleted) は API 上で区別できない。
-    どちらも結果に含まれないため、まとめて "unavailable" とする。
-
-使い方:
-    python scripts/check_availability.py            # 全動画チェック
-    python scripts/check_availability.py --dry-run  # 書き込まず結果だけ表示
-
-API 消費: 1 unit / 50 本
-"""
 
 from __future__ import annotations
 
@@ -43,7 +26,6 @@ def main():
     os.environ.update({k: v for k, v in dotenv_values(".env").items() if v})
     yt = YouTubeClient()
 
-    # 全 videoId を収集
     files = sorted(SONGS_DIR.glob("*.json"))
     all_ids: list[str] = []
     for p in files:

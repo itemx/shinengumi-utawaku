@@ -1,16 +1,4 @@
 #!/usr/bin/env python3
-"""找出「是歌枠但沒有セトリ」的直播。
-
-掃描頻道搜到的歌枠影片，比對已解析資料，
-列出缺少 timestamp 的影片供手動補充。
-
-用法:
-    python scripts/find_missing.py <URL|ID>
-
-輸出:
-    data/missing_setlists.json
-    stdout 表格
-"""
 
 from __future__ import annotations
 
@@ -32,13 +20,11 @@ from scripts.lib.data_store import (
     DATA_DIR,
 )
 
-# 歌枠標題特徵 (用來區分真歌枠 vs shorts/歌ってみた)
 _UTAWAKU_PATTERNS = re.compile(
     r"歌枠|karaoke|singing\s*stream|SINGING\s*STREAM",
     re.IGNORECASE,
 )
 
-# 非歌枠的排除模式
 _EXCLUDE_PATTERNS = re.compile(
     r"#shorts|歌ってみた|cover\b",
     re.IGNORECASE,
@@ -61,7 +47,6 @@ def main():
 
     yt = YouTubeClient()
 
-    # 解析 handle
     if result.id.startswith("@"):
         channel_id = yt.resolve_handle(result.id)
     else:
@@ -70,21 +55,17 @@ def main():
     ch_info = yt.get_channel_info(channel_id)
     print(f"📺 {ch_info['name']} ({channel_id})")
 
-    # 搜尋歌枠
     ch_config = find_channel(channel_id)
     keywords = ch_config.get("keywords") if ch_config else None
     all_videos = yt.search_singing_streams(channel_id, keywords)
     print(f"   搜到 {len(all_videos)} 部影片")
 
-    # 已有セトリ的影片
     existing = get_existing_video_ids(channel_id)
     print(f"   已有セトリ: {len(existing)} 部")
 
-    # 找出缺少的
     missing_ids = [v for v in all_videos if v not in existing]
     print(f"   待檢查: {len(missing_ids)} 部")
 
-    # 取得影片資訊，判斷是否為真歌枠
     missing_utawaku = []
 
     for vid_id in missing_ids:
@@ -92,7 +73,6 @@ def main():
             info = yt.get_video_info(vid_id)
             title = info["title"]
 
-            # 判斷是否為真歌枠 (排除 shorts/歌ってみた)
             is_utawaku = bool(_UTAWAKU_PATTERNS.search(title))
             is_excluded = bool(_EXCLUDE_PATTERNS.search(title))
 
@@ -108,10 +88,8 @@ def main():
         except Exception as e:
             print(f"   ⚠ {vid_id}: {e}")
 
-    # 按日期排序 (新→舊)
     missing_utawaku.sort(key=lambda x: x["publishedAt"], reverse=True)
 
-    # 輸出
     print(f"\n{'='*60}")
     print(f"歌枠但沒セトリ: {len(missing_utawaku)} 部 (需手動補 timestamp)")
     print(f"{'='*60}")
@@ -122,7 +100,6 @@ def main():
         print(f"  {i:2d}. [{date}] {title_short}")
         print(f"      {entry['url']}")
 
-    # 存檔
     output_data = {
         "channelId": channel_id,
         "channelName": ch_info["name"],

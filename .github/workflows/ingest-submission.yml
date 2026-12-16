@@ -11,7 +11,6 @@ permissions:
 
 jobs:
   ingest:
-    # 只處理帶 setlist-submission label 的 Issue
     if: contains(github.event.issue.labels.*.name, 'setlist-submission')
     runs-on: ubuntu-latest
 
@@ -27,8 +26,6 @@ jobs:
 
       - name: Parse and ingest
         id: ingest
-        # 失敗理由が Actions のログにしか残らず、投稿者からは「何も起きない」ように
-        # 見えていた。出力を控えて、失敗時に issue へ貼る。
         run: |
           set -o pipefail
           python scripts/ingest_issue.py ${{ github.event.issue.number }} 2>&1 | tee /tmp/ingest.log
@@ -80,7 +77,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # 投稿が入るたびに新曲の tags/duration 抜けをチェックする
       - name: Report unfilled song_meta
         if: steps.commit.outputs.changed == 'true'
         env:

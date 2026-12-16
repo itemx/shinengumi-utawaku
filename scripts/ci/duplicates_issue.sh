@@ -1,9 +1,4 @@
 #!/usr/bin/env bash
-# 重複曲目の疑いを GitHub issue で追跡する（scripts/find_duplicates.py）。
-#
-# 疑いがあれば追跡 issue を 1 本だけ持つ: 開いていれば本文を最新に書き換え、無ければ作る。
-# 疑いが 0 件になったら開いている追跡 issue を閉じる。
-# scan.yml（3 日ごと）から呼ぶ。ローカルからも gh の認証さえあれば実行可。
 set -euo pipefail
 
 cd "$(dirname "$0")/../.."

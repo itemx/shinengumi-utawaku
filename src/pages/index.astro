@@ -5,8 +5,6 @@ import { getChannels, getStats } from "../lib/data";
 const channels = getChannels();
 const stats = getStats();
 
-// 深淵組のオリジナル曲 MV。曲庫の演唱記録とは別枠なので、ここに直接書く。
-// dur は渡さない —— MV は曲そのものなので、動画の尺いっぱいまで再生させる。
 const originals = [
   { videoId: "KMAhIKpDAv0", title: "Across the world !!", artist: "深淵組", date: "2024-09-15", start: 0 },
   { videoId: "Tug67ohsUi4", title: "ときのしおり", artist: "深淵組", date: "2026-09-20", start: 0 },
@@ -41,7 +39,6 @@ const originals = [
       var label = btn.querySelector("span");
       var tracks = null;
 
-      /** 「全演唱隨機播放」は演唱単位で混ぜる。同じ曲でも日付が違えば別の 1 曲として扱う。 */
       async function build() {
         var perf = await fetch("/performances.json").then(function (r) { return r.json(); });
         var out = [];
@@ -73,7 +70,6 @@ const originals = [
         }
         if (!tracks.length) return;
 
-        // Fisher-Yates 洗牌（毎回混ぜ直すので、同じ並びにはならない）
         var q = tracks.slice();
         for (var i = q.length - 1; i > 0; i--) {
           var j = Math.floor(Math.random() * (i + 1));
@@ -87,7 +83,6 @@ const originals = [
   {channels.length === 0 ? (
     <p class="text-center text-text-muted" data-i18n="index.no_channels">尚未登錄任何頻道</p>
   ) : (
-    <!-- flex + justify-center：チャンネル数が列数に満たなくても中央に揃う -->
     <div class="flex flex-wrap justify-center gap-6">
       {channels.map((ch) => {
         const s = stats[ch.channelId];
@@ -138,7 +133,6 @@ const originals = [
     </div>
   )}
 
-  <!-- 深淵組のオリジナル曲。クリックで PlayerBar に流す（ページ遷移しない） -->
   <section class="mt-10">
     <h2 class="text-center text-sm font-medium text-text-muted mb-4" data-i18n="index.originals">
       深淵組 原創曲
@@ -176,7 +170,6 @@ const originals = [
   <script is:inline>
     document.querySelectorAll("[data-original]").forEach(function (el) {
       el.addEventListener("click", function () {
-        // dur を渡さないと PlayerBar は動画の尺いっぱいまで再生する（MV は 1 曲そのもの）
         if (window.__playQueue) window.__playQueue([JSON.parse(el.dataset.original)], 0);
       });
     });

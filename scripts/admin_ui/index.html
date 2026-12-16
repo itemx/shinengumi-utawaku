@@ -116,7 +116,6 @@
 <div id="toast" class="toast"></div>
 
 <script>
-// ---------- Utilities ----------
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => document.querySelectorAll(sel);
 
@@ -144,7 +143,6 @@ function debounce(fn, ms) {
   return (...args) => { clearTimeout(t); t = setTimeout(() => fn(...args), ms); };
 }
 
-// ---------- Tabs ----------
 $$('.tabs button').forEach(btn => {
   btn.onclick = () => {
     $$('.tabs button').forEach(b => b.classList.remove('active'));
@@ -155,7 +153,6 @@ $$('.tabs button').forEach(btn => {
   };
 });
 
-// ---------- Songs ----------
 let songs = [];
 
 async function loadSongs() {
@@ -263,7 +260,6 @@ async function deleteSong(idx) {
   }
 }
 
-// ---------- Aliases ----------
 let aliasData = { songs: {}, artists: {} };
 
 async function loadAliases() {
@@ -384,7 +380,6 @@ $$('button[data-add]').forEach(btn => {
   };
 });
 
-// ---------- Re-normalize ----------
 $('#btn-renorm').onclick = async () => {
   if (!confirm('Re-run normalizer on all song entries? This will use current aliases + normalizer rules to rewrite title/artist fields (titleRaw/artistRaw are kept intact).')) return;
   $('#btn-renorm').disabled = true;
@@ -400,7 +395,6 @@ $('#btn-renorm').onclick = async () => {
   }
 };
 
-// ---------- Git commit ----------
 async function refreshGitStatus() {
   try {
     const data = await api('/api/git/status');
@@ -440,14 +434,12 @@ $('#btn-do-commit').onclick = async () => {
   }
 };
 
-// ---------- Helpers ----------
 function escapeHtml(s) {
   return String(s || '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 }
 
 $('#search').addEventListener('input', debounce(loadSongs, 300));
 
-// ---------- Init ----------
 loadSongs();
 refreshGitStatus();
 </script>

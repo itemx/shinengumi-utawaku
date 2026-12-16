@@ -1,12 +1,4 @@
 ---
-/**
- * PlayerBar — 固定底部 YouTube 嵌入播放列。
- *
- * 功能: 播放/暫停、進度條、影片縮圖、外開 YouTube、關閉。
- * 背景色依頻道代表色動態變換。
- * 使用 YouTube IFrame Player API。
- * Progressive enhancement: JS 失敗時連結直接跳 YouTube。
- */
 import { getChannels } from "../lib/data";
 
 const channels = getChannels();
@@ -26,13 +18,11 @@ for (const ch of channels) {
   class="fixed bottom-0 left-0 right-0 z-50 translate-y-full transition-all duration-300"
   style="background-color: #5e2a89;"
 >
-  <!-- Progress bar (top edge) -->
   <div class="h-1 bg-white/10 cursor-pointer" id="progress-track">
     <div class="h-full transition-[width] duration-200" id="progress-fill" style="width: 0%; background-color: #e40079;"></div>
   </div>
 
   <div class="max-w-6xl mx-auto px-4 py-2 flex items-center gap-3 text-sm" style="color: inherit;">
-    <!-- Thumbnail -->
     <img
       id="player-thumb"
       src=""
@@ -40,28 +30,23 @@ for (const ch of channels) {
       class="w-10 h-10 rounded object-cover shrink-0 hidden"
     />
 
-    <!-- Prev -->
     <button id="btn-prev" class="p-1.5 hover:bg-white/10 rounded-full transition-colors shrink-0 hidden" title="Previous">
       <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
     </button>
 
-    <!-- Play/Pause -->
     <button id="btn-play" class="p-2 hover:bg-white/10 rounded-full transition-colors shrink-0" title="Play/Pause">
       <svg id="icon-play" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
       <svg id="icon-pause" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
     </button>
 
-    <!-- Next -->
     <button id="btn-next" class="p-1.5 hover:bg-white/10 rounded-full transition-colors shrink-0 hidden" title="Next">
       <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M16 6h2v12h-2zm-1.5 6L6 18V6z"/></svg>
     </button>
 
-    <!-- Auto-advance toggle -->
     <button id="btn-auto" class="px-1.5 py-0.5 rounded text-[10px] font-bold border border-white/30 hover:bg-white/10 transition-colors shrink-0 hidden" title="連續再生">
       AUTO
     </button>
 
-    <!-- Song info -->
     <div class="flex-1 min-w-0">
       <div class="truncate">
         <span id="player-title" class="font-medium">—</span>
@@ -72,10 +57,8 @@ for (const ch of channels) {
       </div>
     </div>
 
-    <!-- Time -->
     <div class="text-xs opacity-70 shrink-0 font-mono" id="player-time"></div>
 
-    <!-- Volume -->
     <div class="flex items-center gap-1 shrink-0">
       <button id="btn-mute" class="p-1 hover:bg-white/10 rounded-full transition-colors" title="Mute">
         <svg id="icon-vol" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
@@ -91,14 +74,12 @@ for (const ch of channels) {
       />
     </div>
 
-    <!-- Open in YouTube -->
     <a id="btn-youtube" href="#" target="_blank" rel="noopener" class="p-1.5 hover:bg-white/10 rounded-full transition-colors shrink-0" title="Open in YouTube">
       <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
         <path d="M14 3v2h3.59l-9.3 9.29 1.42 1.42L19 6.41V10h2V3h-7zM5 5v14h14v-7h-2v5H7V7h5V5H5z"/>
       </svg>
     </a>
 
-    <!-- Close -->
     <button id="btn-close" class="p-1.5 hover:bg-white/10 rounded-full transition-colors shrink-0" title="Close">
       <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
@@ -106,8 +87,6 @@ for (const ch of channels) {
     </button>
   </div>
 
-  <!-- Hidden YouTube player mount -->
-  <!-- w-0/h-0 だと iOS が再生を拒むため、1px で残して視覚的にだけ消す -->
   <div id="yt-player" class="absolute w-px h-px opacity-0 pointer-events-none overflow-hidden"></div>
 </div>
 
@@ -144,27 +123,20 @@ for (const ch of channels) {
 </style>
 
 <script is:inline define:vars={{ colorMap }}>
-  // --- Types ---
-  // TrackInfo: { videoId, start, title, artist, date }
 
-  // --- State ---
   let player = null;
   let isReady = false;
   let isPlaying = false;
   let currentTrack = null;
   let progressTimer = null;
-  // 播放佇列 (點擊時由 DOM 收集) 與自動連續播放
   let queue = [];
-  // 再生できない動画に当たったとき、次へ飛ばすか YouTube を開くか
-  // （連続再生中＝飛ばす／一覧から直接クリック＝開く）
   let skipOnError = false;
-  let skipStreak = 0;              // 連続スキップ数（全滅時の暴走防止）
+  let skipStreak = 0;
   const MAX_SKIP_STREAK = 20;
   let queueIdx = -1;
   let autoAdvance = true;
-  let fromSetlist = false;         // 佇列來自直播セトリ → 播完可接下一個直播
+  let fromSetlist = false;
 
-  // --- DOM ---
   const bar = document.getElementById("player-bar");
   const btnPlay = document.getElementById("btn-play");
   const btnPrev = document.getElementById("btn-prev");
@@ -188,12 +160,9 @@ for (const ch of channels) {
   var isMuted = false;
   var savedVolume = 80;
 
-  // --- Channel color detection ---
   function detectChannelId() {
-    // Try to get channelId from page URL or data
     const path = window.location.pathname.replace(/^\//, "").replace(/\/$/, "");
     if (path.startsWith("UC") && path.length >= 20) return path;
-    // Fallback: check meta or first key in colorMap
     const keys = Object.keys(colorMap);
     return keys.length === 1 ? keys[0] : "";
   }
@@ -223,7 +192,6 @@ for (const ch of channels) {
     }
   }
 
-  // --- YouTube IFrame API ---
   function loadYTApi() {
     if (document.getElementById("yt-api-script")) return;
     const tag = document.createElement("script");
@@ -242,7 +210,6 @@ for (const ch of channels) {
         disablekb: 1,
         modestbranding: 1,
         rel: 0,
-        // iOS Safari は playsinline が無いと原生の全画面プレイヤーに奪われる
         playsinline: 1,
       },
       events: {
@@ -255,7 +222,7 @@ for (const ch of channels) {
 
   function onStateChange(e) {
     if (e.data === YT.PlayerState.PLAYING) {
-      skipStreak = 0;   // 再生できたので連鎖リセット
+      skipStreak = 0;
       isPlaying = true;
       updatePlayIcon();
       startProgress();
@@ -271,8 +238,6 @@ for (const ch of channels) {
     }
   }
 
-  /** 再生できない動画のエラーコード
-   *  100 = 削除済み / 非公開、101・150 = 埋め込み不可、2/5 = パラメータ・プレイヤー異常 */
   function isUnplayable(code) {
     return code === 2 || code === 5 || code === 100 || code === 101 || code === 150;
   }
@@ -280,15 +245,12 @@ for (const ch of channels) {
   function onError(e) {
     if (!isUnplayable(e.data)) return;
 
-    // 連続再生中（シャッフル・自動送り・前後ボタン）なら、止めずに次へ飛ばす。
-    // 一覧から直接クリックした場合は、問題に気づけるよう YouTube を開く。
     if (skipOnError) {
       skipStreak++;
       if (skipStreak <= MAX_SKIP_STREAK && hasNext()) {
         playNext();
         return;
       }
-      // 全部再生できない等の暴走を防ぐため、ここで静かに停止
       stopProgress();
       isPlaying = false;
       updatePlayIcon();
@@ -301,7 +263,6 @@ for (const ch of channels) {
     }
   }
 
-  // --- Play control ---
   function playTrack(track) {
     loadYTApi();
     currentTrack = track;
@@ -349,7 +310,6 @@ for (const ch of channels) {
     document.body.style.paddingBottom = "";
   }
 
-  // --- UI ---
   function updateUI(track) {
     titleEl.textContent = track.title || "—";
     artistEl.textContent = track.artist ? "/ " + track.artist : "";
@@ -360,7 +320,6 @@ for (const ch of channels) {
       ? "https://youtu.be/" + track.videoId + "?t=" + track.start
       : "https://youtu.be/" + track.videoId;
 
-    // Thumbnail
     var thumbUrl = "https://img.youtube.com/vi/" + track.videoId + "/default.jpg";
     thumbEl.src = thumbUrl;
     thumbEl.classList.remove("hidden");
@@ -388,7 +347,6 @@ for (const ch of channels) {
     return m + ":" + String(s).padStart(2, "0");
   }
 
-  // --- Progress ---
   function startProgress() {
     stopProgress();
     progressTimer = setInterval(function() {
@@ -396,7 +354,6 @@ for (const ch of channels) {
       var current = player.getCurrentTime() || 0;
       var duration = player.getDuration() || 1;
 
-      // 曲目片段模式: 有結束點時，進度條顯示「這首歌」的進度而非整部影片
       var segStart = currentTrack ? currentTrack.start : 0;
       var segEnd = currentTrack ? currentTrack.end : null;
       if (segEnd && segEnd > segStart) {
@@ -412,7 +369,6 @@ for (const ch of channels) {
     }, 1000);
   }
 
-  // --- 佇列 ---
   function hasNext() { return queueIdx >= 0 && queueIdx + 1 < queue.length; }
   function hasPrev() { return queueIdx > 0; }
 
@@ -438,9 +394,6 @@ for (const ch of channels) {
   function playNext() { if (hasNext()) { skipOnError = true; playAt(queueIdx + 1); } }
   function playPrev() { if (hasPrev()) { skipOnError = true; playAt(queueIdx - 1); } }
 
-  /** 從 DOM 收集 [data-play] 建立佇列，並算出每首的結束點。
-   *  同影片內下一首的 start 即為本首結束點；否則用 data-duration。
-   *  [data-queue] の中で押されたらその範囲だけ（チャンネルページのタブ単位）。 */
   function buildQueue(clicked) {
     var scope = clicked.closest("[data-queue]") || document;
     var links = Array.prototype.slice.call(scope.querySelectorAll("[data-play]"));
@@ -460,9 +413,6 @@ for (const ch of channels) {
     queueIdx = links.indexOf(clicked);
   }
 
-  /** 本曲播完（到結束點或影片結束）：
-   *  連播開著 → 下一首；佇列已到底且是從セトリ點的 → 頻道頁的下一個直播（window.__nextStream）。
-   *  其餘（關閉連播／沒有下一個）→ 停在本首開頭，不讓影片繼續放到後面的雜談或別的歌。 */
   function finishTrack() {
     if (autoAdvance && hasNext()) { playNext(); return; }
     if (autoAdvance && fromSetlist && currentTrack && window.__nextStream
@@ -473,13 +423,10 @@ for (const ch of channels) {
   function computeEnds() {
     for (var i = 0; i < queue.length; i++) {
       var cur = queue[i], nxt = queue[i + 1];
-      // 以「歌曲長度」與「下一首開始」兩者較早者為結束點。
-      // 只看下一首時間軸的話，歌後有長串雜談時進度條會顯示離譜的長度
-      // （例：221 秒的歌顯示成 64 分鐘），自動跳下一首也要空等那段。
       if (nxt && nxt.videoId === cur.videoId && nxt.start > cur.start) {
         cur.end = cur.dur ? Math.min(nxt.start, cur.start + cur.dur) : nxt.start;
       } else if (cur.dur) {
-        cur.end = cur.start + cur.dur;    // 跨影片/最後一首：用歌曲長度
+        cur.end = cur.start + cur.dur;
       }
     }
   }
@@ -491,14 +438,11 @@ for (const ch of channels) {
     }
   }
 
-  // --- Progress bar click (seek) ---
   progressTrack.addEventListener("click", function(e) {
     if (!player || !isReady) return;
     var rect = progressTrack.getBoundingClientRect();
     var pct = Math.min(Math.max((e.clientX - rect.left) / rect.width, 0), 1);
 
-    // 進度條畫的是「這首歌」的片段（見 startProgress），所以跳轉也要用同一套座標。
-    // 用整部影片的長度換算會跳到完全無關的位置。
     var segStart = currentTrack ? currentTrack.start : 0;
     var segEnd = currentTrack ? currentTrack.end : null;
     if (segEnd && segEnd > segStart) {
@@ -508,11 +452,9 @@ for (const ch of channels) {
     }
   });
 
-  // --- Button events ---
   btnPlay.addEventListener("click", togglePlay);
   btnClose.addEventListener("click", closePlayer);
 
-  // --- Volume ---
   volumeSlider.addEventListener("input", function() {
     var vol = parseInt(volumeSlider.value);
     if (player && isReady) player.setVolume(vol);
@@ -537,19 +479,17 @@ for (const ch of channels) {
     iconMuted.classList.toggle("hidden", !isMuted);
   });
 
-  // --- Global click delegate for [data-play] ---
   document.addEventListener("click", function(e) {
     var link = e.target.closest("[data-play]");
     if (!link) return;
     e.preventDefault();
 
-    skipOnError = false;  // 直接クリックされた曲は、問題に気づけるよう YouTube を開く
+    skipOnError = false;
     skipStreak = 0;
     buildQueue(link);
     if (queueIdx >= 0) {
       playAt(queueIdx);
     } else {
-      // 找不到 (理論上不會) → 退回單曲播放
       playTrack({
         videoId: link.dataset.videoId || "",
         start: parseInt(link.dataset.start || "0", 10),
@@ -561,7 +501,6 @@ for (const ch of channels) {
     }
   });
 
-  // --- 佇列控制按鈕 ---
   btnNext.addEventListener("click", playNext);
   btnPrev.addEventListener("click", playPrev);
   btnAuto.addEventListener("click", function() {
@@ -569,11 +508,9 @@ for (const ch of channels) {
     updateQueueUI();
   });
 
-  /** 程式化播放佇列 — 供隨機播放等功能使用（不依賴 DOM 的 [data-play]）。
-   *  tracks: [{videoId, start, title, artist, date, dur}]  */
   window.__playQueue = function(tracks, startIdx, opts) {
     if (!tracks || !tracks.length) return;
-    skipOnError = true;   // シャッフル等の連続再生
+    skipOnError = true;
     skipStreak = 0;
     queue = tracks.map(function(t) {
       return {

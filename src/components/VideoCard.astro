@@ -1,8 +1,4 @@
 ---
-/**
- * 配信カード — 單場直播的セトリ。
- * セトリ本体は開いたときに /ch/{channelId}.json から描く（[channel].astro の script）。
- */
 import type { VideoEntry } from "../lib/data";
 
 interface Props {
@@ -15,9 +11,10 @@ const ytUrl = `https://www.youtube.com/watch?v=${video.videoId}`;
 ---
 
 <div class="border border-border rounded-lg p-4 hover:shadow-sm transition-shadow">
-  <details>
-    <summary class="cursor-pointer">
+  <details class="group">
+    <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
       <div class="flex items-center justify-between gap-2">
+        <span class="shrink-0 text-xs text-text-muted transition-transform group-open:rotate-90">▶</span>
         <div class="flex-1 min-w-0">
           <span class="text-xs text-text-muted">{date}</span>
           {video.videoStatus && (

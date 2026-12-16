@@ -1,5 +1,3 @@
-"""url_parser 測試。"""
-
 import pytest
 from scripts.lib.url_parser import parse, UrlParseResult
 

@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""本地資料編輯 GUI。
-
-啟動方式:
-    ./scripts/admin.sh
-"""
 
 from __future__ import annotations
 
@@ -155,7 +150,6 @@ def api_put_aliases():
 
 @app.post("/api/renormalize")
 def api_renormalize():
-    """重跑 normalize 在所有 song 項目。"""
     aliases = load_aliases(ALIASES_PATH)
     known = load_known_songs(KNOWN_PATH)
     changed = 0
@@ -200,7 +194,6 @@ def api_git_commit():
     message = body.get("message", "").strip()
     if not message:
         return jsonify({"error": "empty message"}), 400
-    # Rebuild derived data first
     try:
         subprocess.run(
             ["python", "scripts/build_stats.py"],

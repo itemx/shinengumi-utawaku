@@ -1,23 +1,4 @@
 #!/usr/bin/env python3
-"""重複曲目の疑いを洗い出す。
-
-同じ曲が別表記で 2 曲に割れているものを探す。次の 2 種類を拾う:
-
-1. 正規化し直すと既存の別の曲になる行
-   （正規化ルールが後から増えたのに、古い行が昔の表記のまま残っている。例: 千本桜 feat.初音ミク）
-2. 表記ゆれ
-   曲名を「大文字小文字・全角半角・カタカナ/ひらがな・発音記号・空白と記号」を無視して比べて同じで、
-   歌手が同じ／片方が空／片方がもう片方を含む（例: じん と じん feat.Lia）
-3. 同名・別歌手
-   曲名は同じだが歌手名がまったく違う。別の曲のことも多いが、カバー歌手や作品名・誤記が
-   歌手欄に入って割れていることもある（咲かせや咲かせ / カバネリ、快晴 / orangester）。
-
-確認済みで「別の曲」と判断したものは data/not_duplicates.json に入れておくと以後は出ない。
-
-用法:
-    python scripts/find_duplicates.py              # 標準出力に一覧
-    python scripts/find_duplicates.py --report x.md  # CI 用 Markdown（候補なしなら空ファイル）
-"""
 
 from __future__ import annotations
 
@@ -39,12 +20,11 @@ IGNORE_PATH = DATA_DIR / "not_duplicates.json"
 
 
 def fold(s: str) -> str:
-    """比較用のキー。表記ゆれになりやすい差を全部落とす"""
     s = unicodedata.normalize("NFKC", s).lower()
-    s = re.sub(r"[ァ-ヶ]", lambda m: chr(ord(m.group()) - 0x60), s)       # カタカナ → ひらがな
+    s = re.sub(r"[ァ-ヶ]", lambda m: chr(ord(m.group()) - 0x60), s)
     s = "".join(c for c in unicodedata.normalize("NFD", s) if not 0x300 <= ord(c) <= 0x36F)
     s = unicodedata.normalize("NFC", s)
-    return re.sub(r"[\W_]+", "", s)                                          # 空白・記号
+    return re.sub(r"[\W_]+", "", s)
 
 
 def load_rows() -> list[dict]:
@@ -69,7 +49,6 @@ def load_ignored() -> set[frozenset]:
 
 
 def find(rows: list[dict], ignored: set[frozenset] | None = None) -> list[dict]:
-    """候補を返す。各候補は {kind, a: (title, artist), b: (title, artist), note}"""
     aliases = load_aliases(DATA_DIR / "aliases.json")
     count: dict[tuple, int] = defaultdict(int)
     for r in rows:
@@ -84,9 +63,6 @@ def find(rows: list[dict], ignored: set[frozenset] | None = None) -> list[dict]:
         if a != b and key not in ignored and key not in out:
             out[key] = {"kind": kind, "a": a, "b": b, "note": note}
 
-    # 1. 正規化し直すと既存の別の曲になる。
-    #    ただし「削られただけ」（feat. 等が落ちた）に限る。歌手がまるごと違うものは、
-    #    元の入力が間違っていて人の手で直した行（Pray / 水樹奈々 等）なので拾わない
     for r in rows:
         if not r["titleRaw"]:
             continue
@@ -95,7 +71,6 @@ def find(rows: list[dict], ignored: set[frozenset] | None = None) -> list[dict]:
         if new != cur and new in songs and all(fold(x) in fold(y) for x, y in zip(new, cur)):
             add("stale", cur, new, f"{r['videoId']} {r['date']}")
 
-    # 2. 表記ゆれ（曲名の fold が同じで、歌手が同じ／空／包含）
     by_title: dict[str, list[tuple]] = defaultdict(list)
     for k in songs:
         by_title[fold(k[0])].append(k)

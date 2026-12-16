@@ -1,8 +1,4 @@
 ---
-/**
- * 歌曲表格 — 顯示不重複歌曲列表，可搜尋、展開演唱紀錄。
- * 演唱紀錄は開いたときに /ch/{channelId}.json から描く（[channel].astro の script）。
- */
 interface SongStat {
   title: string;
   artist: string;
@@ -22,7 +18,6 @@ interface Props {
 
 const { songs, showSearch = true } = Astro.props;
 
-// 最後に歌った日。並べ替えキーと表示の両方に使う
 const lastSung = (s: SongStat) =>
   s.appearances.reduce((m, a) => (a.date > m ? a.date : m), "").slice(0, 10);
 
@@ -46,7 +41,6 @@ const lastSung = (s: SongStat) =>
     <thead>
       <tr class="border-b-2 border-primary/20 text-left">
         <th class="py-2 px-2 font-medium">
-          <!-- 押すと並べ替え。同じ列をもう一度押すと昇順/降順が入れ替わる -->
           <div class="st-grid" id="song-sort">
             <button type="button" data-sort="title" class="sort-btn cursor-pointer text-left hover:text-primary"><span data-i18n="table.song">曲名</span><span class="sort-ind"></span></button>
             <button type="button" data-sort="artist" class="sort-btn cursor-pointer text-left hover:text-primary"><span data-i18n="table.artist">歌手</span><span class="sort-ind"></span></button>
@@ -58,8 +52,6 @@ const lastSung = (s: SongStat) =>
     </thead>
     <tbody id="song-tbody">
       {songs.map((song) => {
-        // 1 チャンネル 1000 行を超えるので、行の中身は短い class にして下の <style> で当てる
-        // （Tailwind の class を各行に書くと 1 行 1 KB、1 ページ 1.3 MB になっていた）
         const last = lastSung(song);
         return (
           <tr class="song-row" data-key={`${song.title}\t${song.artist}`} data-last={last} data-count={song.count}>
@@ -82,16 +74,13 @@ const lastSung = (s: SongStat) =>
 </div>
 
 <script>
-  // 並べ替え。初期表示は回数の多い順（getAllSongs / [channel] の並びと同じ）
   const tbody = document.getElementById("song-tbody")!;
   const all = Array.from(tbody.querySelectorAll<HTMLElement>(".song-row"));
-  // 曲名・歌手の比較用キーは data-key から作る（行ごとに属性で持つと HTML が膨らむ）
   all.forEach((r) => {
     const [t, a = ""] = r.dataset.key!.split("\t");
     r.dataset.title = t.toLowerCase();
     r.dataset.artist = a.toLowerCase();
   });
-  // 初めて押した列の向き。文字列は昇順、日付と回数は「新しい / 多い」順から
   const FIRST_DIR: Record<string, 1 | -1> = { title: 1, artist: 1, last: -1, count: -1 };
   let key = "count", dir: 1 | -1 = -1;
   const coll = new Intl.Collator("ja");
@@ -99,16 +88,14 @@ const lastSung = (s: SongStat) =>
   function cmp(a: HTMLElement, b: HTMLElement): number {
     const A = a.dataset[key] || "", B = b.dataset[key] || "";
     if (key === "count") return (Number(A) - Number(B)) * dir;
-    if (!A !== !B) return A ? -1 : 1;          // 空欄（歌手不明など）は向きに関係なく末尾
+    if (!A !== !B) return A ? -1 : 1;
     return coll.compare(A, B) * dir;
   }
   function apply() {
-    // 同順位は元の並び（回数順）を保つ。Array.sort は安定
     tbody.append(...all.slice().sort(cmp));
     document.querySelectorAll<HTMLElement>("#song-sort .sort-btn").forEach((b) => {
       const on = b.dataset.sort === key;
       b.classList.toggle("text-primary", on);
-      // 未選択の列にも薄い ↕ を出して、押せる見出しだと分かるようにする
       const ind = b.querySelector<HTMLElement>(".sort-ind")!;
       ind.textContent = on ? (dir > 0 ? " ▲" : " ▼") : " ↕";
       ind.classList.toggle("opacity-30", !on);
@@ -132,15 +119,11 @@ const lastSung = (s: SongStat) =>
     const rows = document.querySelectorAll<HTMLElement>(".song-row");
     let timer: number;
 
-    // Strip zero-width characters (U+200B, U+200C, U+200D, U+FEFF, etc.)
     const stripZW = (s: string) => s.replace(/[\u200B-\u200D\uFEFF\u00AD\u2060\u180E]/g, "");
-    // Fold katakana \u2192 hiragana so \u304B\u306A and \u30AB\u30CA match (like case-insensitivity)
     const kana = (s: string) =>
       stripZW(s).replace(/[\u30A1-\u30F6]/g, (c) =>
         String.fromCharCode(c.charCodeAt(0) - 0x60)
       );
-    // Drop diacritics so "traumerei" matches "träumerei". Japanese dakuten is
-    // U+3099/309A, outside this range, so \u304C stays distinct from \u304B.
     const deaccent = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     const norm = (s: string) => deaccent(kana(s));
 
@@ -168,8 +151,6 @@ const lastSung = (s: SongStat) =>
 )}
 
 <style is:global>
-  /* 見出しと各行で同じ列幅（行は 1 セルの中の grid なので table の列では揃わない）。
-     スマホでは曲名が潰れるので、歌手を細くして日付は年の上 2 桁を省く */
   .st-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.5fr) 3.75rem 2.25rem;

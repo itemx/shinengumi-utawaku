@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""VTuber 歌枠セトリ擷取 CLI。
-
-用法:
-    python scripts/fetch.py <URL|ID> [...URL|ID] [--force]
-"""
 
 from __future__ import annotations
 
@@ -11,7 +6,6 @@ import argparse
 import sys
 from pathlib import Path
 
-# 讓 scripts/lib 可被 import
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from dotenv import load_dotenv
@@ -45,7 +39,6 @@ def main():
     aliases = load_aliases(DATA_DIR / "aliases.json")
     known = load_known_songs(DATA_DIR / "known_songs.json")
 
-    # 1. 分類輸入
     channels: list[str] = []
     videos: list[str] = []
     playlists: list[str] = []
@@ -64,7 +57,6 @@ def main():
         elif result.type == "playlist":
             playlists.append(result.id)
 
-    # 2. 展開 playlists → videos
     for pl_id in playlists:
         print(f"📋 展開播放清單: {pl_id}")
         try:
@@ -74,24 +66,20 @@ def main():
         except Exception as e:
             print(f"   ⚠ 失敗: {e}")
 
-    # 3. 處理頻道
-    channel_video_map: dict[str, list[str]] = {}  # channelId → [videoId]
+    channel_video_map: dict[str, list[str]] = {}
 
     for ch_input in channels:
         try:
-            # 解析 handle → channelId
             if ch_input.startswith("@"):
                 print(f"🔍 解析 handle: {ch_input}")
                 channel_id = yt.resolve_handle(ch_input)
             else:
                 channel_id = ch_input
 
-            # 取得頻道資訊並註冊
             info = yt.get_channel_info(channel_id)
             upsert_channel(channel_id, info["name"], avatar=info.get("avatar", ""))
             print(f"📺 頻道: {info['name']} ({channel_id})")
 
-            # 搜尋歌枠
             ch_config = find_channel(channel_id)
             keywords = ch_config.get("keywords") if ch_config else None
             ch_videos = yt.search_singing_streams(channel_id, keywords)
@@ -101,30 +89,25 @@ def main():
         except Exception as e:
             print(f"   ⚠ 頻道處理失敗: {e}")
 
-    # 4. 處理單獨影片 (需先取得 channelId)
-    infos: dict[str, dict] = {}   # step 5 で同じ動画をもう一度引かないため
+    infos: dict[str, dict] = {}
     for vid_id in videos:
         try:
             info = infos[vid_id] = yt.get_video_info(vid_id)
             channel_id = info["channelId"]
             if channel_id not in channel_video_map:
                 channel_video_map[channel_id] = []
-                # 註冊頻道
                 ch_info = yt.get_channel_info(channel_id)
                 upsert_channel(channel_id, ch_info["name"], avatar=ch_info.get("avatar", ""))
             channel_video_map[channel_id].append(vid_id)
         except Exception as e:
             print(f"   ⚠ 影片資訊取得失敗 ({vid_id}): {e}")
 
-    # 5. 逐頻道處理影片
     total_new_videos = 0
     total_new_songs = 0
 
     for channel_id, vid_ids in channel_video_map.items():
-        # 去重
         vid_ids = list(dict.fromkeys(vid_ids))
 
-        # 過濾已抓取
         if not args.force:
             existing = get_existing_video_ids(channel_id)
             before = len(vid_ids)
@@ -137,7 +120,6 @@ def main():
             print(f"   ✓ 無新影片需要處理")
             continue
 
-        # 載入或建立頻道資料
         ch_data = read_channel_data(channel_id)
         if ch_data is None:
             ch_info = find_channel(channel_id)
@@ -148,15 +130,12 @@ def main():
 
         for vid_id in vid_ids:
             try:
-                # 取得影片資訊
                 vid_info = infos.get(vid_id) or yt.get_video_info(vid_id)
 
-                # 跳過排定中/直播中的影片 (尚未結束)
                 if vid_info.get("isUpcoming") or vid_info.get("isLive"):
                     print(f"      ⏳ {vid_info['title'][:50]}: 排定中/直播中，跳過")
                     continue
 
-                # 先嘗試作為 cover (歌ってみた) 解析
                 cover = parse_cover_title(vid_info["title"])
                 if cover:
                     nr = normalize(cover.title, cover.artist, aliases)
@@ -170,7 +149,6 @@ def main():
                         "artistRaw": cover.artist,
                         "url": f"https://youtu.be/{vid_id}",
                     }]
-                    # 用 API duration 判斷 Short (≤60s)，比標題 hashtag 更可靠
                     vid_type = "short" if vid_info.get("isShort", cover.is_short) else "cover"
                     video_entry = {
                         "videoId": vid_id,
@@ -187,7 +165,6 @@ def main():
                     print(f"      🎵 {nr.title} / {artist}{type_tag}")
                     continue
 
-                # 嘗試作為原創曲解析
                 original = parse_original_song(vid_info["title"], vid_info.get("description", ""), vid_info.get("duration", ""))
                 if original:
                     nr = normalize(original.title, original.artist, aliases)
@@ -215,10 +192,8 @@ def main():
                     print(f"      🌟 {nr.title} / {nr.artist or ch_data.get('channelName', '')} [Original]")
                     continue
 
-                # 歌枠: 取得留言
                 comments = yt.get_comments(vid_id)
 
-                # 也嘗試從影片描述擷取 (fallback)
                 songs = pick_best_comment_with_owner(comments, channel_id)
 
                 if songs is None and vid_info.get("description"):
@@ -228,11 +203,10 @@ def main():
                     print(f"      ⚠ {vid_info['title']}: 找不到セトリ")
                     continue
 
-                # 正規化
                 song_entries = []
                 for s in songs:
                     nr = normalize(s.title_raw, s.artist_raw, aliases)
-                    title, artist = split_bare_slash(nr.title, nr.artist, known)   # 「あやふや/ロクデナシ」
+                    title, artist = split_bare_slash(nr.title, nr.artist, known)
                     artist = fill_missing_artist(title, artist, known)
                     song_entries.append({
                         "timestamp": s.timestamp,
@@ -261,10 +235,8 @@ def main():
             except Exception as e:
                 print(f"      ⚠ {vid_id}: {e}")
 
-        # 寫入
         write_channel_data(ch_data)
 
-    # 摘要
     print(f"\n{'='*50}")
     print(f"完成！新增 {total_new_videos} 部影片, {total_new_songs} 首歌")
     print(f"YouTube API 用量: {yt.units_consumed} units")

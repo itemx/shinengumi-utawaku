@@ -1,16 +1,4 @@
 #!/usr/bin/env python3
-"""維護 data/song_meta.json — 每首歌 (title, artist) 的 tags 與 duration。
-
-- 掃描所有演唱紀錄，收集不重複 (title, artist)。
-- 對 song_meta.json 缺少的項目補上空白骨架 (tags:[], durationSec:null)。
-- 保留已填的 tags/durationSec，不覆蓋。
-- 冪等，可隨資料庫成長重跑。
-
-用法:
-    python scripts/build_song_meta.py            # 補新歌骨架
-    python scripts/build_song_meta.py --validate # 只檢查，不寫入
-    python scripts/build_song_meta.py --report x.md  # 未補完清單（CI 開 issue 用）
-"""
 
 from __future__ import annotations
 
@@ -24,7 +12,6 @@ DATA_DIR = Path(__file__).parent.parent / "data"
 SONGS_DIR = DATA_DIR / "songs"
 META_PATH = DATA_DIR / "song_meta.json"
 
-# 受控 tag 字彙 (英文，見 COORDINATION.md / SONG_META_GUIDE.md)
 ALLOWED_TAGS = [
     "anime", "vocaloid", "game", "tokusatsu", "idol",
     "j-pop", "k-pop", "western", "touhou", "doujin", "original", "ballad",
@@ -106,8 +93,6 @@ def main():
     print(f"song_meta 項目: {len(meta)} (新增 {added})")
     print(f"已補 (有 tag 或 duration): {filled}")
 
-    # 曲庫裡還沒有人唱過的項目。手動先登錄（等這首被唱到就自動接上）也算正常，
-    # 所以只列出來供確認，不當成錯誤，也不自動刪除。
     song_keys = {_key(t, a) for t, a in songs}
     orphans = [m for k, m in meta.items() if k not in song_keys]
     if orphans:
@@ -143,11 +128,6 @@ _REPORT_ROW_RE = re.compile(r"^\|\s*(.+?)\s*\|\s*(.*?)\s*\|")
 
 
 def _parse_report_rows(path: Path) -> set[str]:
-    """本腳本產生過的 Markdown 表格，反解析回 (title, artist) key 集合。
-
-    CI 會把目前還開著的 song_meta issue 內文倒進一個檔，用這個排除已經列過的曲目，
-    這樣新開的 issue 只會是「這次新增的部分」，不會叫 Codex 重做。
-    """
     if not path.exists():
         return set()
     keys: set[str] = set()
@@ -157,7 +137,7 @@ def _parse_report_rows(path: Path) -> set[str]:
             continue
         title, artist = m.group(1), m.group(2)
         if title in ("曲名", "---") or set(title) <= {"-", " "}:
-            continue  # 表頭與区切り線
+            continue
         keys.add(_key(title, artist))
     return keys
 
@@ -165,15 +145,6 @@ def _parse_report_rows(path: Path) -> set[str]:
 def _report(
     meta: dict[str, dict], new_keys: set[str], exclude: set[str] | None = None
 ) -> str:
-    """未補完曲目的 Markdown。全部補完時回傳空字串（CI 用 `test -s` 判斷）。
-
-    未補完 = song_meta.json 裡還沒有這筆（新曲）, 或 durationSec 是 null。
-    tags 空陣列 **不算未補完** —— 項目已存在代表 Codex 看過了，
-    「這首沒有適合的 tag」也是一種結論（例: 一般向 J-POP 以外的雜項）。
-
-    `"exempt": true` 的項目也不列 —— 查證過但公開資料查不到（同人／未發行原創曲等），
-    再列也只是每次都跳出來。排歌時長估算會 fallback 到平均值。
-    """
     exclude = exclude or set()
     missing = [
         m
@@ -212,11 +183,6 @@ def _report(
 
 
 def _dumps(items: list[dict]) -> str:
-    """序列化為與 Codex 一致的格式：每筆 4 行，tags 陣列緊湊成一行。
-
-    避免直接用 json.dumps(indent=2) —— 它會把 tags 陣列展開成多行，
-    對已有內容造成大量格式雜訊（曾造成 7000+ 行的無意義 diff）。
-    """
     lines = ["["]
     for i, m in enumerate(items):
         tags = json.dumps(m.get("tags", []), ensure_ascii=False)
@@ -224,7 +190,6 @@ def _dumps(items: list[dict]) -> str:
         title = json.dumps(m["title"], ensure_ascii=False)
         artist = json.dumps(m.get("artist", ""), ensure_ascii=False)
         comma = "," if i < len(items) - 1 else ""
-        # exempt は稀なので、付いている項目だけ 5 行目として出す
         exempt = ',\n    "exempt": true' if m.get("exempt") else ""
         lines.append(
             "  {\n"

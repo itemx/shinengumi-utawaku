@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""從已解析資料建立/更新 known_songs.json 驗證資料庫。
-
-掃描 data/songs/*.json，提取所有有歌手的曲目，
-累積成 known_songs.json 供未來解析時驗證使用。
-"""
 
 from __future__ import annotations
 
@@ -17,8 +12,7 @@ OUTPUT = DATA_DIR / "known_songs.json"
 
 
 def build():
-    """掃描所有頻道資料，建立已知歌曲資料庫。"""
-    song_counter: Counter = Counter()  # "title||artist" → count
+    song_counter: Counter = Counter()
     artist_set: set[str] = set()
     title_set: set[str] = set()
 
@@ -38,10 +32,7 @@ def build():
                     artist_set.add(artist)
                     title_set.add(title)
 
-    # 整理輸出格式
     songs = []
-    # most_common() 的同票順序取決於插入順序，任何一首歌次數變動就會讓整份檔案
-    # 重排、產生數千行的無意義 diff。用 (次數降冪, 曲名, 歌手) 固定順序。
     for key, count in sorted(
         song_counter.items(), key=lambda kv: (-kv[1], kv[0])
     ):

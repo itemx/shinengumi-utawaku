@@ -1,5 +1,3 @@
-"""comment_parser 測試。"""
-
 import pytest
 from scripts.lib.comment_parser import (
     parse_comment,
@@ -127,7 +125,6 @@ class TestParseComment:
         assert songs[0].artist_raw == "YOASOBI"
 
     def test_mixed_format_real_world(self):
-        """實際 VTuber 歌枠留言風格。"""
         text = """今日のセトリ✨
 
 3:25 夜に駆ける / YOASOBI
@@ -144,7 +141,6 @@ class TestParseComment:
 
 
     def test_filter_start_ending_markers(self):
-        """スタート/エンディング 配信標記應被過濾。"""
         text = """0:05:00 スタート
 0:10:00 夜に駆ける / YOASOBI
 0:15:00 うっせぇわ / Ado
@@ -156,7 +152,6 @@ class TestParseComment:
         assert all(s.title_raw not in ("スタート", "エンディング") for s in songs)
 
     def test_filter_talk_segments(self):
-        """雜談 timestamp 應被過濾。"""
         text = """0:05:00 夜に駆ける / YOASOBI
 0:15:00 ピーチ姫とクッパと配管工兄弟の話
 0:20:00 うっせぇわ / Ado
@@ -168,7 +163,6 @@ class TestParseComment:
         assert all("話" not in s.title_raw and "トーク" not in s.title_raw for s in songs)
 
     def test_long_titles_filtered(self):
-        """超長標題（通常是雜談描述）應被過濾。"""
         text = """0:05:00 夜に駆ける / YOASOBI
 0:15:00 以前は自分が守る派だったが、守られるも悪くない件について語りたかったのでここで一旦休憩
 0:20:00 うっせぇわ / Ado
@@ -179,18 +173,16 @@ class TestParseComment:
 
 
     def test_keep_original_songs_without_artist(self):
-        """原創曲（無歌手）應被保留，不被過濾。"""
         text = """0:05:00 夜に駆ける / YOASOBI
 0:15:00 オリジナル曲タイトル
 0:20:00 うっせぇわ / Ado
 0:30:00 シャルル / バルーン"""
         songs = parse_comment(text)
         assert songs is not None
-        assert len(songs) == 4  # 原創曲保留
+        assert len(songs) == 4
         assert any(s.title_raw == "オリジナル曲タイトル" for s in songs)
 
     def test_filter_long_no_artist_but_keep_short(self):
-        """短的無歌手項目保留，長的過濾。"""
         text = """0:05:00 夜に駆ける / YOASOBI
 0:10:00 深海の唄
 0:15:00 うっせぇわ / Ado
@@ -198,7 +190,6 @@ class TestParseComment:
 0:30:00 シャルル / バルーン"""
         songs = parse_comment(text)
         assert songs is not None
-        # 「深海の唄」(短) 保留, 「鳥恐怖症の話...」(長+句讀) 過濾
         titles = [s.title_raw for s in songs]
         assert "深海の唄" in titles
         assert not any("鳥恐怖症" in t for t in titles)
@@ -249,10 +240,9 @@ class TestPickBestComment:
             "0:05:00 A / X\n0:10:00 B / Y\n0:15:00 C / Z",
             likes=0, author_id="owner1",
         )
-        # user: 4*2 + 5 = 13, owner: 3*2 + 0 + 10 = 16
         result = pick_best_comment_with_owner([user, owner], channel_owner_id="owner1")
         assert result is not None
-        assert len(result) == 3  # owner's version won
+        assert len(result) == 3
 
     def test_no_valid_comments(self):
         chat = self._make_comment("楽しかった！")
@@ -275,7 +265,6 @@ class TestNotationFiltering:
         assert songs is not None
         titles = {s.title_raw for s in songs}
         assert titles == {"サリシノハラ", "天ノ弱", "Hello,Worker"}
-        # version annotation must not leak into artist
         assert all("ver" not in (s.artist_raw or "").lower() for s in songs)
 
     def test_skip_non_song_markers(self):
@@ -292,11 +281,6 @@ class TestNotationFiltering:
         assert {"鯨が落ちる街", "ただ声一つ", "愛が灯る"} <= titles
 
     def test_decimal_title_is_not_a_track_number(self):
-        """曲名が小数の場合、点以降を編號前綴として剥がしてはいけない。
-
-        実際に "3:09:57 8.32 / *Luna" が "32" として取り込まれた。
-        通常の編號前綴 ("01. title") は従来どおり剥がす。
-        """
         songs = parse_comment(
             "3:09:57 8.32 / *Luna\n1:00:00 01. 花に亡霊 / ヨルシカ\n2:00:00 斜陽 / ヨルシカ",
             min_songs=1,
@@ -308,10 +292,6 @@ class TestNotationFiltering:
         assert by_ts["1:00:00"].title_raw == "花に亡霊"
 
     def test_bilingual_setlist_keeps_japanese(self):
-        """日本語セトリとローマ字セトリが併記されたコメントを重複させない。
-
-        実例: scan-review issue #69 の本文は同じ時間で 2 回セトリを並べていた。
-        """
         text = (
             "00:18:43 ヒカリヘ / miwa\n"
             "00:31:36 斜陽 / ヨルシカ\n"
@@ -326,7 +306,6 @@ class TestNotationFiltering:
         assert [s.title_raw for s in songs] == ["ヒカリヘ", "斜陽", "Brave Shine"]
 
     def test_bilingual_setlist_english_first_still_keeps_japanese(self):
-        """英訳が先に並んでいても、日本語のほうを原題として残す。"""
         songs = parse_comment(
             "00:18:43 Hikari e / miwa\n00:31:36 Setting Sun / Yorushika\n"
             "00:18:43 ヒカリヘ / miwa\n00:31:36 斜陽 / ヨルシカ",
@@ -336,8 +315,6 @@ class TestNotationFiltering:
         assert [s.title_raw for s in songs] == ["ヒカリヘ", "斜陽"]
 
 
-# YouTube の画面からコピーした、英訳付き・Markdown リンク付きのセトリ
-# （実例: 2026-12 の渉海よひら 歌枠。旧パーサでは 30 曲中 6 曲が落ち、/ で切り間違えた）
 BILINGUAL = """🎶セットリスト (Set List)🫧
 [0:06:48](https://www.youtube.com/watch?v=UTJcj4BylV8&t=408s)   01. あやふや/ロクデナシ (Rokudenashi / Ambiguous)
 [0:11:58](https://www.youtube.com/watch?v=UTJcj4BylV8&t=718s)   02. ロンリーユニバース / Aqu3ra feat.flower & 初音ミク (Lonely Universe / Aqu3ra feat. flower & Hatsune Miku)
@@ -355,17 +332,16 @@ def test_bilingual_setlist_with_markdown_links():
     songs = parse_comment(BILINGUAL)
     got = [(s.timestamp, s.title_raw, s.artist_raw) for s in songs]
     assert got == [
-        ("0:06:48", "あやふや/ロクデナシ", ""),          # 空白なしの / はここでは切らない
+        ("0:06:48", "あやふや/ロクデナシ", ""),
         ("0:11:58", "ロンリーユニバース", "Aqu3ra feat.flower & 初音ミク"),
         ("0:36:49", "螺旋 - Acoustic Ver.", "9Lana"),
         ("0:47:52", "ヤミタイガール", "れるりりfeat.GUMI"),
         ("1:01:14", "Magia", "Kalafina"),
-        ("1:47:42", "初めての恋が終わる時", "ryo (supercell)"),  # / の無い括弧は歌手名の一部
+        ("1:47:42", "初めての恋が終わる時", "ryo (supercell)"),
     ]
 
 
 def test_practice_prefix_is_dropped_but_song_kept():
-    # 練習と書かれていても通して歌っていれば演唱として残す
     text = BILINGUAL + "2:38:13   歌練習 (Practice) VAMPY / HIMEHINA\n"
     s = parse_comment(text)[-1]
     assert (s.title_raw, s.artist_raw) == ("VAMPY", "HIMEHINA")

@@ -1,6 +1,3 @@
-/**
- * 資料讀取 helper — 在 Astro build 時讀取 JSON。
- */
 import fs from "node:fs";
 import path from "node:path";
 
@@ -23,9 +20,6 @@ export interface VideoEntry {
   songs: SongEntry[];
   sourceCommentId: string;
   type: "stream" | "short" | "cover" | "original";
-  /** 公開状態。公開（正常）のときは付与しない。
-   *  unlisted = 限定公開（再生は可能）／ unavailable = 視聴できません（非公開または削除済み。
-   *  YouTube API では両者を区別できないため統合） */
   videoStatus?: "unlisted" | "unavailable";
 }
 
@@ -57,8 +51,6 @@ export interface ChannelStats {
   topArtists: { artist: string; count: number }[];
 }
 
-// build 中は同じファイルを何百回も読む（VideoCard ごとに getSongMeta 等）ので
-// 1 回だけ parse する。dev server で data/ を直接いじったら再起動が要る。
 const cache = new Map<string, unknown>();
 function readJSON<T>(filePath: string): T {
   let v = cache.get(filePath);
@@ -103,7 +95,6 @@ export function getMissingSetlists(channelId: string): MissingVideo[] {
 }
 
 export function getVideosByType(data: ChannelData) {
-  // 只顯示有曲目的直播；scan 產生的 0 曲 stub (避免重複掃描用) 不列入
   const streams = data.videos.filter(
     (v) => (v.type || "stream") === "stream" && v.songs.length > 0
   );
@@ -112,7 +103,6 @@ export function getVideosByType(data: ChannelData) {
   return { streams, shorts, covers };
 }
 
-/** 收集所有頻道的不重複歌曲 */
 export function getAllSongs() {
   const channels = getChannels();
   const songMap = new Map<
@@ -176,7 +166,6 @@ export interface SongMeta {
   durationSec: number | null;
 }
 
-/** 讀取 song_meta.json，回傳 key=`title\tartist` 的 Map */
 let metaMap: Map<string, SongMeta> | null = null;
 export function getSongMeta(): Map<string, SongMeta> {
   if (metaMap) return metaMap;

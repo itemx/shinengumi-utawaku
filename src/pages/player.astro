@@ -1,18 +1,4 @@
 ---
-/**
- * /player — YouTube Music 風の独立プレイヤー。
- *
- * 背景再生は**できない**。埋め込み YouTube はタブが背面に回る／画面が消えると
- * ブラウザ側で止められ、Web 側から解除する手段は無い。
- * Brave の「バックグラウンド再生」は youtube.com 直上では効くが、公式の説明では
- * 埋め込み iframe は対象外とされている（= ここでは期待できない）。代わりに
- *   ・Screen Wake Lock で再生中は画面を消さない（Android Chrome 等）
- *   ・iOS は利用者が手動で PiP に入れれば継続する
- * を用意し、その旨を画面上に明記している。
- *
- * 曲庫は /performances.json（全演唱、視聴不可動画は除外）を実行時に取得。
- * ページに埋め込むと HTML が 100KB 級に膨らむので分けてある。
- */
 import Base from "../layouts/Base.astro";
 import { getSongMeta, getChannels } from "../lib/data";
 import { translations } from "../lib/i18n";
@@ -21,7 +7,6 @@ const meta = getSongMeta();
 const allTags = [...new Set([...meta.values()].flatMap((m) => m.tags))].sort();
 const channels = getChannels().map((c) => c.name);
 
-// inline script 内で出すメッセージ（対応する DOM が無いので両言語を持ち込む）
 const MSG_KEYS = [
   "player.empty_result",
   "player.load_failed",
@@ -41,17 +26,10 @@ const msgs = Object.fromEntries(
 
 <Base title="播放器" i18nTitleKey="player.page_title" noPlayerBar>
   <div class="max-w-6xl mx-auto">
-    <!-- md(768=タブレット縦) から 2 カラム。1 カラムのままだとジャケットが
-         700px 超に膨らんでライブラリが画面外に押し出される。 -->
     <div class="grid gap-6 items-start
                 md:grid-cols-[minmax(0,340px)_minmax(0,1fr)]
                 lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)]">
-      <!-- ===== Now playing ===== -->
       <section class="md:sticky md:top-4">
-        <!-- YouTube プレイヤーそのものをジャケットとして見せる。
-             iOS は非表示や 0×0 の埋め込みを再生してくれないため、これが唯一の確実な形。 -->
-        <!-- YT.Player はマウント要素を iframe で「置き換える」ので、class は消える。
-             サイズと位置は親側の CSS（#yt-wrap iframe）で当てる。 -->
         <div id="yt-wrap" class="relative rounded-xl overflow-hidden bg-black shadow-lg aspect-video">
           <div id="yt-mount"></div>
           <div id="art-placeholder" class="absolute inset-0 grid place-items-center text-white/50 text-sm"
@@ -66,11 +44,9 @@ const msgs = Object.fromEntries(
             <span id="np-artist"></span>
             <span id="np-date" class="text-xs"></span>
           </p>
-          <!-- どの配信の演唱かを出す。日付とチャンネルだけでは区別が付かないため -->
           <p id="np-video" class="text-[11px] text-text-muted truncate"></p>
         </div>
 
-        <!-- 進捗 -->
         <div class="mt-2">
           <div id="np-track" class="h-1.5 rounded-full bg-border cursor-pointer">
             <div id="np-fill" class="h-full rounded-full bg-primary" style="width:0"></div>
@@ -81,7 +57,6 @@ const msgs = Object.fromEntries(
           </div>
         </div>
 
-        <!-- 操作 -->
         <div class="mt-2 flex items-center justify-center gap-2">
           <button id="btn-shuffle" title="Shuffle"
             class="ctl p-2 rounded-full text-text-muted hover:text-primary hover:bg-primary/10">
@@ -111,7 +86,6 @@ const msgs = Object.fromEntries(
           </button>
         </div>
 
-        <!-- 音量 -->
         <div class="mt-2 flex items-center gap-2">
           <svg class="w-4 h-4 text-text-muted shrink-0" fill="currentColor" viewBox="0 0 24 24">
             <path d="M3 10v4h3l4 4V6L6 10H3zm12.5 2a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z" />
@@ -119,14 +93,12 @@ const msgs = Object.fromEntries(
           <input id="vol" type="range" min="0" max="100" value="70" class="w-full accent-primary" />
         </div>
 
-        <!-- 背景再生の注意。期待とのズレを黙って放置しないため常時表示 -->
         <p class="mt-3 text-[11px] leading-relaxed text-text-muted border-l-2 border-gold/60 pl-2"
           data-i18n="player.bg_note">
           由於是 YouTube 嵌入播放，切到其他 App 或關掉螢幕會停止（播放中會自動避免螢幕休眠）。Brave 等瀏覽器雖有「背景播放」設定，但官方說明指出不適用於嵌入式 iframe，可自行測試。
         </p>
       </section>
 
-      <!-- ===== 佇列 / 曲庫 ===== -->
       <section class="min-w-0">
         <div class="flex items-center gap-1 mb-3 border-b border-border">
           <button data-tab="library"
@@ -138,7 +110,6 @@ const msgs = Object.fromEntries(
           <span id="queue-count" class="ml-auto text-xs text-text-muted"></span>
         </div>
 
-        <!-- 曲庫 -->
         <div id="pane-library">
           <div class="flex flex-wrap gap-2 mb-2">
             <input id="q" type="search" placeholder="搜尋曲名 / 歌手…" data-i18n-placeholder="player.search"
@@ -155,8 +126,6 @@ const msgs = Object.fromEntries(
             ))}
           </div>
           <div class="flex flex-wrap items-center gap-2 mb-2">
-            <!-- 1 行の単位。曲目 = 1 曲 1 行（最新の回）、演唱 = 1 回 1 行。
-                 見えている一覧がそのままキューになり、シャッフルは順番を変えるだけ -->
             <div class="inline-flex rounded-full border border-border p-0.5 text-xs" role="group">
               <button data-mode="songs" class="mode px-3 py-1 rounded-full" data-i18n="player.mode_songs">曲目</button>
               <button data-mode="perfs" class="mode px-3 py-1 rounded-full" data-i18n="player.mode_perfs">演唱</button>
@@ -170,7 +139,6 @@ const msgs = Object.fromEntries(
           <ul id="library" class="divide-y divide-border border border-border rounded-md max-h-[60vh] overflow-y-auto"></ul>
         </div>
 
-        <!-- 佇列 -->
         <div id="pane-queue" class="hidden">
           <ol id="queue" class="divide-y divide-border border border-border rounded-md max-h-[70vh] overflow-y-auto"></ol>
           <p id="queue-hint" class="hidden text-xs text-text-muted mt-2" data-i18n="player.queue_empty">
@@ -183,14 +151,11 @@ const msgs = Object.fromEntries(
 
   <script is:inline define:vars={{ msgs }}>
     (function () {
-      // ---- state ----
-      var pool = [];          // {title,artist,dur,tags,takes}（1 曲 1 行）
-      // 一覧もキューも「演唱」 {i: pool index, videoId, start} の列で持つ。
-      // 曲目表示でも中身は「その曲の最新の回」なので、見えている行 = 鳴る回になる
-      var view = [];          // 現在の絞り込み結果
+      var pool = [];
+      var view = [];
       var queue = [];
-      var qi = -1;            // queue 内の現在位置
-      var mode = "songs";     // "songs" = 1 曲 1 行 / "perfs" = 1 回 1 行
+      var qi = -1;
+      var mode = "songs";
       var player = null, ready = false, playing = false;
       var timer = null, wakeLock = null;
       var shuffleOn = true, repeatOn = false;
@@ -202,13 +167,11 @@ const msgs = Object.fromEntries(
       function lang() { return (document.cookie.match(/vutalist-lang=(\w+)/) || [])[1] === "ja" ? "ja" : "zh"; }
       function msg(k) { return (msgs[lang()] || {})[k] || k; }
 
-      // ---- utils ----
       function fmt(sec) {
         sec = Math.max(0, Math.floor(sec || 0));
         var m = Math.floor(sec / 60), s = sec % 60;
         return m + ":" + String(s).padStart(2, "0");
       }
-      /** 配信内の位置。1 時間を超えるので h:mm:ss で出す（fmt は曲の長さ用） */
       function fmtPos(sec) {
         sec = Math.max(0, Math.floor(sec || 0));
         var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s2 = sec % 60;
@@ -217,13 +180,9 @@ const msgs = Object.fromEntries(
       function kana(s) {
         return s.replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60); });
       }
-      // 発音記号を落として traumerei でも träumerei に当たるようにする。
-      // 日本語の濁点・半濁点は U+3099/309A でこの範囲外なので、が→か にはならない
       function deaccent(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
       function norm(s) { return deaccent(kana((s || "").toLowerCase())); }
 
-      // ---- data ----
-      // performances.json 1 本で曲庫（s のキー）も各回の情報（v）も持つ
       var takesData = null;
       function loadData() {
         return fetch("/performances.json").then(function (r) { return r.json(); }).then(function (j) {
@@ -235,11 +194,9 @@ const msgs = Object.fromEntries(
           });
         });
       }
-      /** その回の配信情報（日付・タイトル）。performances.json を読んでいれば引ける */
       function videoInfo(videoId) {
         return (takesData && takesData.v && takesData.v[videoId]) || null;
       }
-      /** now playing の「どの回か」の行を更新する */
       function showTake(videoId) {
         var info = videoInfo(videoId);
         var date = info ? info[1] : "";
@@ -249,14 +206,11 @@ const msgs = Object.fromEntries(
       }
       function takesOf(i) { return takesData.s[pool[i].key]; }
 
-      // ---- filtering ----
       function entry(i, t) { return { i: i, videoId: t[0], start: t[1] }; }
       function chOf(videoId) {
         var info = videoInfo(videoId);
         return info ? takesData.c[info[2]] || "" : "";
       }
-      /** 見えている一覧。曲目 → 各曲の最新の回、演唱 → 全部の回（新しい配信順）。
-       *  頻道の絞り込みは回ごとに判定する（曲目なら「その頻道で歌った最新の回」） */
       function filtered() {
         var kw = norm($("q").value.trim());
         var ch = $("ch").value;
@@ -264,7 +218,6 @@ const msgs = Object.fromEntries(
         for (var i = 0; i < pool.length; i++) {
           var s = pool[i];
           if (activeTags.size) {
-            // OR 判定（plan と同じ挙動）
             var hit = false;
             for (var t = 0; t < s.tags.length; t++) if (activeTags.has(s.tags[t])) { hit = true; break; }
             if (!hit) continue;
@@ -273,11 +226,10 @@ const msgs = Object.fromEntries(
           var takes = takesOf(i);
           if (ch) takes = takes.filter(function (t) { return chOf(t[0]) === ch; });
           if (!takes.length) continue;
-          if (mode === "songs") out.push(entry(i, takes[takes.length - 1]));   // 古い順なので末尾が最新
+          if (mode === "songs") out.push(entry(i, takes[takes.length - 1]));
           else takes.forEach(function (t) { out.push(entry(i, t)); });
         }
         if (mode === "perfs") {
-          // 新しい配信から。同じ配信の中はセトリ順
           out.sort(function (a, b) {
             var da = videoInfo(a.videoId)[1], db = videoInfo(b.videoId)[1];
             return da < db ? 1 : da > db ? -1 : a.videoId < b.videoId ? -1 : a.videoId > b.videoId ? 1 : a.start - b.start;
@@ -286,7 +238,6 @@ const msgs = Object.fromEntries(
         return out;
       }
 
-      /** detail = その回の日付・配信名も出す（演唱表示とキュー） */
       function rowHtml(e, attr, num, detail) {
         var s = pool[e.i];
         var sub = esc(s.artist);
@@ -321,7 +272,6 @@ const msgs = Object.fromEntries(
         if (!view.length) {
           ul.innerHTML = '<li class="px-3 py-6 text-center text-sm text-text-muted">' + esc(msg("player.empty_result")) + "</li>";
         } else {
-          // 1500 件を一度に描くと重いので先頭 300 件だけ
           ul.innerHTML = view.slice(0, 300).map(function (e, k) {
             return rowHtml(e, 'data-i="' + e.i + '" data-k="' + k + '"', null, mode === "perfs");
           }).join("");
@@ -330,7 +280,6 @@ const msgs = Object.fromEntries(
           + (view.length > 300 ? " (" + msg("player.showing_first") + " 300)" : "");
       }
 
-      /** ×N バッジ → その曲の全演唱を行の下に出す。選ぶとその回を再生する */
       function toggleTakes(i, li) {
         var open = li.nextElementSibling && li.nextElementSibling.dataset.takelist === String(i);
         closeTakes();
@@ -338,7 +287,6 @@ const msgs = Object.fromEntries(
         {
           var list = takesOf(i);
           var vids = takesData.v, chs = takesData.c;
-          // 印は「いま鳴っている回」にだけ付ける（代表は内部都合の選択なので出さない）
           var playing = current || {};
           var html = list.map(function (t) {
             var info = vids[t[0]] || ["", "", 0];
@@ -366,8 +314,6 @@ const msgs = Object.fromEntries(
         [].forEach.call(document.querySelectorAll("[data-takelist]"), function (el) { el.remove(); });
       }
 
-      /** キューの描画。6000 行を曲が変わるたびに描き直すと重いので、
-       *  中身が変わったときだけ呼ぶ。現在曲の印は highlightQueue で付け替える */
       function renderQueue() {
         var ol = $("queue");
         ol.innerHTML = queue.map(function (e, n) {
@@ -386,7 +332,6 @@ const msgs = Object.fromEntries(
         hiAt = qi;
       }
 
-      // ---- YouTube ----
       function loadApi() {
         if (document.getElementById("yt-api")) return;
         var t = document.createElement("script");
@@ -399,7 +344,6 @@ const msgs = Object.fromEntries(
           width: "100%", height: "100%",
           playerVars: {
             autoplay: 0, controls: 0, disablekb: 1, modestbranding: 1, rel: 0,
-            // iOS はこれが無いと原生の全画面プレイヤーに奪われる
             playsinline: 1,
           },
           events: {
@@ -422,7 +366,6 @@ const msgs = Object.fromEntries(
         }
       }
 
-      /** 100=削除/非公開、101・150=埋め込み不可、2/5=不正パラメータ等 */
       function onError(e) {
         var code = e.data;
         if (code !== 2 && code !== 5 && code !== 100 && code !== 101 && code !== 150) return;
@@ -431,7 +374,6 @@ const msgs = Object.fromEntries(
         stopTick(); playing = false; syncPlayIcon(); releaseWakeLock();
       }
 
-      // ---- playback ----
       function playAt(n) {
         if (n < 0 || n >= queue.length) return;
         qi = n;
@@ -463,7 +405,6 @@ const msgs = Object.fromEntries(
         if (repeatOn && current) { playAt(qi); return; }
         if (qi + 1 < queue.length) playAt(qi + 1);
         else if (shuffleOn && queue.length) { playAt(0); }
-        // 佇列最後一首：停在本首開頭，不讓影片繼續放到後面的雜談或別的歌
         else if (player && current) { player.pauseVideo(); player.seekTo(current.start, true); }
       }
 
@@ -499,9 +440,6 @@ const msgs = Object.fromEntries(
         $("btn-next").disabled = qi < 0 || qi + 1 >= queue.length;
       }
 
-      // ---- Screen Wake Lock ----
-      // 背景再生はできないので、せめて再生中に画面が消えないようにする。
-      // iOS Safari は未対応（例外を握りつぶすだけ）。
       function requestWakeLock() {
         if (!("wakeLock" in navigator) || wakeLock) return;
         navigator.wakeLock.request("screen").then(function (l) {
@@ -512,12 +450,10 @@ const msgs = Object.fromEntries(
       function releaseWakeLock() {
         if (wakeLock) { wakeLock.release().catch(function () {}); wakeLock = null; }
       }
-      // タブに戻ってきたとき、再生中なら取り直す（release されている）
       document.addEventListener("visibilitychange", function () {
         if (document.visibilityState === "visible" && playing) requestWakeLock();
       });
 
-      // ---- queue building ----
       function shuffleInPlace(a) {
         for (var i = a.length - 1; i > 0; i--) {
           var j = Math.floor(Math.random() * (i + 1));
@@ -526,8 +462,6 @@ const msgs = Object.fromEntries(
         return a;
       }
 
-      /** 見えている一覧をそのままキューにする。シャッフルは順番を変えるだけで、
-       *  曲目 / 演唱の単位はいじらない。first = 一覧上の位置（そこから / それを先頭に） */
       function playList(list, first) {
         if (!list.length) return;
         if (shuffleOn) {
@@ -547,7 +481,6 @@ const msgs = Object.fromEntries(
         showTab("queue");
       }
 
-      // ---- tabs ----
       function showTab(name) {
         $("pane-library").classList.toggle("hidden", name !== "library");
         $("pane-queue").classList.toggle("hidden", name !== "queue");
@@ -558,7 +491,6 @@ const msgs = Object.fromEntries(
         });
       }
 
-      // ---- wiring ----
       $("q").addEventListener("input", renderLibrary);
       $("ch").addEventListener("change", renderLibrary);
       [].forEach.call(document.querySelectorAll(".tag-chip"), function (b) {
@@ -585,8 +517,6 @@ const msgs = Object.fromEntries(
         b.addEventListener("click", function () { setMode(b.dataset.mode); renderLibrary(); });
       });
 
-      // 曲庫・キュー共通のクリック処理。
-      // ×N バッジと take 一覧はどちらのリストでも同じように効く
       function onListClick(e, isQueue) {
         var badge = e.target.closest("[data-takes]");
         if (badge) {
@@ -598,7 +528,6 @@ const msgs = Object.fromEntries(
         if (takeBtn) {
           var parts = takeBtn.dataset.take.split("|");
           var pi = parseInt(parts[0], 10);
-          // 選ばれた回だけのキューにする
           queue = [{ i: pi, videoId: parts[1], start: parseInt(parts[2], 10) }];
           renderQueue();
           playAt(0);
@@ -608,7 +537,7 @@ const msgs = Object.fromEntries(
         var li = e.target.closest("li[data-i]");
         if (!li) return;
         if (isQueue) {
-          playAt(parseInt(li.dataset.qi, 10));   // DOM 位置ではなく自前の番号で引く
+          playAt(parseInt(li.dataset.qi, 10));
           return;
         }
         playList(view, parseInt(li.dataset.k, 10));
@@ -624,8 +553,6 @@ const msgs = Object.fromEntries(
       $("btn-prev").addEventListener("click", function () { if (qi > 0) playAt(qi - 1); });
       $("btn-next").addEventListener("click", function () { if (qi + 1 < queue.length) playAt(qi + 1); });
 
-      // ON を bg-primary/10 だけで示していたら薄すぎて押せたか分からなかったので、
-      // ON は塗りつぶし + 白抜き、OFF は灰色にしてはっきり差を付ける
       function setToggle(id, on, label) {
         var el = $(id);
         el.className = "ctl p-2 rounded-full transition-colors "
@@ -651,15 +578,12 @@ const msgs = Object.fromEntries(
         if (current.end && current.end > current.start) {
           player.seekTo(current.start + (current.end - current.start) * ratio, true);
         } else {
-          // 終点が不明なときは startTick 側も動画全体で描いているので、同じ座標で飛ぶ。
-          // start を足すと動画の終端を飛び越えてしまう
           player.seekTo((player.getDuration() || 0) * ratio, true);
         }
       });
 
       window.addEventListener("langchange", function () { renderLibrary(); renderQueue(); });
 
-      // 初期状態を見た目に反映（shuffle は既定 ON、repeat は OFF）
       setToggle("btn-shuffle", shuffleOn, "Shuffle");
       setToggle("btn-repeat", repeatOn, "Repeat");
 
@@ -674,7 +598,6 @@ const msgs = Object.fromEntries(
     })();
   </script>
   <style>
-    /* YT.Player が #yt-mount を iframe に置き換えた後のサイズ指定 */
     #yt-wrap > iframe,
     #yt-wrap > #yt-mount {
       position: absolute;

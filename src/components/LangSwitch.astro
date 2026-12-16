@@ -1,7 +1,4 @@
 ---
-/**
- * 語言切換 — 地球 icon 下拉選單。
- */
 ---
 
 <div class="relative" id="lang-wrapper">
@@ -60,15 +57,12 @@
       const key = el.dataset.i18nPlaceholder!;
       if (dict[key]) el.placeholder = dict[key];
     });
-    // 頁面標題 i18n
     const titleKey = document.documentElement.dataset.i18nTitle;
     if (titleKey && dict[titleKey]) {
       document.title = dict[titleKey];
     }
   }
 
-  // 通知動態渲染的頁面 (如 /plan) 重繪。__applyI18n 已於下方公開，
-  // 但動態產生的節點需在重繪後才補翻譯，故切換語言時額外發事件。
   function publishHooks(locale: Locale) {
     (window as any).__i18nLocale = locale;
     window.dispatchEvent(new CustomEvent("langchange", { detail: { locale } }));
@@ -82,7 +76,6 @@
     });
   }
 
-  // Toggle dropdown
   const toggle = document.getElementById("lang-toggle")!;
   const dropdown = document.getElementById("lang-dropdown")!;
 
@@ -95,7 +88,6 @@
     dropdown.classList.add("hidden");
   });
 
-  // Language buttons
   document.querySelectorAll<HTMLButtonElement>(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       setLocale(btn.dataset.lang as Locale);
@@ -103,10 +95,8 @@
     });
   });
 
-  // Expose for other scripts to trigger i18n refresh
   (window as any).__applyI18n = () => applyTranslations(getLocale());
 
-  // Init
   const locale = getLocale();
   setLocale(locale);
 </script>
