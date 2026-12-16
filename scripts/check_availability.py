@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from dotenv import dotenv_values
 
 from scripts.lib.data_store import DATA_DIR
-from scripts.lib.youtube_api import YouTubeClient
+from scripts.lib.youtube_api import YouTubeClient, to_jst
 
 SONGS_DIR = DATA_DIR / "songs"
 
@@ -37,12 +37,18 @@ def main():
 
     counts = {"public": 0, "unlisted": 0, "unavailable": 0}
     changes: list[str] = []
+    dates: list[str] = []
 
     for p in files:
         data = json.loads(p.read_text(encoding="utf-8"))
         dirty = False
         for v in data.get("videos", []):
-            st = status.get(v["videoId"], "public")
+            st, started = status.get(v["videoId"], ("public", ""))
+            started = started or to_jst(v.get("publishedAt", ""))
+            if started and v.get("publishedAt") != started:
+                dates.append(f"  {v['videoId']}: {v.get('publishedAt', '')} → {started}")
+                v["publishedAt"] = started
+                dirty = True
             counts[st] = counts.get(st, 0) + 1
             prev = v.get("videoStatus")
             new = None if st == "public" else st
@@ -67,6 +73,10 @@ def main():
             print(c)
     else:
         print("\n変更なし")
+
+    print(f"\n日時更新 {len(dates)} 件")
+    for c in dates[:20]:
+        print(c)
 
     if args.dry_run:
         print("\n(--dry-run のため書き込みなし)")

@@ -2,7 +2,22 @@ from __future__ import annotations
 
 import os
 import re
+from datetime import datetime, timedelta, timezone
+
 from googleapiclient.discovery import build
+
+JST = timezone(timedelta(hours=9))
+
+
+def to_jst(timestamp: str) -> str:
+    if not timestamp:
+        return ""
+    return datetime.fromisoformat(timestamp.replace("Z", "+00:00")).astimezone(JST).isoformat()
+
+
+def started_at_jst(item: dict) -> str:
+    live = item.get("liveStreamingDetails", {})
+    return to_jst(live.get("actualStartTime") or item.get("snippet", {}).get("publishedAt", ""))
 
 
 def _is_short_duration(duration_iso: str) -> bool:
@@ -75,7 +90,7 @@ class YouTubeClient:
             "videoId": video_id,
             "channelId": snippet.get("channelId", ""),
             "title": snippet.get("title", ""),
-            "publishedAt": snippet.get("publishedAt", ""),
+            "publishedAt": started_at_jst(items[0]),
             "description": snippet.get("description", ""),
             "duration": duration_iso,
             "isShort": _is_short_duration(duration_iso),
@@ -174,18 +189,18 @@ class YouTubeClient:
 
         return comments
 
-    def check_availability(self, video_ids: list[str]) -> dict[str, str]:
-        result: dict[str, str] = {}
+    def check_availability(self, video_ids: list[str]) -> dict[str, tuple[str, str]]:
+        result: dict[str, tuple[str, str]] = {}
         for i in range(0, len(video_ids), 50):
             batch = video_ids[i:i + 50]
             resp = self._service.videos().list(
-                part="status", id=",".join(batch)
+                part="status,snippet,liveStreamingDetails", id=",".join(batch)
             ).execute()
             self._units += 1
             found = {
-                item["id"]: item.get("status", {}).get("privacyStatus", "public")
+                item["id"]: (item.get("status", {}).get("privacyStatus", "public"), started_at_jst(item))
                 for item in resp.get("items", [])
             }
             for vid in batch:
-                result[vid] = found.get(vid, "unavailable")
+                result[vid] = found.get(vid, ("unavailable", ""))
         return result
