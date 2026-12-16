@@ -284,7 +284,7 @@
   {
     "title": "Believe",
     "artist": "杉本竜一",
-    "tags": [],
+    "tags": ["ballad"],
     "durationSec": 256
   },
   {
@@ -554,8 +554,8 @@
   {
     "title": "DOGMA",
     "artist": "wotaku",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 192
   },
   {
     "title": "DOLL",
@@ -740,8 +740,8 @@
   {
     "title": "Flower Raft",
     "artist": "Orangestar",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop"],
+    "durationSec": 205
   },
   {
     "title": "Follow Me",
@@ -962,8 +962,8 @@
   {
     "title": "Hello,world!",
     "artist": "BUMP OF CHICKEN",
-    "tags": [],
-    "durationSec": null
+    "tags": ["anime", "j-pop"],
+    "durationSec": 263
   },
   {
     "title": "Henceforth",
@@ -992,7 +992,7 @@
   {
     "title": "How哥宇宙",
     "artist": "七月半 SevenFat",
-    "tags": [],
+    "tags": ["western"],
     "durationSec": 191
   },
   {
@@ -1004,8 +1004,8 @@
   {
     "title": "I LOVE YOU",
     "artist": "クリス・ハート",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop", "ballad"],
+    "durationSec": 362
   },
   {
     "title": "I beg you",
@@ -1124,8 +1124,8 @@
   {
     "title": "L.L.L",
     "artist": "MYTH & ROID",
-    "tags": [],
-    "durationSec": null
+    "tags": ["anime", "j-pop"],
+    "durationSec": 217
   },
   {
     "title": "L.Miranic",
@@ -2072,8 +2072,8 @@
   {
     "title": "W-B-X ~W-Boiled Extreme~",
     "artist": "Big Gadgets",
-    "tags": [],
-    "durationSec": null
+    "tags": ["tokusatsu", "j-pop"],
+    "durationSec": 199
   },
   {
     "title": "WATER BLUE NEW WORLD",
@@ -2648,7 +2648,7 @@
   {
     "title": "あわてんぼうのサンタクロース",
     "artist": "クリスマスソング",
-    "tags": [],
+    "tags": ["j-pop"],
     "durationSec": 201
   },
   {
@@ -2948,8 +2948,8 @@
   {
     "title": "ご主人様 ロックのお時間にございます",
     "artist": "Neru",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 168
   },
   {
     "title": "さいごの果実",
@@ -3368,8 +3368,8 @@
   {
     "title": "わたがし",
     "artist": "back number",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop", "ballad"],
+    "durationSec": 274
   },
   {
     "title": "わたしのアール",
@@ -4190,8 +4190,8 @@
   {
     "title": "ゴールデンタイムラバー",
     "artist": "スキマスイッチ",
-    "tags": [],
-    "durationSec": null
+    "tags": ["anime", "j-pop"],
+    "durationSec": 341
   },
   {
     "title": "サイサキ",
@@ -4376,8 +4376,8 @@
   {
     "title": "シンデレラボーイ",
     "artist": "Saucy Dog",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop"],
+    "durationSec": 245
   },
   {
     "title": "シンメトリー",
@@ -4508,8 +4508,8 @@
   {
     "title": "スーサイドパレヱド",
     "artist": "ユリイ・カノン",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 191
   },
   {
     "title": "スーパー・ノヴァ",
@@ -4754,8 +4754,8 @@
   {
     "title": "デスぺレート",
     "artist": "TeddyLoid&Giga",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop"],
+    "durationSec": 177
   },
   {
     "title": "デビットビット",
@@ -5282,8 +5282,8 @@
   {
     "title": "ビーストインザビューティ",
     "artist": "Royal Scandal",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop"],
+    "durationSec": 275
   },
   {
     "title": "ビースト・ダンス",
@@ -5960,8 +5960,8 @@
   {
     "title": "ラムネ",
     "artist": "Aqu3ra",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 216
   },
   {
     "title": "ラヴァーズ",
@@ -6422,8 +6422,8 @@
   {
     "title": "九尾",
     "artist": "9Lana",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop"],
+    "durationSec": 241
   },
   {
     "title": "乱舞のメロディ",
@@ -6470,8 +6470,8 @@
   {
     "title": "仮装狂騒曲",
     "artist": "月村手毬・篠澤広・倉本千奈",
-    "tags": [],
-    "durationSec": null
+    "tags": ["game", "idol", "j-pop"],
+    "durationSec": 194
   },
   {
     "title": "会いたくて",
@@ -6494,8 +6494,8 @@
   {
     "title": "侵蝕",
     "artist": "niki",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 171
   },
   {
     "title": "信じる者は救われない",
@@ -7172,8 +7172,8 @@
   {
     "title": "天樂 双響",
     "artist": "ゆうゆ",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 285
   },
   {
     "title": "太陽と君が描くSTORY",
@@ -8102,7 +8102,7 @@
   {
     "title": "有點甜",
     "artist": "汪蘇瀧",
-    "tags": [],
+    "tags": ["western"],
     "durationSec": 235
   },
   {
@@ -8222,8 +8222,8 @@
   {
     "title": "桜前線異常ナシ",
     "artist": "ワタルP",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 199
   },
   {
     "title": "桜日和",
@@ -8390,8 +8390,8 @@
   {
     "title": "洗脳",
     "artist": "DECO*27",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 173
   },
   {
     "title": "浴槽とネオンテトラ",
@@ -9140,8 +9140,8 @@
   {
     "title": "華蕾夢ミル狂詩曲~魂ノ導~",
     "artist": "神崎蘭子",
-    "tags": [],
-    "durationSec": null
+    "tags": ["anime", "game", "idol", "j-pop"],
+    "durationSec": 290
   },
   {
     "title": "落日",
