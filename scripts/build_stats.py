@@ -37,7 +37,7 @@ def build_channel_stats(data: dict) -> dict:
         for a, c in artist_counter.most_common(15)
     ]
 
-    streams = [v for v in videos if v.get("type", "stream") == "stream"]
+    streams = [v for v in videos if v.get("type", "stream") == "stream" and v.get("songs")]
     shorts = [v for v in videos if v.get("type") == "short"]
     covers = [v for v in videos if v.get("type") == "cover"]
     originals = [v for v in videos if v.get("type") == "original"]
