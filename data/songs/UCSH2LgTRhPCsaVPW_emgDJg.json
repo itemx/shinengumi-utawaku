@@ -36962,9 +36962,19 @@
       "videoId": "wgTmeSkSWV0",
       "title": "W/X/Y / Tani Yuuki 歌ってみた #vsinger #cover",
       "publishedAt": "2026-07-15T18:00:25+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "W/X/Y",
+          "titleRaw": "W/X/Y",
+          "artist": "Tani Yuuki",
+          "artistRaw": "Tani Yuuki",
+          "url": "https://youtu.be/wgTmeSkSWV0"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "YeQes0T_4Zo",

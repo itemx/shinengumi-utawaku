@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1607,
-  "uniqueTitles": 1597,
-  "uniqueArtists": 705,
+  "totalEntries": 1622,
+  "uniqueTitles": 1612,
+  "uniqueArtists": 708,
   "songs": [
     {
       "title": "All Alone With You",
@@ -29,6 +29,11 @@
       "count": 37
     },
     {
+      "title": "ロンリーユニバース",
+      "artist": "Aqu3ra",
+      "count": 36
+    },
+    {
       "title": "君の知らない物語",
       "artist": "ryo (supercell)",
       "count": 36
@@ -37,11 +42,6 @@
       "title": "月のワルツ",
       "artist": "諫山実生",
       "count": 36
-    },
-    {
-      "title": "ロンリーユニバース",
-      "artist": "Aqu3ra",
-      "count": 35
     },
     {
       "title": "深海のリトルクライ",
@@ -284,6 +284,11 @@
       "count": 20
     },
     {
+      "title": "あぶく",
+      "artist": "ヨルシカ",
+      "count": 20
+    },
+    {
       "title": "ハイドアンド・シーク",
       "artist": "19's Sound Factory",
       "count": 20
@@ -331,11 +336,6 @@
     {
       "title": "I beg you",
       "artist": "Aimer",
-      "count": 19
-    },
-    {
-      "title": "あぶく",
-      "artist": "ヨルシカ",
       "count": 19
     },
     {
@@ -924,6 +924,11 @@
       "count": 12
     },
     {
+      "title": "ウタカタララバイ",
+      "artist": "Ado",
+      "count": 12
+    },
+    {
       "title": "トウキョウ・シャンディ・ランデヴ",
       "artist": "MAISONdes",
       "count": 12
@@ -1041,11 +1046,6 @@
     {
       "title": "インフェルノ",
       "artist": "Mrs. GREEN APPLE",
-      "count": 11
-    },
-    {
-      "title": "ウタカタララバイ",
-      "artist": "Ado",
       "count": 11
     },
     {
@@ -1324,6 +1324,11 @@
       "count": 10
     },
     {
+      "title": "レディメイド",
+      "artist": "Ado",
+      "count": 10
+    },
+    {
       "title": "ヴァンパイア",
       "artist": "DECO*27",
       "count": 10
@@ -1356,6 +1361,11 @@
     {
       "title": "秒針を噛む",
       "artist": "ずっと真夜中でいいのに。",
+      "count": 10
+    },
+    {
+      "title": "螺旋",
+      "artist": "9Lana",
       "count": 10
     },
     {
@@ -1449,11 +1459,6 @@
       "count": 9
     },
     {
-      "title": "レディメイド",
-      "artist": "Ado",
-      "count": 9
-    },
-    {
       "title": "ワールドイズマイン CPK! Remix",
       "artist": "ryo (supercell)",
       "count": 9
@@ -1531,11 +1536,6 @@
     {
       "title": "白い雪のプリンセスは",
       "artist": "のぼる↑",
-      "count": 9
-    },
-    {
-      "title": "螺旋",
-      "artist": "9Lana",
       "count": 9
     },
     {
@@ -1849,6 +1849,11 @@
       "count": 8
     },
     {
+      "title": "私は、わたしの事が好き。",
+      "artist": "HoneyWorks",
+      "count": 8
+    },
+    {
       "title": "絶頂讃歌",
       "artist": "和ぬか",
       "count": 8
@@ -2034,6 +2039,11 @@
       "count": 7
     },
     {
+      "title": "リベリオン",
+      "artist": "Ado",
+      "count": 7
+    },
+    {
       "title": "ワンダーステラ",
       "artist": "fhána",
       "count": 7
@@ -2126,11 +2136,6 @@
     {
       "title": "真赤",
       "artist": "My Hair is Bad",
-      "count": 7
-    },
-    {
-      "title": "私は、わたしの事が好き。",
-      "artist": "HoneyWorks",
       "count": 7
     },
     {
@@ -2429,6 +2434,11 @@
       "count": 6
     },
     {
+      "title": "マーシャル・マキシマイザー",
+      "artist": "柊マグネタイト",
+      "count": 6
+    },
+    {
       "title": "メルト CPK! Remix",
       "artist": "ryo (supercell)",
       "count": 6
@@ -2436,11 +2446,6 @@
     {
       "title": "ライラック",
       "artist": "Mrs. GREEN APPLE",
-      "count": 6
-    },
-    {
-      "title": "リベリオン",
-      "artist": "Ado",
       "count": 6
     },
     {
@@ -2556,6 +2561,11 @@
     {
       "title": "百花繚乱",
       "artist": "幾田りら",
+      "count": 6
+    },
+    {
+      "title": "瞬間、シンフォニー。",
+      "artist": "40mP",
       "count": 6
     },
     {
@@ -2919,11 +2929,6 @@
       "count": 5
     },
     {
-      "title": "マーシャル・マキシマイザー",
-      "artist": "柊マグネタイト",
-      "count": 5
-    },
-    {
       "title": "メーベル",
       "artist": "バルーン",
       "count": 5
@@ -3091,11 +3096,6 @@
     {
       "title": "白い雪のプリンセスは-Re:incarnation-",
       "artist": "のぼる↑",
-      "count": 5
-    },
-    {
-      "title": "瞬間、シンフォニー。",
-      "artist": "40mP",
       "count": 5
     },
     {
@@ -3271,6 +3271,11 @@
     {
       "title": "Sincerely",
       "artist": "TRUE",
+      "count": 4
+    },
+    {
+      "title": "Sleeping Awake",
+      "artist": "Aqu3ra",
       "count": 4
     },
     {
@@ -4094,11 +4099,6 @@
       "count": 3
     },
     {
-      "title": "Sleeping Awake",
-      "artist": "Aqu3ra",
-      "count": 3
-    },
-    {
       "title": "Super Driver",
       "artist": "平野綾",
       "count": 3
@@ -4789,6 +4789,11 @@
       "count": 3
     },
     {
+      "title": "背景、夏に溺れる",
+      "artist": "n-buna",
+      "count": 3
+    },
+    {
       "title": "脳裏上のクラッカー",
       "artist": "ずっと真夜中でいいのに。",
       "count": 3
@@ -4866,6 +4871,11 @@
     {
       "title": "Absolute 5",
       "artist": "ワルキューレ",
+      "count": 2
+    },
+    {
+      "title": "Alice in 冷凍庫",
+      "artist": "Orangestar",
       "count": 2
     },
     {
@@ -5764,6 +5774,11 @@
       "count": 2
     },
     {
+      "title": "九尾",
+      "artist": "9Lana",
+      "count": 2
+    },
+    {
       "title": "再会",
       "artist": "はるまきごはん",
       "count": 2
@@ -6054,11 +6069,6 @@
       "count": 2
     },
     {
-      "title": "背景、夏に溺れる",
-      "artist": "n-buna",
-      "count": 2
-    },
-    {
       "title": "脳漿炸裂ガール",
       "artist": "れるりり",
       "count": 2
@@ -6156,11 +6166,6 @@
     {
       "title": "APT.",
       "artist": "ROSÉ & Bruno Mars",
-      "count": 1
-    },
-    {
-      "title": "Alice in 冷凍庫",
-      "artist": "Orangestar",
       "count": 1
     },
     {
@@ -6274,6 +6279,11 @@
       "count": 1
     },
     {
+      "title": "Day&Night",
+      "artist": "Aqu3ra",
+      "count": 1
+    },
+    {
       "title": "Dear",
       "artist": "19's Sound Factory",
       "count": 1
@@ -6316,6 +6326,11 @@
     {
       "title": "FANTASTIC BABY",
       "artist": "BIGBANG",
+      "count": 1
+    },
+    {
+      "title": "Fairytale,",
+      "artist": "buzzG",
       "count": 1
     },
     {
@@ -6416,6 +6431,11 @@
     {
       "title": "Love wing bell",
       "artist": "μ's",
+      "count": 1
+    },
+    {
+      "title": "Loveit?",
+      "artist": "biz×ZERA",
       "count": 1
     },
     {
@@ -6576,6 +6596,11 @@
     {
       "title": "W-B-X ~W-Boiled Extreme~",
       "artist": "Big Gadgets",
+      "count": 1
+    },
+    {
+      "title": "W/X/Y",
+      "artist": "Tani Yuuki",
       "count": 1
     },
     {
@@ -6874,6 +6899,11 @@
       "count": 1
     },
     {
+      "title": "アイスドロップ",
+      "artist": "Aqu3ra",
+      "count": 1
+    },
+    {
       "title": "アイデア",
       "artist": "星野源",
       "count": 1
@@ -6891,6 +6921,16 @@
     {
       "title": "アイドルライフメガパック",
       "artist": "iLiFE!",
+      "count": 1
+    },
+    {
+      "title": "アイラ",
+      "artist": "n-buna",
+      "count": 1
+    },
+    {
+      "title": "アイロニーナ",
+      "artist": "煮ル果実",
       "count": 1
     },
     {
@@ -7024,6 +7064,11 @@
       "count": 1
     },
     {
+      "title": "シックス・フィート・アンダー",
+      "artist": "Aqu3ra",
+      "count": 1
+    },
+    {
       "title": "ショコラに夢中",
       "artist": "野本かりあ",
       "count": 1
@@ -7121,6 +7166,11 @@
     {
       "title": "チョコレイト・ディスコ",
       "artist": "Perfume",
+      "count": 1
+    },
+    {
+      "title": "チョコレートミルク",
+      "artist": "Aqu3ra",
       "count": 1
     },
     {
@@ -7259,6 +7309,11 @@
       "count": 1
     },
     {
+      "title": "ピトフーイ",
+      "artist": "ナナホシ管弦楽団",
+      "count": 1
+    },
+    {
       "title": "ピンヒールサーファー",
       "artist": "SCANDAL",
       "count": 1
@@ -7344,6 +7399,11 @@
       "count": 1
     },
     {
+      "title": "モンストロ",
+      "artist": "Ado",
+      "count": 1
+    },
+    {
       "title": "ヤラララ",
       "artist": "ABM",
       "count": 1
@@ -7361,6 +7421,11 @@
     {
       "title": "ライアーダンス",
       "artist": "DECO*27",
+      "count": 1
+    },
+    {
+      "title": "ラストロベリー",
+      "artist": "ナナホシ管弦楽団",
       "count": 1
     },
     {
@@ -7471,11 +7536,6 @@
     {
       "title": "中華料理屋の酢豚が食べたい",
       "artist": "琳子",
-      "count": 1
-    },
-    {
-      "title": "九尾",
-      "artist": "9Lana",
       "count": 1
     },
     {
@@ -7679,6 +7739,11 @@
       "count": 1
     },
     {
+      "title": "心予報",
+      "artist": "Eve",
+      "count": 1
+    },
+    {
       "title": "思春期少年少女",
       "artist": "砂粒",
       "count": 1
@@ -7811,6 +7876,11 @@
     {
       "title": "決めたよHand in Hand",
       "artist": "Aqours",
+      "count": 1
+    },
+    {
+      "title": "泡沫",
+      "artist": "ヰ世界情緒 × 理芽",
       "count": 1
     },
     {
@@ -7951,6 +8021,11 @@
     {
       "title": "藍の華",
       "artist": "HIMEHINA",
+      "count": 1
+    },
+    {
+      "title": "藍時雨",
+      "artist": "Aqu3ra",
       "count": 1
     },
     {
@@ -8250,6 +8325,7 @@
     "TM NETWORK",
     "TOOBOE",
     "TRUE",
+    "Tani Yuuki",
     "TeddyLoid&Giga",
     "Tommy heavenly6",
     "TrySail",
@@ -8277,6 +8353,7 @@
     "ano",
     "back number",
     "baker",
+    "biz×ZERA",
     "buzzG",
     "chomaiyo × TOKOTOKO (Nishizawasan-P)",
     "cosMo@暴走P",
@@ -8498,6 +8575,7 @@
     "ワタルP",
     "ワルキューレ",
     "ヰ世界情緒",
+    "ヰ世界情緒 × 理芽",
     "一青窈",
     "七月半 SevenFat",
     "中島みゆき",

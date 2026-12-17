@@ -82,12 +82,26 @@ def parse_cover_title(video_title: str) -> CoverInfo | None:
             is_short = True
 
     if not song:
+        song, artist = _split_hashtag_cover(title)
+
+    if not song:
         return None
 
     if not artist:
         artist = _extract_artist_from_hashtags(title, song_title=song)
 
     return CoverInfo(title=song, artist=artist, is_short=is_short)
+
+
+def _split_hashtag_cover(title: str) -> tuple[str, str]:
+    body = re.sub(r"#\S+", "", title)
+    body = re.sub(r"歌ってみた", "", body).strip()
+    parts = [p.strip() for p in body.split(" / ")]
+    if len(parts) < 2:
+        parts = [p.strip() for p in body.split("/", 1)]
+    if len(parts) < 2 or not parts[0] or not parts[1]:
+        return "", ""
+    return _clean_song_name(parts[0]), parts[1]
 
 
 def parse_original_song(

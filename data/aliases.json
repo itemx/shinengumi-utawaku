@@ -391,6 +391,10 @@
     "狂乱 Hey Kids!!": [
       "狂乱 Hey Kids!!",
       "狂乱 Hey Ki/ds!!"
+    ],
+    "Sleeping Awake": [
+      "Sleeping Awake",
+      "SleepingAwake"
     ]
   },
   "artists": {
@@ -748,6 +752,9 @@
     "河野万里奈": [
       "Marina Kawano",
       "Marina Kawano (NieR:Automata Original Soundtrack)"
+    ],
+    "Aqu3ra": [
+      "aqu3ra"
     ]
   },
   "song_artists": {
@@ -810,6 +817,9 @@
     },
     "ハイドアンド・シーク": {
       "19 -iku-": "19's Sound Factory"
+    },
+    "ウタカタララバイ": {
+      "ウタ": "Ado"
     }
   }
 }

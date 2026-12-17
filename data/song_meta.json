@@ -576,6 +576,12 @@
     "durationSec": 273
   },
   {
+    "title": "Day&Night",
+    "artist": "Aqu3ra",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "Daydream Warrior",
     "artist": "Aqours",
     "tags": ["anime", "idol", "j-pop"],
@@ -712,6 +718,12 @@
     "artist": "KIRA",
     "tags": ["vocaloid"],
     "durationSec": 198
+  },
+  {
+    "title": "Fairytale,",
+    "artist": "buzzG",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "Fallen",
@@ -1222,6 +1234,12 @@
     "artist": "μ's",
     "tags": ["anime", "idol", "j-pop"],
     "durationSec": 286
+  },
+  {
+    "title": "Loveit?",
+    "artist": "biz×ZERA",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "Luminous",
@@ -2074,6 +2092,12 @@
     "artist": "Big Gadgets",
     "tags": ["tokusatsu", "j-pop"],
     "durationSec": 199
+  },
+  {
+    "title": "W/X/Y",
+    "artist": "Tani Yuuki",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "WATER BLUE NEW WORLD",
@@ -3402,6 +3426,12 @@
     "durationSec": 222
   },
   {
+    "title": "アイスドロップ",
+    "artist": "Aqu3ra",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "アイデア",
     "artist": "星野源",
     "tags": ["j-pop"],
@@ -3456,10 +3486,22 @@
     "durationSec": 258
   },
   {
+    "title": "アイラ",
+    "artist": "n-buna",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "アイロニ",
     "artist": "すこっぷ",
     "tags": ["vocaloid", "ballad"],
     "durationSec": 255
+  },
+  {
+    "title": "アイロニーナ",
+    "artist": "煮ル果実",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "アイワナムチュー",
@@ -4290,6 +4332,12 @@
     "durationSec": 277
   },
   {
+    "title": "シックス・フィート・アンダー",
+    "artist": "Aqu3ra",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "シニカルナイトプラン",
     "artist": "Ayase",
     "tags": ["vocaloid"],
@@ -4696,6 +4744,12 @@
     "artist": "Perfume",
     "tags": ["idol", "j-pop"],
     "durationSec": 226
+  },
+  {
+    "title": "チョコレートミルク",
+    "artist": "Aqu3ra",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "チルドレンレコード",
@@ -5298,6 +5352,12 @@
     "durationSec": 297
   },
   {
+    "title": "ピトフーイ",
+    "artist": "ナナホシ管弦楽団",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "ピンヒールサーファー",
     "artist": "SCANDAL",
     "tags": ["j-pop"],
@@ -5820,6 +5880,12 @@
     "durationSec": 241
   },
   {
+    "title": "モンストロ",
+    "artist": "Ado",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "ヤミタイガール",
     "artist": "れるりり",
     "tags": ["vocaloid"],
@@ -5908,6 +5974,12 @@
     "artist": "Ayase",
     "tags": ["vocaloid", "ballad"],
     "durationSec": 188
+  },
+  {
+    "title": "ラストロベリー",
+    "artist": "ナナホシ管弦楽団",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "ラズベリー*モンスター",
@@ -7080,6 +7152,12 @@
     "durationSec": 185
   },
   {
+    "title": "夜行",
+    "artist": "ヨルシカ",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "夜顔の告白",
     "artist": "samayuzame",
     "tags": ["j-pop", "ballad"],
@@ -7498,6 +7576,12 @@
     "artist": "高橋洋子",
     "tags": ["anime", "j-pop", "ballad"],
     "durationSec": 292
+  },
+  {
+    "title": "心予報",
+    "artist": "Eve",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "心做し",
@@ -8370,6 +8454,12 @@
     "durationSec": 267
   },
   {
+    "title": "泡沫",
+    "artist": "ヰ世界情緒 × 理芽",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "泣き地蔵",
     "artist": "Vaundy",
     "tags": ["j-pop", "ballad"],
@@ -9172,6 +9262,12 @@
     "artist": "ヨルシカ",
     "tags": ["j-pop", "ballad"],
     "durationSec": 248
+  },
+  {
+    "title": "藍時雨",
+    "artist": "Aqu3ra",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "虎視眈々",

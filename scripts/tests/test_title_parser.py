@@ -95,3 +95,15 @@ class TestNonCover:
 
     def test_regular_stream(self):
         assert parse_cover_title("【 雑談 】おしゃべりしよう！") is None
+
+
+def test_hashtag_cover_titles():
+    cases = {
+        "藍時雨/aqu3ra #shorts #cover #歌ってみた": ("藍時雨", "aqu3ra"),
+        "レディメイド/ Ado #shorts #歌ってみた #cover": ("レディメイド", "Ado"),
+        "W/X/Y / Tani Yuuki 歌ってみた #vsinger #cover": ("W/X/Y", "Tani Yuuki"),
+        "瞬間、シンフォニー。 / 40mP / かぐや（cv.夏吉ゆうこ）from 超かぐや姫！ #shorts #cover": ("瞬間、シンフォニー。", "40mP"),
+    }
+    for title, want in cases.items():
+        r = parse_cover_title(title)
+        assert (r.title, r.artist) == want, title

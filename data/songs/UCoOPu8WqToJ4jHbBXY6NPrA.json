@@ -15182,33 +15182,73 @@
       "videoId": "MCzjW7V1bC8",
       "title": "Alice in 冷凍庫 / Orangester #shorts #cover #歌ってみた",
       "publishedAt": "2026-08-13T18:01:50+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "Alice in 冷凍庫",
+          "titleRaw": "Alice in 冷凍庫",
+          "artist": "Orangestar",
+          "artistRaw": "Orangester",
+          "url": "https://youtu.be/MCzjW7V1bC8"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "lysiyu-Rrso",
       "title": "アイスドロップ/aqu3ra #cover #歌ってみた #aqu3ra #アイスドロップ #プロセカ #moremorejump",
       "publishedAt": "2026-08-12T18:14:53+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "アイスドロップ",
+          "titleRaw": "アイスドロップ",
+          "artist": "Aqu3ra",
+          "artistRaw": "aqu3ra",
+          "url": "https://youtu.be/lysiyu-Rrso"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "JmZ-7TlVaeM",
       "title": "シックス・フィート・アンダー/aqu3ra #shorts #cover #歌ってみた",
       "publishedAt": "2026-08-15T18:05:17+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "シックス・フィート・アンダー",
+          "titleRaw": "シックス・フィート・アンダー",
+          "artist": "Aqu3ra",
+          "artistRaw": "aqu3ra",
+          "url": "https://youtu.be/JmZ-7TlVaeM"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "W_tnmxj7CFU",
       "title": "レディメイド/ Ado #shorts #歌ってみた #cover",
       "publishedAt": "2026-08-14T20:01:57+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "レディメイド",
+          "titleRaw": "レディメイド",
+          "artist": "Ado",
+          "artistRaw": "Ado",
+          "url": "https://youtu.be/W_tnmxj7CFU"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "2pH_aTa2tU8",
@@ -15675,17 +15715,37 @@
       "videoId": "PmvpsT5bZek",
       "title": "藍時雨/aqu3ra #shorts #cover #歌ってみた",
       "publishedAt": "2026-08-17T20:06:23+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "藍時雨",
+          "titleRaw": "藍時雨",
+          "artist": "Aqu3ra",
+          "artistRaw": "aqu3ra",
+          "url": "https://youtu.be/PmvpsT5bZek"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "ktyCtONApxU",
       "title": "ロンリーユニバース/aqu3ra #shorts #cover #歌ってみた",
       "publishedAt": "2026-08-21T18:16:09+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "ロンリーユニバース",
+          "titleRaw": "ロンリーユニバース",
+          "artist": "Aqu3ra",
+          "artistRaw": "aqu3ra",
+          "url": "https://youtu.be/ktyCtONApxU"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "B9pIAt7ZKBM",
@@ -16170,9 +16230,19 @@
       "videoId": "AvaNWYZSmSU",
       "title": "Loveit?/biz×ZERA feat LOLUET #shorts #cover #歌ってみた",
       "publishedAt": "2026-08-24T18:06:10+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "Loveit?",
+          "titleRaw": "Loveit?",
+          "artist": "biz×ZERA",
+          "artistRaw": "biz×ZERA feat LOLUET",
+          "url": "https://youtu.be/AvaNWYZSmSU"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "-3po0HiC4Jg",
@@ -16422,9 +16492,19 @@
       "videoId": "Bgjav_W7jQ4",
       "title": "泡沫/ヰ世界情緒 × 理芽 #shorts #cover #歌ってみた",
       "publishedAt": "2026-08-28T18:02:07+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "泡沫",
+          "titleRaw": "泡沫",
+          "artist": "ヰ世界情緒 × 理芽",
+          "artistRaw": "ヰ世界情緒 × 理芽",
+          "url": "https://youtu.be/Bgjav_W7jQ4"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "7ysm-xudIKk",
@@ -17276,9 +17356,19 @@
       "videoId": "ucQKeXhLHv4",
       "title": "背景、夏に溺れる/n-buna #shorts #cover #歌ってみた",
       "publishedAt": "2026-08-31T18:03:35+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "背景、夏に溺れる",
+          "titleRaw": "背景、夏に溺れる",
+          "artist": "n-buna",
+          "artistRaw": "n-buna",
+          "url": "https://youtu.be/ucQKeXhLHv4"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "nL0wXt-bw00",
@@ -18812,9 +18902,19 @@
       "videoId": "WZMJTbG5Mhk",
       "title": "心予報/Eve #shorts #cover #歌ってみた",
       "publishedAt": "2026-09-04T18:09:04+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "心予報",
+          "titleRaw": "心予報",
+          "artist": "Eve",
+          "artistRaw": "Eve",
+          "url": "https://youtu.be/WZMJTbG5Mhk"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "jtPlznJ648I",
@@ -19388,9 +19488,19 @@
       "videoId": "hbUbcWJyEOk",
       "title": "チョコレートミルク/aqu3ra #shorts #cover #歌ってみた",
       "publishedAt": "2026-09-07T17:53:56+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "チョコレートミルク",
+          "titleRaw": "チョコレートミルク",
+          "artist": "Aqu3ra",
+          "artistRaw": "aqu3ra",
+          "url": "https://youtu.be/hbUbcWJyEOk"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "3INfrKcY-3k",
@@ -20171,9 +20281,19 @@
       "videoId": "BL6xfG6maM8",
       "title": "SleepingAwake / Aqu3ra #shorts #cover #歌ってみた",
       "publishedAt": "2026-09-11T18:00:38+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "Sleeping Awake",
+          "titleRaw": "SleepingAwake",
+          "artist": "Aqu3ra",
+          "artistRaw": "Aqu3ra",
+          "url": "https://youtu.be/BL6xfG6maM8"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "nVVhdXpCShs",
@@ -20647,9 +20767,19 @@
       "videoId": "jOmOWpMQJcc",
       "title": "アイラ/n-buna #shorts #cover #歌ってみた",
       "publishedAt": "2026-09-14T18:35:18+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "アイラ",
+          "titleRaw": "アイラ",
+          "artist": "n-buna",
+          "artistRaw": "n-buna",
+          "url": "https://youtu.be/jOmOWpMQJcc"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "c4rCsSFc5ys",
@@ -20880,9 +21010,19 @@
       "videoId": "a8UT9kS4zMg",
       "title": "Day＆Night / Aqu3ra #shorts #cover #歌ってみた",
       "publishedAt": "2026-09-18T19:03:36+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "Day&Night",
+          "titleRaw": "Day＆Night",
+          "artist": "Aqu3ra",
+          "artistRaw": "Aqu3ra",
+          "url": "https://youtu.be/a8UT9kS4zMg"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "_BHyM9lP5cg",
@@ -21374,9 +21514,19 @@
       "videoId": "NgBU5TdkObg",
       "title": "瞬間、シンフォニー。 / 40mP / かぐや（cv.夏吉ゆうこ）from 超かぐや姫！ #shorts #cover #歌ってみた",
       "publishedAt": "2026-09-22T21:19:35+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "瞬間、シンフォニー。",
+          "titleRaw": "瞬間、シンフォニー。",
+          "artist": "40mP",
+          "artistRaw": "40mP",
+          "url": "https://youtu.be/NgBU5TdkObg"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "mz_HtA_wpmI",
@@ -21589,9 +21739,19 @@
       "videoId": "6Cx5hKcl0X4",
       "title": "私は、わたしの事が好き。– HoneyWorks / かぐや（cv.夏吉ゆうこ）from 超かぐや姫！ #shorts #cover #歌ってみた",
       "publishedAt": "2026-09-25T19:09:57+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "私は、わたしの事が好き。",
+          "titleRaw": "私は、わたしの事が好き。",
+          "artist": "HoneyWorks",
+          "artistRaw": "HoneyWorks",
+          "url": "https://youtu.be/6Cx5hKcl0X4"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "FaZtXxqbPXs",
@@ -22749,25 +22909,55 @@
       "videoId": "Zq9aOhjhNTw",
       "title": "ピトフーイ/ナナホシ管弦楽団 #shorts #歌ってみた #cover",
       "publishedAt": "2026-10-09T18:06:29+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "ピトフーイ",
+          "titleRaw": "ピトフーイ",
+          "artist": "ナナホシ管弦楽団",
+          "artistRaw": "ナナホシ管弦楽団",
+          "url": "https://youtu.be/Zq9aOhjhNTw"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "v1dzc_U3lbM",
       "title": "マーシャル・マキシマイザー / 柊マグネタイト #shorts #歌ってみた #cover",
       "publishedAt": "2026-10-05T18:00:25+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "マーシャル・マキシマイザー",
+          "titleRaw": "マーシャル・マキシマイザー",
+          "artist": "柊マグネタイト",
+          "artistRaw": "柊マグネタイト",
+          "url": "https://youtu.be/v1dzc_U3lbM"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "1qGQsoubryQ",
       "title": "あぶく/ヨルシカ #shorts #歌ってみた #cover",
       "publishedAt": "2026-10-12T18:29:39+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "あぶく",
+          "titleRaw": "あぶく",
+          "artist": "ヨルシカ",
+          "artistRaw": "ヨルシカ",
+          "url": "https://youtu.be/1qGQsoubryQ"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "-akn5sFIPyw",
@@ -22936,33 +23126,73 @@
       "videoId": "Tbe2PMwYnQ8",
       "title": "アイロニーナ/煮ル果実 #shorts #歌ってみた #cover",
       "publishedAt": "2026-10-16T18:33:42+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "アイロニーナ",
+          "titleRaw": "アイロニーナ",
+          "artist": "煮ル果実",
+          "artistRaw": "煮ル果実",
+          "url": "https://youtu.be/Tbe2PMwYnQ8"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "Wxk3sLqqYjE",
       "title": "ウタカタララバイ / ウタ(Ado) #shorts #歌ってみた #cover",
       "publishedAt": "2026-10-19T17:50:47+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "ウタカタララバイ",
+          "titleRaw": "ウタカタララバイ",
+          "artist": "Ado",
+          "artistRaw": "ウタ(Ado)",
+          "url": "https://youtu.be/Wxk3sLqqYjE"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "OEfM6NNk9mQ",
       "title": "リベリオン / Ado #shorts #歌ってみた #cover",
       "publishedAt": "2026-10-23T20:05:13+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "リベリオン",
+          "titleRaw": "リベリオン",
+          "artist": "Ado",
+          "artistRaw": "Ado",
+          "url": "https://youtu.be/OEfM6NNk9mQ"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "pFjoQM2um4A",
       "title": "モンストロ / Ado #shorts #歌ってみた #cover",
       "publishedAt": "2026-10-26T22:07:41+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "モンストロ",
+          "titleRaw": "モンストロ",
+          "artist": "Ado",
+          "artistRaw": "Ado",
+          "url": "https://youtu.be/pFjoQM2um4A"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "2tqRYolUZy0",
@@ -23961,17 +24191,37 @@
       "videoId": "l01WmJLkI8s",
       "title": "九尾 / 9Lana #shorts #歌ってみた #cover",
       "publishedAt": "2026-11-13T18:02:49+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "九尾",
+          "titleRaw": "九尾",
+          "artist": "9Lana",
+          "artistRaw": "9Lana",
+          "url": "https://youtu.be/l01WmJLkI8s"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "5P7G93lSAh8",
       "title": "螺旋 / 9Lana #shorts #歌ってみた #cover",
       "publishedAt": "2026-11-11T18:00:11+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "螺旋",
+          "titleRaw": "螺旋",
+          "artist": "9Lana",
+          "artistRaw": "9Lana",
+          "url": "https://youtu.be/5P7G93lSAh8"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "snnH1A5_cTo",
@@ -24418,9 +24668,19 @@
       "videoId": "qEjj6g0B_7A",
       "title": "Fairytale, / buzzG #shorts #歌ってみた #cover",
       "publishedAt": "2026-11-18T18:15:15+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "Fairytale,",
+          "titleRaw": "Fairytale,",
+          "artist": "buzzG",
+          "artistRaw": "buzzG",
+          "url": "https://youtu.be/qEjj6g0B_7A"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "uH02qOEUpRw",
@@ -25209,9 +25469,19 @@
       "videoId": "6Mr2J1a-mkg",
       "title": "ラストロベリー/ナナホシ管弦楽団 #shorts #歌ってみた #cover",
       "publishedAt": "2026-12-01T18:01:13+09:00",
-      "songs": [],
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "ラストロベリー",
+          "titleRaw": "ラストロベリー",
+          "artist": "ナナホシ管弦楽団",
+          "artistRaw": "ナナホシ管弦楽団",
+          "url": "https://youtu.be/6Mr2J1a-mkg"
+        }
+      ],
       "sourceCommentId": "",
-      "type": "stream"
+      "type": "short"
     },
     {
       "videoId": "UTJcj4BylV8",
