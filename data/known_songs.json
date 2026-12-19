@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1622,
-  "uniqueTitles": 1612,
-  "uniqueArtists": 708,
+  "totalEntries": 1625,
+  "uniqueTitles": 1614,
+  "uniqueArtists": 710,
   "songs": [
     {
       "title": "All Alone With You",
@@ -21,7 +21,7 @@
     {
       "title": "月光食堂",
       "artist": "ぬー (古川本舗)",
-      "count": 38
+      "count": 39
     },
     {
       "title": "グリグリメガネと月光蟲",
@@ -131,7 +131,12 @@
     {
       "title": "あいのけもの",
       "artist": "古川本舗",
-      "count": 25
+      "count": 26
+    },
+    {
+      "title": "ウィアートル",
+      "artist": "rionos",
+      "count": 26
     },
     {
       "title": "だから僕は音楽を辞めた",
@@ -139,8 +144,8 @@
       "count": 25
     },
     {
-      "title": "ウィアートル",
-      "artist": "rionos",
+      "title": "スーパー・ノヴァ",
+      "artist": "古川本舗",
       "count": 25
     },
     {
@@ -159,13 +164,18 @@
       "count": 24
     },
     {
+      "title": "アクアテラリウム",
+      "artist": "やなぎなぎ",
+      "count": 24
+    },
+    {
       "title": "アポリア",
       "artist": "ヨルシカ",
       "count": 24
     },
     {
-      "title": "スーパー・ノヴァ",
-      "artist": "古川本舗",
+      "title": "悪魔の子",
+      "artist": "ヒグチアイ",
       "count": 24
     },
     {
@@ -176,11 +186,6 @@
     {
       "title": "Calc.",
       "artist": "ジミーサムP",
-      "count": 23
-    },
-    {
-      "title": "アクアテラリウム",
-      "artist": "やなぎなぎ",
       "count": 23
     },
     {
@@ -196,11 +201,6 @@
     {
       "title": "吉原ラメント",
       "artist": "亜沙",
-      "count": 23
-    },
-    {
-      "title": "悪魔の子",
-      "artist": "ヒグチアイ",
       "count": 23
     },
     {
@@ -234,8 +234,18 @@
       "count": 22
     },
     {
+      "title": "花泡沫",
+      "artist": "ロクデナシ",
+      "count": 22
+    },
+    {
       "title": "Butter-Fly",
       "artist": "和田光司",
+      "count": 21
+    },
+    {
+      "title": "あぶく",
+      "artist": "ヨルシカ",
       "count": 21
     },
     {
@@ -269,11 +279,6 @@
       "count": 21
     },
     {
-      "title": "花泡沫",
-      "artist": "ロクデナシ",
-      "count": 21
-    },
-    {
       "title": "Tell Your World",
       "artist": "kz (livetune)",
       "count": 20
@@ -281,11 +286,6 @@
     {
       "title": "oath sign",
       "artist": "LiSA",
-      "count": 20
-    },
-    {
-      "title": "あぶく",
-      "artist": "ヨルシカ",
       "count": 20
     },
     {
@@ -374,6 +374,11 @@
       "count": 18
     },
     {
+      "title": "Ghost of a smile",
+      "artist": "EGOIST",
+      "count": 18
+    },
+    {
       "title": "IRIS OUT",
       "artist": "米津玄師",
       "count": 18
@@ -396,6 +401,11 @@
     {
       "title": "夏恋花火",
       "artist": "40mP",
+      "count": 18
+    },
+    {
+      "title": "心拍数♯0822",
+      "artist": "蝶々P",
       "count": 18
     },
     {
@@ -424,7 +434,7 @@
       "count": 17
     },
     {
-      "title": "Ghost of a smile",
+      "title": "Planetes",
       "artist": "EGOIST",
       "count": 17
     },
@@ -436,11 +446,6 @@
     {
       "title": "ヒステリックナイトガール",
       "artist": "PSYQUI",
-      "count": 17
-    },
-    {
-      "title": "心拍数♯0822",
-      "artist": "蝶々P",
       "count": 17
     },
     {
@@ -474,13 +479,13 @@
       "count": 16
     },
     {
-      "title": "Planetes",
-      "artist": "EGOIST",
+      "title": "ray",
+      "artist": "BUMP OF CHICKEN",
       "count": 16
     },
     {
-      "title": "ray",
-      "artist": "BUMP OF CHICKEN",
+      "title": "この世界で見つけたもの",
+      "artist": "EGOIST",
       "count": 16
     },
     {
@@ -501,6 +506,11 @@
     {
       "title": "ワールドイズマイン",
       "artist": "ryo (supercell)",
+      "count": 16
+    },
+    {
+      "title": "一度だけの恋なら",
+      "artist": "ワルキューレ",
       "count": 16
     },
     {
@@ -526,6 +536,11 @@
     {
       "title": "振り向いてGOD",
       "artist": "涼風しとら",
+      "count": 16
+    },
+    {
+      "title": "星座になれたら",
+      "artist": "結束バンド",
       "count": 16
     },
     {
@@ -559,11 +574,6 @@
       "count": 15
     },
     {
-      "title": "この世界で見つけたもの",
-      "artist": "EGOIST",
-      "count": 15
-    },
-    {
       "title": "アスノヨゾラ哨戒班",
       "artist": "Orangestar",
       "count": 15
@@ -584,18 +594,8 @@
       "count": 15
     },
     {
-      "title": "一度だけの恋なら",
-      "artist": "ワルキューレ",
-      "count": 15
-    },
-    {
       "title": "世界は恋に落ちている",
       "artist": "CHiCO with HoneyWorks",
-      "count": 15
-    },
-    {
-      "title": "星座になれたら",
-      "artist": "結束バンド",
       "count": 15
     },
     {
@@ -614,9 +614,19 @@
       "count": 15
     },
     {
+      "title": "革命道中",
+      "artist": "アイナ・ジ・エンド",
+      "count": 15
+    },
+    {
       "title": "風になる",
       "artist": "つじあやの",
       "count": 15
+    },
+    {
+      "title": "-ERROR",
+      "artist": "niki",
+      "count": 14
     },
     {
       "title": "GHOST",
@@ -651,6 +661,11 @@
     {
       "title": "ただ声一つ",
       "artist": "ロクデナシ",
+      "count": 14
+    },
+    {
+      "title": "キミソラキセキ",
+      "artist": "EGOIST",
       "count": 14
     },
     {
@@ -694,6 +709,11 @@
       "count": 14
     },
     {
+      "title": "左右盲",
+      "artist": "ヨルシカ",
+      "count": 14
+    },
+    {
       "title": "心という名の不可解",
       "artist": "Ado",
       "count": 14
@@ -704,18 +724,18 @@
       "count": 14
     },
     {
-      "title": "革命道中",
-      "artist": "アイナ・ジ・エンド",
+      "title": "蜜月アン・ドゥ・トロワ",
+      "artist": "DATEKEN",
       "count": 14
-    },
-    {
-      "title": "-ERROR",
-      "artist": "niki",
-      "count": 13
     },
     {
       "title": "EX-otogibanashi",
       "artist": "ryo (supercell)",
+      "count": 13
+    },
+    {
+      "title": "HOME",
+      "artist": "古川本舗",
       "count": 13
     },
     {
@@ -744,6 +764,11 @@
       "count": 13
     },
     {
+      "title": "いのちの名前",
+      "artist": "木村弓",
+      "count": 13
+    },
+    {
       "title": "アイネクライネ",
       "artist": "米津玄師",
       "count": 13
@@ -755,11 +780,6 @@
     },
     {
       "title": "エウテルペ",
-      "artist": "EGOIST",
-      "count": 13
-    },
-    {
-      "title": "キミソラキセキ",
       "artist": "EGOIST",
       "count": 13
     },
@@ -804,11 +824,6 @@
       "count": 13
     },
     {
-      "title": "左右盲",
-      "artist": "ヨルシカ",
-      "count": 13
-    },
-    {
       "title": "心做し",
       "artist": "蝶々P",
       "count": 13
@@ -821,6 +836,11 @@
     {
       "title": "怪獣の花唄",
       "artist": "Vaundy",
+      "count": 13
+    },
+    {
+      "title": "明け星",
+      "artist": "LiSA",
       "count": 13
     },
     {
@@ -854,11 +874,6 @@
       "count": 13
     },
     {
-      "title": "蜜月アン・ドゥ・トロワ",
-      "artist": "DATEKEN",
-      "count": 13
-    },
-    {
       "title": "言って。",
       "artist": "ヨルシカ",
       "count": 13
@@ -874,11 +889,6 @@
       "count": 12
     },
     {
-      "title": "HOME",
-      "artist": "古川本舗",
-      "count": 12
-    },
-    {
       "title": "Hello, Worker",
       "artist": "KEI",
       "count": 12
@@ -886,6 +896,11 @@
     {
       "title": "Mela!",
       "artist": "緑黄色社会",
+      "count": 12
+    },
+    {
+      "title": "My Soul,Your Beats!",
+      "artist": "Lia",
       "count": 12
     },
     {
@@ -904,13 +919,13 @@
       "count": 12
     },
     {
-      "title": "träumerei",
-      "artist": "LiSA",
+      "title": "only my railgun",
+      "artist": "fripSide",
       "count": 12
     },
     {
-      "title": "いのちの名前",
-      "artist": "木村弓",
+      "title": "träumerei",
+      "artist": "LiSA",
       "count": 12
     },
     {
@@ -944,6 +959,11 @@
       "count": 12
     },
     {
+      "title": "ミカヅキ",
+      "artist": "さユり",
+      "count": 12
+    },
+    {
       "title": "ミックスナッツ",
       "artist": "Official髭男dism",
       "count": 12
@@ -974,11 +994,6 @@
       "count": 12
     },
     {
-      "title": "明け星",
-      "artist": "LiSA",
-      "count": 12
-    },
-    {
       "title": "独りんぼエンヴィー",
       "artist": "koyori (電ポルP)",
       "count": 12
@@ -999,6 +1014,11 @@
       "count": 12
     },
     {
+      "title": "AXIA ~ダイスキでダイキライ~",
+      "artist": "ワルキューレ",
+      "count": 11
+    },
+    {
       "title": "Burn My Universe",
       "artist": "麻枝准×やなぎなぎ",
       "count": 11
@@ -1014,11 +1034,6 @@
       "count": 11
     },
     {
-      "title": "My Soul,Your Beats!",
-      "artist": "Lia",
-      "count": 11
-    },
-    {
       "title": "Snow halation",
       "artist": "μ's",
       "count": 11
@@ -1029,8 +1044,8 @@
       "count": 11
     },
     {
-      "title": "only my railgun",
-      "artist": "fripSide",
+      "title": "いえない",
+      "artist": "ひらぎ",
       "count": 11
     },
     {
@@ -1091,11 +1106,6 @@
     {
       "title": "マーメイドシアター",
       "artist": "奏音69",
-      "count": 11
-    },
-    {
-      "title": "ミカヅキ",
-      "artist": "さユり",
       "count": 11
     },
     {
@@ -1164,6 +1174,11 @@
       "count": 11
     },
     {
+      "title": "渡月橋 ~君 想ふ~",
+      "artist": "倉木麻衣",
+      "count": 11
+    },
+    {
       "title": "火星人",
       "artist": "ヨルシカ",
       "count": 11
@@ -1194,11 +1209,6 @@
       "count": 10
     },
     {
-      "title": "AXIA ~ダイスキでダイキライ~",
-      "artist": "ワルキューレ",
-      "count": 10
-    },
-    {
       "title": "Ahoy!! 我ら宝鐘海賊団",
       "artist": "宝鐘マリン",
       "count": 10
@@ -1211,6 +1221,11 @@
     {
       "title": "GIRAFFE BLUES",
       "artist": "ワルキューレ",
+      "count": 10
+    },
+    {
+      "title": "PAPERMOON",
+      "artist": "Tommy heavenly6",
       "count": 10
     },
     {
@@ -1244,8 +1259,8 @@
       "count": 10
     },
     {
-      "title": "いえない",
-      "artist": "ひらぎ",
+      "title": "veil",
+      "artist": "須田景凪",
       "count": 10
     },
     {
@@ -1349,11 +1364,6 @@
       "count": 10
     },
     {
-      "title": "渡月橋 ~君 想ふ~",
-      "artist": "倉木麻衣",
-      "count": 10
-    },
-    {
       "title": "熱愛105°C的你",
       "artist": "阿肆",
       "count": 10
@@ -1384,11 +1394,6 @@
       "count": 9
     },
     {
-      "title": "PAPERMOON",
-      "artist": "Tommy heavenly6",
-      "count": 9
-    },
-    {
       "title": "Pretender",
       "artist": "Official髭男dism",
       "count": 9
@@ -1404,11 +1409,6 @@
       "count": 9
     },
     {
-      "title": "veil",
-      "artist": "須田景凪",
-      "count": 9
-    },
-    {
       "title": "いろは唄",
       "artist": "銀サク",
       "count": 9
@@ -1416,6 +1416,11 @@
     {
       "title": "へび",
       "artist": "ヨルシカ",
+      "count": 9
+    },
+    {
+      "title": "イスカリオテの晩餐.log",
+      "artist": "春浅葱",
       "count": 9
     },
     {
@@ -1644,6 +1649,11 @@
       "count": 8
     },
     {
+      "title": "courage",
+      "artist": "戸松遥",
+      "count": 8
+    },
+    {
       "title": "more than words",
       "artist": "羊文学",
       "count": 8
@@ -1694,6 +1704,11 @@
       "count": 8
     },
     {
+      "title": "アイのシナリオ",
+      "artist": "CHiCO with HoneyWorks",
+      "count": 8
+    },
+    {
       "title": "アカイト",
       "artist": "みきとP",
       "count": 8
@@ -1701,11 +1716,6 @@
     {
       "title": "アメヲマツ、",
       "artist": "美波",
-      "count": 8
-    },
-    {
-      "title": "イスカリオテの晩餐.log",
-      "artist": "春浅葱",
       "count": 8
     },
     {
@@ -1789,6 +1799,11 @@
       "count": 8
     },
     {
+      "title": "君じゃなきゃダメみたい",
+      "artist": "オーイシマサヨシ",
+      "count": 8
+    },
+    {
       "title": "君と夏フェス",
       "artist": "SHISHAMO",
       "count": 8
@@ -1796,6 +1811,11 @@
     {
       "title": "唱",
       "artist": "Ado",
+      "count": 8
+    },
+    {
+      "title": "夏の半券",
+      "artist": "みきとP",
       "count": 8
     },
     {
@@ -1831,6 +1851,11 @@
     {
       "title": "海の幽霊",
       "artist": "米津玄師",
+      "count": 8
+    },
+    {
+      "title": "深海ディスタンス",
+      "artist": "西憂花",
       "count": 8
     },
     {
@@ -1929,6 +1954,11 @@
       "count": 7
     },
     {
+      "title": "Paradisus-Paradoxum",
+      "artist": "MYTH & ROID",
+      "count": 7
+    },
+    {
       "title": "Together",
       "artist": "あきよしふみえ",
       "count": 7
@@ -1949,11 +1979,6 @@
       "count": 7
     },
     {
-      "title": "courage",
-      "artist": "戸松遥",
-      "count": 7
-    },
-    {
       "title": "say my nameの片想い",
       "artist": "LiSA",
       "count": 7
@@ -1971,11 +1996,6 @@
     {
       "title": "それを愛と呼ぶなら",
       "artist": "Uru",
-      "count": 7
-    },
-    {
-      "title": "アイのシナリオ",
-      "artist": "CHiCO with HoneyWorks",
       "count": 7
     },
     {
@@ -2064,18 +2084,8 @@
       "count": 7
     },
     {
-      "title": "君じゃなきゃダメみたい",
-      "artist": "オーイシマサヨシ",
-      "count": 7
-    },
-    {
       "title": "回レ!雪月花",
       "artist": "歌組雪月花",
-      "count": 7
-    },
-    {
-      "title": "夏の半券",
-      "artist": "みきとP",
       "count": 7
     },
     {
@@ -2114,6 +2124,11 @@
       "count": 7
     },
     {
+      "title": "月光花",
+      "artist": "Janne Da Arc",
+      "count": 7
+    },
+    {
       "title": "気まぐれロマンティック",
       "artist": "いきものがかり",
       "count": 7
@@ -2121,11 +2136,6 @@
     {
       "title": "永遠のあくる日",
       "artist": "Ado",
-      "count": 7
-    },
-    {
-      "title": "深海ディスタンス",
-      "artist": "西憂花",
       "count": 7
     },
     {
@@ -2234,6 +2244,11 @@
       "count": 6
     },
     {
+      "title": "JANE DOE",
+      "artist": "米津玄師, 宇多田ヒカル",
+      "count": 6
+    },
+    {
       "title": "Lemon",
       "artist": "米津玄師",
       "count": 6
@@ -2246,11 +2261,6 @@
     {
       "title": "My Dearest",
       "artist": "ryo (supercell)",
-      "count": 6
-    },
-    {
-      "title": "Paradisus-Paradoxum",
-      "artist": "MYTH & ROID",
       "count": 6
     },
     {
@@ -2281,6 +2291,11 @@
     {
       "title": "WWW",
       "artist": "HIMEHINA",
+      "count": 6
+    },
+    {
+      "title": "dawn",
+      "artist": "LiSA",
       "count": 6
     },
     {
@@ -2361,6 +2376,11 @@
     {
       "title": "ケッペキショウ",
       "artist": "すこっぷ",
+      "count": 6
+    },
+    {
+      "title": "サクラミツツキ",
+      "artist": "SPYAIR",
       "count": 6
     },
     {
@@ -2469,6 +2489,11 @@
       "count": 6
     },
     {
+      "title": "今はいいんだよ。",
+      "artist": "MIMI",
+      "count": 6
+    },
+    {
       "title": "光るなら",
       "artist": "Goose house",
       "count": 6
@@ -2509,6 +2534,11 @@
       "count": 6
     },
     {
+      "title": "忘れてやらない",
+      "artist": "結束バンド",
+      "count": 6
+    },
+    {
       "title": "想像フォレスト",
       "artist": "じん",
       "count": 6
@@ -2521,11 +2551,6 @@
     {
       "title": "曇天",
       "artist": "DOES",
-      "count": 6
-    },
-    {
-      "title": "月光花",
-      "artist": "Janne Da Arc",
       "count": 6
     },
     {
@@ -2654,11 +2679,6 @@
       "count": 5
     },
     {
-      "title": "JANE DOE",
-      "artist": "米津玄師, 宇多田ヒカル",
-      "count": 5
-    },
-    {
       "title": "JINGO JUNGLE",
       "artist": "MYTH & ROID",
       "count": 5
@@ -2736,11 +2756,6 @@
     {
       "title": "V",
       "artist": "HIMEHINA",
-      "count": 5
-    },
-    {
-      "title": "dawn",
-      "artist": "LiSA",
       "count": 5
     },
     {
@@ -2844,11 +2859,6 @@
       "count": 5
     },
     {
-      "title": "サクラミツツキ",
-      "artist": "SPYAIR",
-      "count": 5
-    },
-    {
       "title": "サラバ、愛しき悲しみたちよ",
       "artist": "ももいろクローバーZ",
       "count": 5
@@ -2899,8 +2909,18 @@
       "count": 5
     },
     {
+      "title": "ノーザンクロス",
+      "artist": "シェリル・ノーム starring May'n",
+      "count": 5
+    },
+    {
       "title": "ハナミズキ",
       "artist": "一青窈",
+      "count": 5
+    },
+    {
+      "title": "バクチ・ダンサー",
+      "artist": "DOES",
       "count": 5
     },
     {
@@ -2956,11 +2976,6 @@
     {
       "title": "人間みたいね",
       "artist": "キタニタツヤ",
-      "count": 5
-    },
-    {
-      "title": "今はいいんだよ。",
-      "artist": "MIMI",
       "count": 5
     },
     {
@@ -3024,11 +3039,6 @@
       "count": 5
     },
     {
-      "title": "忘れてやらない",
-      "artist": "結束バンド",
-      "count": 5
-    },
-    {
       "title": "恋は渾沌の隷也",
       "artist": "後ろから這いより隊G",
       "count": 5
@@ -3079,6 +3089,11 @@
       "count": 5
     },
     {
+      "title": "正体",
+      "artist": "kono",
+      "count": 5
+    },
+    {
       "title": "泣き地蔵",
       "artist": "Vaundy",
       "count": 5
@@ -3091,6 +3106,11 @@
     {
       "title": "片翼の鳥",
       "artist": "志方あきこ",
+      "count": 5
+    },
+    {
+      "title": "異星にいこうね",
+      "artist": "いよわ",
       "count": 5
     },
     {
@@ -3241,6 +3261,11 @@
     {
       "title": "Meteor -ミーティア-",
       "artist": "T.M.Revolution",
+      "count": 4
+    },
+    {
+      "title": "Pray",
+      "artist": "Tommy heavenly6",
       "count": 4
     },
     {
@@ -3494,18 +3519,8 @@
       "count": 4
     },
     {
-      "title": "ノーザンクロス",
-      "artist": "シェリル・ノーム starring May'n",
-      "count": 4
-    },
-    {
       "title": "ハレンチ",
       "artist": "ちゃんみな",
-      "count": 4
-    },
-    {
-      "title": "バクチ・ダンサー",
-      "artist": "DOES",
       "count": 4
     },
     {
@@ -3674,6 +3689,11 @@
       "count": 4
     },
     {
+      "title": "侵蝕",
+      "artist": "niki",
+      "count": 4
+    },
+    {
       "title": "僕らは今のなかで",
       "artist": "μ's",
       "count": 4
@@ -3819,11 +3839,6 @@
       "count": 4
     },
     {
-      "title": "正体",
-      "artist": "kono",
-      "count": 4
-    },
-    {
       "title": "正解はひとつ!じゃない!!",
       "artist": "ミルキィホームズ",
       "count": 4
@@ -3839,8 +3854,8 @@
       "count": 4
     },
     {
-      "title": "異星にいこうね",
-      "artist": "いよわ",
+      "title": "激動",
+      "artist": "UVERworld",
       "count": 4
     },
     {
@@ -4039,6 +4054,11 @@
       "count": 3
     },
     {
+      "title": "No pain, No game",
+      "artist": "ナノ",
+      "count": 3
+    },
+    {
       "title": "No title",
       "artist": "Reol",
       "count": 3
@@ -4056,11 +4076,6 @@
     {
       "title": "PiNK CAT",
       "artist": "GARNiDELiA",
-      "count": 3
-    },
-    {
-      "title": "Pray",
-      "artist": "Tommy heavenly6",
       "count": 3
     },
     {
@@ -4539,11 +4554,6 @@
       "count": 3
     },
     {
-      "title": "侵蝕",
-      "artist": "niki",
-      "count": 3
-    },
-    {
       "title": "修羅",
       "artist": "DOES",
       "count": 3
@@ -4621,6 +4631,11 @@
     {
       "title": "夢をかなえてドラえもん",
       "artist": "mao",
+      "count": 3
+    },
+    {
+      "title": "夢をみせて",
+      "artist": "Cö shu Nie",
       "count": 3
     },
     {
@@ -4724,11 +4739,6 @@
       "count": 3
     },
     {
-      "title": "激動",
-      "artist": "UVERworld",
-      "count": 3
-    },
-    {
       "title": "火炎",
       "artist": "女王蜂",
       "count": 3
@@ -4806,6 +4816,11 @@
     {
       "title": "金木犀",
       "artist": "くじら",
+      "count": 3
+    },
+    {
+      "title": "錠剤",
+      "artist": "TOOBOE",
       "count": 3
     },
     {
@@ -5051,11 +5066,6 @@
     {
       "title": "No Logic",
       "artist": "ジミーサムP",
-      "count": 2
-    },
-    {
-      "title": "No pain, No game",
-      "artist": "ナノ",
       "count": 2
     },
     {
@@ -5834,11 +5844,6 @@
       "count": 2
     },
     {
-      "title": "夢をみせて",
-      "artist": "Cö shu Nie",
-      "count": 2
-    },
-    {
       "title": "夢遊病者は此岸にて",
       "artist": "こんにちは谷田さん",
       "count": 2
@@ -6129,11 +6134,6 @@
       "count": 2
     },
     {
-      "title": "錠剤",
-      "artist": "TOOBOE",
-      "count": 2
-    },
-    {
       "title": "雪の音",
       "artist": "GReeeeN",
       "count": 2
@@ -6256,6 +6256,11 @@
     {
       "title": "Crazy Moon ~キミ・ハ・ムテキ~",
       "artist": "嵐",
+      "count": 1
+    },
+    {
+      "title": "Cutie Panther",
+      "artist": "BiBi",
       "count": 1
     },
     {
@@ -6796,6 +6801,11 @@
     {
       "title": "それは小さな光のような",
       "artist": "さユり",
+      "count": 1
+    },
+    {
+      "title": "だきしめるまで。",
+      "artist": "MIMI",
       "count": 1
     },
     {
@@ -7964,6 +7974,11 @@
       "count": 1
     },
     {
+      "title": "結び",
+      "artist": "Ayumu Imazu",
+      "count": 1
+    },
+    {
       "title": "絶対特権主張しますっ!",
       "artist": "十時愛梨 (原田ひとみ)、日野茜 (赤崎千夏)、高森藍子 (金子有希)、星輝子 (松田颯水)、堀裕子 (鈴木絵理)",
       "count": 1
@@ -8151,6 +8166,7 @@
     "Aqours",
     "Aqu3ra",
     "Ayase",
+    "Ayumu Imazu",
     "Azari",
     "A応P",
     "BIGBANG",
@@ -8159,6 +8175,7 @@
     "BUMP OF CHICKEN",
     "Base Ball Bear",
     "Belle",
+    "BiBi",
     "BiBi (μ's)",
     "Big Gadgets",
     "Black onyX",

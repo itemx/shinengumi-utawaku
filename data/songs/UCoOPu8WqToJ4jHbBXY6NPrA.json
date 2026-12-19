@@ -1,7 +1,7 @@
 {
   "channelId": "UCoOPu8WqToJ4jHbBXY6NPrA",
   "channelName": "Yohira ch. 渉海よひら",
-  "lastFetched": "2026-12-17T04:18:11.057523+00:00",
+  "lastFetched": "2026-12-19T16:38:37.973019+00:00",
   "videos": [
     {
       "videoId": "219A9mHxvkw",
@@ -24662,7 +24662,8 @@
         }
       ],
       "sourceCommentId": "issue#162",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "qEjj6g0B_7A",
@@ -26246,7 +26247,8 @@
         }
       ],
       "sourceCommentId": "issue#180",
-      "type": "stream"
+      "type": "stream",
+      "videoStatus": "unlisted"
     },
     {
       "videoId": "4_MEfct9PPQ",
@@ -31089,6 +31091,258 @@
           "artist": "古川本舗",
           "artistRaw": "古川本舗",
           "url": "https://youtu.be/bk-2iT-fGOc?t=10326"
+        }
+      ],
+      "sourceCommentId": "",
+      "type": "stream"
+    },
+    {
+      "videoId": "RJ2P3ltsXRk",
+      "title": "【歌枠】深海からあなたを癒す🪼◦° 心が浄化される魅惑の歌声┊Singing Stream【VTuber/配信中】",
+      "publishedAt": "2026-12-18T00:59:40+09:00",
+      "songs": [
+        {
+          "timestamp": "9:10",
+          "seconds": 550,
+          "title": "だきしめるまで。",
+          "titleRaw": "だきしめるまで。",
+          "artist": "MIMI",
+          "artistRaw": "MIMI",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=550"
+        },
+        {
+          "timestamp": "11:50",
+          "seconds": 710,
+          "title": "今はいいんだよ。",
+          "titleRaw": "今はいいんだよ。",
+          "artist": "MIMI",
+          "artistRaw": "MIMI",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=710"
+        },
+        {
+          "timestamp": "14:30",
+          "seconds": 870,
+          "title": "花泡沫",
+          "titleRaw": "花泡沫",
+          "artist": "ロクデナシ",
+          "artistRaw": "ロクデナシ",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=870"
+        },
+        {
+          "timestamp": "31:27",
+          "seconds": 1887,
+          "title": "異星にいこうね",
+          "titleRaw": "異星にいこうね",
+          "artist": "いよわ",
+          "artistRaw": "いよわ",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=1887"
+        },
+        {
+          "timestamp": "35:00",
+          "seconds": 2100,
+          "title": "侵蝕",
+          "titleRaw": "侵蝕",
+          "artist": "niki",
+          "artistRaw": "niki",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=2100"
+        },
+        {
+          "timestamp": "38:49",
+          "seconds": 2329,
+          "title": "深海ディスタンス",
+          "titleRaw": "深海ディスタンス",
+          "artist": "西憂花",
+          "artistRaw": "西憂花",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=2329"
+        },
+        {
+          "timestamp": "42:07",
+          "seconds": 2527,
+          "title": "イスカリオテの晩餐.log",
+          "titleRaw": "イスカリオテの晩餐.log",
+          "artist": "春浅葱",
+          "artistRaw": "春浅葱",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=2527"
+        },
+        {
+          "timestamp": "47:37",
+          "seconds": 2857,
+          "title": "蜜月アン・ドゥ・トロワ",
+          "titleRaw": "蜜月アン・ドゥ・トロワ",
+          "artist": "DATEKEN",
+          "artistRaw": "DATEKEN",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=2857"
+        },
+        {
+          "timestamp": "52:42",
+          "seconds": 3162,
+          "title": "心拍数♯0822",
+          "titleRaw": "心拍数♯0822",
+          "artist": "蝶々P",
+          "artistRaw": "蝶々P",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=3162"
+        },
+        {
+          "timestamp": "1:05:13",
+          "seconds": 3913,
+          "title": "正体",
+          "titleRaw": "正体",
+          "artist": "kono",
+          "artistRaw": "kono",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=3913"
+        },
+        {
+          "timestamp": "1:16:02",
+          "seconds": 4562,
+          "title": "いえない",
+          "titleRaw": "いえない",
+          "artist": "ひらぎ",
+          "artistRaw": "ひらぎ",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=4562"
+        },
+        {
+          "timestamp": "1:20:13",
+          "seconds": 4813,
+          "title": "夏の半券",
+          "titleRaw": "夏の半券",
+          "artist": "みきとP",
+          "artistRaw": "みきとP",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=4813"
+        },
+        {
+          "timestamp": "1:28:36",
+          "seconds": 5316,
+          "title": "-ERROR",
+          "titleRaw": "-ERROR",
+          "artist": "niki",
+          "artistRaw": "niki",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=5316"
+        },
+        {
+          "timestamp": "1:33:22",
+          "seconds": 5602,
+          "title": "夢をみせて",
+          "titleRaw": "夢をみせて",
+          "artist": "Cö shu Nie",
+          "artistRaw": "Cö shu Nie",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=5602"
+        },
+        {
+          "timestamp": "1:38:08",
+          "seconds": 5888,
+          "title": "JANE DOE",
+          "titleRaw": "JANE DOE",
+          "artist": "米津玄師, 宇多田ヒカル",
+          "artistRaw": "米津玄師, 宇多田ヒカル",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=5888"
+        },
+        {
+          "timestamp": "1:43:30",
+          "seconds": 6210,
+          "title": "キミソラキセキ",
+          "titleRaw": "キミソラキセキ",
+          "artist": "EGOIST",
+          "artistRaw": "EGOIST",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=6210"
+        },
+        {
+          "timestamp": "1:49:40",
+          "seconds": 6580,
+          "title": "左右盲",
+          "titleRaw": "左右盲",
+          "artist": "ヨルシカ",
+          "artistRaw": "",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=6580"
+        },
+        {
+          "timestamp": "2:01:45",
+          "seconds": 7305,
+          "title": "Ghost of a smile",
+          "titleRaw": "Ghost of a smile",
+          "artist": "EGOIST",
+          "artistRaw": "EGOIST",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=7305"
+        },
+        {
+          "timestamp": "2:07:42",
+          "seconds": 7662,
+          "title": "この世界で見つけたもの",
+          "titleRaw": "この世界で見つけたもの",
+          "artist": "EGOIST",
+          "artistRaw": "EGOIST",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=7662"
+        },
+        {
+          "timestamp": "2:13:11",
+          "seconds": 7991,
+          "title": "HOME",
+          "titleRaw": "HOME",
+          "artist": "古川本舗",
+          "artistRaw": "古川本舗",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=7991"
+        },
+        {
+          "timestamp": "2:20:14",
+          "seconds": 8414,
+          "title": "いのちの名前",
+          "titleRaw": "いのちの名前",
+          "artist": "木村弓",
+          "artistRaw": "木村弓",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=8414"
+        },
+        {
+          "timestamp": "2:25:52",
+          "seconds": 8752,
+          "title": "あいのけもの",
+          "titleRaw": "あいのけもの",
+          "artist": "古川本舗",
+          "artistRaw": "古川本舗",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=8752"
+        },
+        {
+          "timestamp": "2:31:54",
+          "seconds": 9114,
+          "title": "Planetes",
+          "titleRaw": "Planetes",
+          "artist": "EGOIST",
+          "artistRaw": "EGOIST",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=9114"
+        },
+        {
+          "timestamp": "2:38:07",
+          "seconds": 9487,
+          "title": "スーパー・ノヴァ",
+          "titleRaw": "スーパー・ノヴァ",
+          "artist": "古川本舗",
+          "artistRaw": "古川本舗",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=9487"
+        },
+        {
+          "timestamp": "2:43:15",
+          "seconds": 9795,
+          "title": "月光食堂",
+          "titleRaw": "月光食堂",
+          "artist": "ぬー (古川本舗)",
+          "artistRaw": "ぬー (古川本舗)",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=9795"
+        },
+        {
+          "timestamp": "2:50:50",
+          "seconds": 10250,
+          "title": "ウィアートル",
+          "titleRaw": "ウィアートル",
+          "artist": "rionos",
+          "artistRaw": "rionos",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=10250"
+        },
+        {
+          "timestamp": "2:55:44",
+          "seconds": 10544,
+          "title": "アクアテラリウム",
+          "titleRaw": "アクアテラリウム",
+          "artist": "やなぎなぎ",
+          "artistRaw": "やなぎなぎ",
+          "url": "https://youtu.be/RJ2P3ltsXRk?t=10544"
         }
       ],
       "sourceCommentId": "",
