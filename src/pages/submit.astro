@@ -1,12 +1,19 @@
 ---
 import Base from "../layouts/Base.astro";
-import { getChannels } from "../lib/data";
+import { getChannels, getChannelData } from "../lib/data";
 import fs from "node:fs";
 
 const channels = getChannels();
 const channelNames = channels.map(ch => ch.name);
 const channelMap = Object.fromEntries(channels.map(ch => [ch.name, ch.channelId]));
 const GITHUB_REPO = "itemx/shinengumi-utawaku";
+
+const existingVideos: Record<string, [string, number]> = {};
+for (const ch of channels) {
+  for (const v of getChannelData(ch.channelId)?.videos ?? []) {
+    if (v.songs.length) existingVideos[v.videoId] = [ch.channelId, v.songs.length];
+  }
+}
 
 const aliasRaw = JSON.parse(fs.readFileSync("data/aliases.json", "utf-8"));
 function buildReverseLookup(section: Record<string, string[]>): Record<string, string> {
@@ -86,6 +93,11 @@ for (const [k, v] of Object.entries(titleArtists)) {
         </div>
       </div>
       <div id="url-error" class="text-xs text-red-500 mt-1 hidden"></div>
+      <div id="exists-notice" class="mt-2 hidden p-3 rounded-lg border border-[#eab010] bg-[#eab010]/10 text-xs leading-relaxed">
+        <span data-i18n="submit.exists_title">這支影片已經有曲目資料</span>（<span id="exists-count"></span> <span data-i18n="submit.exists_unit">曲</span>）。
+        <span data-i18n="submit.exists_note">再次提交的曲目會追加到現有資料後面。如果是要修正，請先確認現有內容，或在 Issue 裡說明。</span>
+        <a id="exists-link" href="#" target="_blank" rel="noopener" class="text-primary underline" data-i18n="submit.exists_link">查看現有資料</a>
+      </div>
     </div>
 
     <div id="type-selector" class="mb-4 hidden">
@@ -116,7 +128,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
       </div>
     </div>
 
-    <div id="setlist-section" class="mb-4 hidden">
+    <div id="setlist-section" class="mb-4">
       <label class="block text-sm font-medium mb-1" data-i18n="submit.setlist_label">曲目清單（每行一曲）</label>
       <textarea
         id="input-setlist"
@@ -163,7 +175,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
     </button>
   </div>
 
-  <script is:inline define:vars={{ GITHUB_REPO, channelNames, channelMap, songAliases, artistAliases, knownSongs }}>
+  <script is:inline define:vars={{ GITHUB_REPO, existingVideos, channelNames, channelMap, songAliases, artistAliases, knownSongs }}>
     var KNOWN_ARTISTS = {};
     Object.keys(knownSongs).forEach(function (k) { KNOWN_ARTISTS[knownSongs[k]] = true; });
 
@@ -407,6 +419,15 @@ for (const [k, v] of Object.entries(titleArtists)) {
       });
     });
 
+    var existsNotice = document.getElementById("exists-notice");
+    function showExisting(videoId) {
+      var hit = existingVideos[videoId];
+      existsNotice.classList.toggle("hidden", !hit);
+      if (!hit) return;
+      document.getElementById("exists-count").textContent = hit[1];
+      document.getElementById("exists-link").href = "/" + hit[0] + "/";
+    }
+
     var urlTimer;
     inputUrl.addEventListener("input", function() {
       clearTimeout(urlTimer);
@@ -415,9 +436,10 @@ for (const [k, v] of Object.entries(titleArtists)) {
       channelStatus.innerHTML = "";
       typeSelector.classList.add("hidden");
       singleSongSection.classList.add("hidden");
-      setlistSection.classList.add("hidden");
+      setlistSection.classList.remove("hidden");
       previewSection.classList.add("hidden");
       videoTypeBadge.innerHTML = "";
+      showExisting("");
 
       urlTimer = setTimeout(function() {
         var result = parseYouTubeUrl(inputUrl.value);
@@ -430,6 +452,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
         }
         currentVideoId = result.videoId;
         urlError.classList.add("hidden");
+        showExisting(result.videoId);
 
         fetch("https://www.youtube.com/oembed?url=https://youtu.be/" + result.videoId + "&format=json")
           .then(function(r) { return r.json(); })
