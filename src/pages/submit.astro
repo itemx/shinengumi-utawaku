@@ -173,6 +173,11 @@ for (const [k, v] of Object.entries(titleArtists)) {
     >
       提交（建立 Issue）
     </button>
+    <p id="submit-done" class="hidden mt-2 text-xs text-green-700">
+      <span data-i18n="submit.done">已送出，GitHub 的 Issue 頁面已在新分頁開啟。</span>
+      <span id="submit-done-time"></span>
+    </p>
+    <span id="submit-dup-msg" class="hidden" data-i18n="submit.dup_confirm">這份內容剛才已經送出過了。確定要再開一個 Issue 嗎？</span>
   </div>
 
   <script is:inline define:vars={{ GITHUB_REPO, existingVideos, channelNames, channelMap, songAliases, artistAliases, knownSongs }}>
@@ -440,6 +445,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
       previewSection.classList.add("hidden");
       videoTypeBadge.innerHTML = "";
       showExisting("");
+      document.getElementById("submit-done").classList.add("hidden");
 
       urlTimer = setTimeout(function() {
         var result = parseYouTubeUrl(inputUrl.value);
@@ -530,6 +536,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
       }
     });
 
+    var lastSubmittedBody = "";
     btnSubmit.addEventListener("click", function() {
       if (!currentVideoId || !channelAllowed) return;
 
@@ -568,7 +575,11 @@ for (const [k, v] of Object.entries(titleArtists)) {
         "&title=" + encodeURIComponent(issueTitle) +
         "&body=" + encodeURIComponent(issueBody);
 
+      if (issueBody === lastSubmittedBody && !confirm(document.getElementById("submit-dup-msg").textContent)) return;
       window.open(url, "_blank");
+      lastSubmittedBody = issueBody;
+      document.getElementById("submit-done-time").textContent = "(" + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", hour12: false }) + ")";
+      document.getElementById("submit-done").classList.remove("hidden");
     });
   </script>
 </Base>
