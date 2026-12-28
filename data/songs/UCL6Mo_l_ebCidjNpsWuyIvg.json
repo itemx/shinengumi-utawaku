@@ -1,7 +1,7 @@
 {
   "channelId": "UCL6Mo_l_ebCidjNpsWuyIvg",
   "channelName": "Rairi ch. 小滝らいり",
-  "lastFetched": "2026-12-02T04:06:25.985486+00:00",
+  "lastFetched": "2026-12-28T09:47:40.856134+00:00",
   "videos": [
     {
       "videoId": "08U27OrwU-0",
@@ -1909,6 +1909,51 @@
         }
       ],
       "sourceCommentId": "issue#176",
+      "type": "stream"
+    },
+    {
+      "videoId": "EPLvfA_Bjrw",
+      "title": "【#ライドリ歌謡祭ークリスマスー】透明な歌声が紡ぐ冬のアニソン🎄🎅#クリスマス #歌枠リレー【小滝らいり】",
+      "publishedAt": "2026-12-24T20:30:09+09:00",
+      "songs": [
+        {
+          "timestamp": "3:40",
+          "seconds": 220,
+          "title": "Snow halation",
+          "titleRaw": "Snow halation",
+          "artist": "μ's",
+          "artistRaw": "μ's",
+          "url": "https://youtu.be/EPLvfA_Bjrw?t=220"
+        },
+        {
+          "timestamp": "10:28",
+          "seconds": 628,
+          "title": "give it back",
+          "titleRaw": "give it back",
+          "artist": "Cö shu Nie",
+          "artistRaw": "Cö shu Nie",
+          "url": "https://youtu.be/EPLvfA_Bjrw?t=628"
+        },
+        {
+          "timestamp": "15:59",
+          "seconds": 959,
+          "title": "雪に咲く花",
+          "titleRaw": "雪に咲く花",
+          "artist": "花澤香菜",
+          "artistRaw": "花澤香菜",
+          "url": "https://youtu.be/EPLvfA_Bjrw?t=959"
+        },
+        {
+          "timestamp": "23:18",
+          "seconds": 1398,
+          "title": "ダイアモンド クレバス",
+          "titleRaw": "ダイアモンド クレバス",
+          "artist": "シェリル・ノーム starring May'n",
+          "artistRaw": "シェリル・ノーム starring May'n",
+          "url": "https://youtu.be/EPLvfA_Bjrw?t=1398"
+        }
+      ],
+      "sourceCommentId": "issue#218",
       "type": "stream"
     }
   ]
