@@ -1,7 +1,7 @@
 import json
 import pytest
 from pathlib import Path
-from scripts.lib.normalizer import normalize, load_aliases, NormalizeResult
+from scripts.lib.normalizer import normalize, load_aliases, NormalizeResult, split_bare_slash
 
 
 @pytest.fixture
@@ -165,3 +165,16 @@ def test_vocaloid_bracket_and_numeric_translation():
     assert normalize("心拍数♯0822", "【初音ミク】蝶々P", al).artist == "蝶々P"
     assert normalize("からくりピエロ", "【初音ミク40㍍】 (40mP)", al).artist == "40mP"
     assert normalize("366日 (366 Days)", "HY", al).title == "366日"
+
+
+def test_split_bare_slash_applies_song_artist_alias():
+    al = {"songs": {}, "artists": {}, "song_artists": {"月光食堂": {"古川本舗": "ぬー (古川本舗)"}}}
+    known = {"alice": "古川本舗"}
+    assert split_bare_slash("月光食堂/古川本舗", "", known, al) == ("月光食堂", "ぬー (古川本舗)")
+    assert split_bare_slash("Alice/古川本舗", "", known, al) == ("Alice", "古川本舗")
+
+
+def test_first_take_suffix_is_a_version_note():
+    al = {"songs": {}, "artists": {}}
+    assert normalize("Catch the Moment - From THE FIRST TAKE", "LiSA", al).title == "Catch the Moment"
+    assert normalize("Catch the Moment (THE FIRST TAKE)", "LiSA", al).title == "Catch the Moment"

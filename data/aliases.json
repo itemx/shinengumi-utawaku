@@ -395,6 +395,22 @@
     "Sleeping Awake": [
       "Sleeping Awake",
       "SleepingAwake"
+    ],
+    "自傷無色": [
+      "自傷無色",
+      "Jishou Mushoku"
+    ],
+    "病名恋ワズライ": [
+      "病名恋ワズライ",
+      "Byoumei Koiwazurai"
+    ],
+    "ルカルカナイトフィーバー": [
+      "ルカルカナイトフィーバー",
+      "ルカルカ★ナイトフィーバー"
+    ],
+    "リリリリ★バーニングナイト": [
+      "リリリリ★バーニングナイト",
+      "リリリリバーニングナイト"
     ]
   },
   "artists": {
@@ -516,7 +532,8 @@
     ],
     "キズナアイ": [
       "キズナアイ",
-      "Kizuna AI"
+      "Kizuna AI",
+      "KizunaAI"
     ],
     "YUI": [
       "YUI",
@@ -758,6 +775,10 @@
     ],
     "BiBi (μ's)": [
       "BiBi"
+    ],
+    "ねこぼーろ": [
+      "Nekobolo",
+      "ネコぼーろ"
     ]
   },
   "song_artists": {

@@ -97,12 +97,6 @@
   },
   {
     "title": "AIAIAI",
-    "artist": "KizunaAI",
-    "tags": [],
-    "durationSec": null
-  },
-  {
-    "title": "AIAIAI",
     "artist": "キズナアイ",
     "tags": ["original", "j-pop"],
     "durationSec": 193
@@ -372,12 +366,6 @@
     "durationSec": 257
   },
   {
-    "title": "Byoumei Koiwazurai",
-    "artist": "HoneyWorks",
-    "tags": [],
-    "durationSec": null
-  },
-  {
     "title": "Bのリベンジ",
     "artist": "B小町",
     "tags": ["anime", "idol", "j-pop"],
@@ -472,12 +460,6 @@
     "artist": "LiSA",
     "tags": ["anime", "j-pop"],
     "durationSec": 282
-  },
-  {
-    "title": "Catch the Moment - From THE FIRST TAKE",
-    "artist": "LiSA",
-    "tags": ["anime", "j-pop"],
-    "durationSec": 388
   },
   {
     "title": "Climax Jump",
@@ -722,8 +704,8 @@
   {
     "title": "Everything",
     "artist": "MISIA",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop", "ballad"],
+    "durationSec": 420
   },
   {
     "title": "FACT",
@@ -1138,12 +1120,6 @@
     "artist": "MYTH & ROID",
     "tags": ["anime", "j-pop"],
     "durationSec": 231
-  },
-  {
-    "title": "Jishou Mushoku",
-    "artist": "Nekobolo",
-    "tags": [],
-    "durationSec": null
   },
   {
     "title": "Just Be Friends",
@@ -3048,12 +3024,6 @@
     "durationSec": 126
   },
   {
-    "title": "さよならプリンセス",
-    "artist": "feat. 花里みのり&桐谷遥&桃井愛莉&日野森雫&初音ミク",
-    "tags": [],
-    "durationSec": null
-  },
-  {
     "title": "さよならメモリーズ",
     "artist": "ryo (supercell)",
     "tags": ["j-pop", "ballad"],
@@ -3740,8 +3710,8 @@
   {
     "title": "イアイア★ナイトオブデザイア",
     "artist": "samfree",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 248
   },
   {
     "title": "イエスタデイ",
@@ -4171,12 +4141,6 @@
   },
   {
     "title": "クリスマスソング",
-    "artist": "back",
-    "tags": [],
-    "durationSec": null
-  },
-  {
-    "title": "クリスマスソング",
     "artist": "back number",
     "tags": ["j-pop", "ballad"],
     "durationSec": 341
@@ -4388,8 +4352,8 @@
   {
     "title": "サラダボウル",
     "artist": "Aooo",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop"],
+    "durationSec": 210
   },
   {
     "title": "サラバ、愛しき悲しみたちよ",
@@ -4550,8 +4514,8 @@
   {
     "title": "ジングルベルがとまらない",
     "artist": "Aqours",
-    "tags": [],
-    "durationSec": null
+    "tags": ["anime", "idol", "j-pop"],
+    "durationSec": 288
   },
   {
     "title": "スイートマジック",
@@ -4610,8 +4574,8 @@
   {
     "title": "スターライトパレード",
     "artist": "SEKAI NO OWARI",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop"],
+    "durationSec": 343
   },
   {
     "title": "ストリーミングハート",
@@ -5054,8 +5018,8 @@
   {
     "title": "ネコネコ☆スーパーフィーバーナイト",
     "artist": "samfree",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 196
   },
   {
     "title": "ネコミミアーカイブ",
@@ -5678,8 +5642,8 @@
   {
     "title": "ベテルギウス",
     "artist": "優里",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop", "ballad"],
+    "durationSec": 230
   },
   {
     "title": "ベノム",
@@ -5846,8 +5810,8 @@
   {
     "title": "メグメグ☆ファイアーエンドレスナイト",
     "artist": "samfree",
-    "tags": [],
-    "durationSec": null
+    "tags": ["vocaloid"],
+    "durationSec": 231
   },
   {
     "title": "メズマライザー",
@@ -6206,14 +6170,8 @@
   {
     "title": "リリリリ★バーニングナイト",
     "artist": "samfree",
-    "tags": [],
-    "durationSec": null
-  },
-  {
-    "title": "リリリリバーニングナイト",
-    "artist": "samfree",
     "tags": ["vocaloid"],
-    "durationSec": 240
+    "durationSec": 237
   },
   {
     "title": "リルビ",
@@ -6244,12 +6202,6 @@
     "artist": "なるみや",
     "tags": ["j-pop"],
     "durationSec": 147
-  },
-  {
-    "title": "ルカルカ★ナイトフィーバー",
-    "artist": "samfree",
-    "tags": [],
-    "durationSec": null
   },
   {
     "title": "ルカルカナイトフィーバー",
@@ -8304,12 +8256,6 @@
     "durationSec": 282
   },
   {
-    "title": "月光食堂",
-    "artist": "古川本舗",
-    "tags": [],
-    "durationSec": null
-  },
-  {
     "title": "月陽 - ツキアカリ -",
     "artist": "みきとP",
     "tags": ["vocaloid"],
@@ -8636,8 +8582,8 @@
   {
     "title": "津軽海峡・冬景色",
     "artist": "石川さゆり",
-    "tags": [],
-    "durationSec": null
+    "tags": ["j-pop", "ballad"],
+    "durationSec": 224
   },
   {
     "title": "浴槽とネオンテトラ",
@@ -9729,8 +9675,8 @@
   {
     "title": "雪だるまつくろう",
     "artist": "神田沙也加・稲葉菜月・諸星すみれ",
-    "tags": [],
-    "durationSec": null
+    "tags": ["anime"],
+    "durationSec": 206
   },
   {
     "title": "雪に咲く花",

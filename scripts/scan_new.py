@@ -212,7 +212,7 @@ def main():
                     song_entries = []
                     for s in songs:
                         nr = normalize(s.title_raw, s.artist_raw, aliases)
-                        song_title, artist = split_bare_slash(nr.title, nr.artist, known)
+                        song_title, artist = split_bare_slash(nr.title, nr.artist, known, aliases)
                         artist = fill_missing_artist(song_title, artist, known)
                         song_entries.append({
                             "timestamp": s.timestamp, "seconds": s.seconds,

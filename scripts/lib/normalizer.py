@@ -32,6 +32,8 @@ _DASH_VER_RE = re.compile(
     re.IGNORECASE,
 )
 
+_DASH_FIRST_TAKE_RE = re.compile(r"\s*[-–—]\s*(?:From\s+)?THE FIRST TAKE\s*$", re.IGNORECASE)
+
 _TILDE_VER_RE = re.compile(r"\s*[~〜][^~〜]*?(?<![A-Za-z])Ver\.?\s*[~〜]\s*$", re.IGNORECASE)
 
 _BRACKET_VER_RE = re.compile(
@@ -104,6 +106,7 @@ def _clean_text(text: str, is_title: bool = False) -> str:
         text = text.strip(_QUOTE_CHARS)
     text = _TAIL_ANNOTATION_RE.sub("", text)
     text = _DASH_VER_RE.sub("", text)
+    text = _DASH_FIRST_TAKE_RE.sub("", text)
     text = _TILDE_VER_RE.sub("", text)
     text = _BRACKET_VER_RE.sub("", text)
     text = _SPACE_VER_RE.sub("", text)
@@ -182,14 +185,17 @@ def load_known_songs(path: Path | str) -> dict[str, str]:
 
 
 def split_bare_slash(
-    title: str, artist: str, known: dict[str, str]
+    title: str, artist: str, known: dict[str, str], aliases: dict | None = None
 ) -> tuple[str, str]:
     if artist or not re.search(r"[/／]", title):
         return title, artist
     left, right = re.split(r"\s*[/／]\s*(?=[^/／]*$)", title, maxsplit=1)
-    if left.strip() and right.strip() in set(known.values()):
+    if not (left.strip() and right.strip() in set(known.values())):
+        return title, artist
+    if aliases is None:
         return left.strip(), right.strip()
-    return title, artist
+    nr = normalize(left.strip(), right.strip(), aliases)
+    return nr.title, nr.artist
 
 
 def fill_missing_artist(

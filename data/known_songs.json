@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1653,
-  "uniqueTitles": 1639,
-  "uniqueArtists": 722,
+  "totalEntries": 1644,
+  "uniqueTitles": 1634,
+  "uniqueArtists": 718,
   "songs": [
     {
       "title": "All Alone With You",
@@ -14,6 +14,11 @@
       "count": 43
     },
     {
+      "title": "月光食堂",
+      "artist": "ぬー (古川本舗)",
+      "count": 40
+    },
+    {
       "title": "グリグリメガネと月光蟲",
       "artist": "古川本舗",
       "count": 39
@@ -21,11 +26,6 @@
     {
       "title": "少女レイ",
       "artist": "みきとP",
-      "count": 39
-    },
-    {
-      "title": "月光食堂",
-      "artist": "ぬー (古川本舗)",
       "count": 39
     },
     {
@@ -439,6 +439,11 @@
       "count": 17
     },
     {
+      "title": "Catch the Moment",
+      "artist": "LiSA",
+      "count": 17
+    },
+    {
       "title": "Happiness Umbrella",
       "artist": "ロクデナシ",
       "count": 17
@@ -472,11 +477,6 @@
       "title": "逆光",
       "artist": "Ado",
       "count": 17
-    },
-    {
-      "title": "Catch the Moment",
-      "artist": "LiSA",
-      "count": 16
     },
     {
       "title": "HARUKAZE",
@@ -4039,6 +4039,11 @@
       "count": 3
     },
     {
+      "title": "AIAIAI",
+      "artist": "キズナアイ",
+      "count": 3
+    },
+    {
       "title": "About me",
       "artist": "蝶々P",
       "count": 3
@@ -4409,6 +4414,11 @@
       "count": 3
     },
     {
+      "title": "クリスマスソング",
+      "artist": "back number",
+      "count": 3
+    },
+    {
       "title": "サイサキ",
       "artist": "Reol",
       "count": 3
@@ -4586,6 +4596,11 @@
     {
       "title": "メロメラ",
       "artist": "iLiFE!",
+      "count": 3
+    },
+    {
+      "title": "ルカルカナイトフィーバー",
+      "artist": "samfree",
       "count": 3
     },
     {
@@ -4829,6 +4844,11 @@
       "count": 3
     },
     {
+      "title": "病名恋ワズライ",
+      "artist": "HoneyWorks",
+      "count": 3
+    },
+    {
       "title": "第ゼロ感",
       "artist": "10-FEET",
       "count": 3
@@ -4916,11 +4936,6 @@
     {
       "title": "A Whole New World",
       "artist": "Mena Massoud & Naomi Scott",
-      "count": 2
-    },
-    {
-      "title": "AIAIAI",
-      "artist": "キズナアイ",
       "count": 2
     },
     {
@@ -5344,6 +5359,11 @@
       "count": 2
     },
     {
+      "title": "さよならプリンセス",
+      "artist": "Kai",
+      "count": 2
+    },
+    {
       "title": "しわあわせ",
       "artist": "Vaundy",
       "count": 2
@@ -5511,11 +5531,6 @@
     {
       "title": "クノイチでも恋がしたい",
       "artist": "みきとP",
-      "count": 2
-    },
-    {
-      "title": "クリスマスソング",
-      "artist": "back number",
       "count": 2
     },
     {
@@ -5824,13 +5839,13 @@
       "count": 2
     },
     {
-      "title": "リンネ",
-      "artist": "米津玄師",
+      "title": "リリリリ★バーニングナイト",
+      "artist": "samfree",
       "count": 2
     },
     {
-      "title": "ルカルカナイトフィーバー",
-      "artist": "samfree",
+      "title": "リンネ",
+      "artist": "米津玄師",
       "count": 2
     },
     {
@@ -6129,11 +6144,6 @@
       "count": 2
     },
     {
-      "title": "病名恋ワズライ",
-      "artist": "HoneyWorks",
-      "count": 2
-    },
-    {
       "title": "白ゆき",
       "artist": "n-buna",
       "count": 2
@@ -6181,6 +6191,11 @@
     {
       "title": "腐れ外道とチョコレゐト",
       "artist": "ピノキオピー",
+      "count": 2
+    },
+    {
+      "title": "自傷無色",
+      "artist": "ねこぼーろ",
       "count": 2
     },
     {
@@ -6254,11 +6269,6 @@
       "count": 1
     },
     {
-      "title": "AIAIAI",
-      "artist": "KizunaAI",
-      "count": 1
-    },
-    {
       "title": "APT.",
       "artist": "ROSÉ & Bruno Mars",
       "count": 1
@@ -6314,11 +6324,6 @@
       "count": 1
     },
     {
-      "title": "Byoumei Koiwazurai",
-      "artist": "HoneyWorks",
-      "count": 1
-    },
-    {
       "title": "CHU-BURA",
       "artist": "KELUN",
       "count": 1
@@ -6336,11 +6341,6 @@
     {
       "title": "Cagayake!GIRLS",
       "artist": "放課後ティータイム",
-      "count": 1
-    },
-    {
-      "title": "Catch the Moment - From THE FIRST TAKE",
-      "artist": "LiSA",
       "count": 1
     },
     {
@@ -6511,11 +6511,6 @@
     {
       "title": "I♡",
       "artist": "リリぴ",
-      "count": 1
-    },
-    {
-      "title": "Jishou Mushoku",
-      "artist": "Nekobolo",
       "count": 1
     },
     {
@@ -6859,16 +6854,6 @@
       "count": 1
     },
     {
-      "title": "さよならプリンセス",
-      "artist": "Kai",
-      "count": 1
-    },
-    {
-      "title": "さよならプリンセス",
-      "artist": "feat. 花里みのり&桐谷遥&桃井愛莉&日野森雫&初音ミク",
-      "count": 1
-    },
-    {
       "title": "しわ",
       "artist": "buzzG",
       "count": 1
@@ -7116,11 +7101,6 @@
     {
       "title": "ギブス",
       "artist": "椎名林檎",
-      "count": 1
-    },
-    {
-      "title": "クリスマスソング",
-      "artist": "back",
       "count": 1
     },
     {
@@ -7584,16 +7564,6 @@
       "count": 1
     },
     {
-      "title": "リリリリ★バーニングナイト",
-      "artist": "samfree",
-      "count": 1
-    },
-    {
-      "title": "リリリリバーニングナイト",
-      "artist": "samfree",
-      "count": 1
-    },
-    {
       "title": "リルビ",
       "artist": "ロボ子さん",
       "count": 1
@@ -7606,11 +7576,6 @@
     {
       "title": "リンク",
       "artist": "ポルノグラフィティ",
-      "count": 1
-    },
-    {
-      "title": "ルカルカ★ナイトフィーバー",
-      "artist": "samfree",
       "count": 1
     },
     {
@@ -7959,11 +7924,6 @@
       "count": 1
     },
     {
-      "title": "月光食堂",
-      "artist": "古川本舗",
-      "count": 1
-    },
-    {
       "title": "木綿のハンカチーフ",
       "artist": "太田裕美",
       "count": 1
@@ -8131,11 +8091,6 @@
     {
       "title": "脳内革命ガール",
       "artist": "MARETU",
-      "count": 1
-    },
-    {
-      "title": "自傷無色",
-      "artist": "ねこぼーろ",
       "count": 1
     },
     {
@@ -8403,7 +8358,6 @@
     "Kanaria",
     "King Gnu",
     "Kiroro",
-    "KizunaAI",
     "Kobo Kanaeru",
     "L'Arc-en-Ciel",
     "LUMi",
@@ -8437,7 +8391,6 @@
     "NEE",
     "NEWS",
     "NOMELON NOLEMON",
-    "Nekobolo",
     "Nem",
     "Neru",
     "ONE OK ROCK",
@@ -8514,7 +8467,6 @@
     "aiko",
     "amazarashi",
     "ano",
-    "back",
     "back number",
     "baker",
     "biz×ZERA",
@@ -8525,7 +8477,6 @@
     "doriko",
     "ecosystem",
     "emon (Tes.)",
-    "feat. 花里みのり&桐谷遥&桃井愛莉&日野森雫&初音ミク",
     "femme fatale",
     "fhána",
     "flumpool",
