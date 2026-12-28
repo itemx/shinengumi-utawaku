@@ -97,6 +97,12 @@
   },
   {
     "title": "AIAIAI",
+    "artist": "KizunaAI",
+    "tags": [],
+    "durationSec": null
+  },
+  {
+    "title": "AIAIAI",
     "artist": "キズナアイ",
     "tags": ["original", "j-pop"],
     "durationSec": 193
@@ -364,6 +370,12 @@
     "artist": "和田光司",
     "tags": ["anime", "j-pop"],
     "durationSec": 257
+  },
+  {
+    "title": "Byoumei Koiwazurai",
+    "artist": "HoneyWorks",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "Bのリベンジ",
@@ -660,6 +672,12 @@
     "durationSec": 194
   },
   {
+    "title": "ETERNAL BLAZE",
+    "artist": "水樹奈々",
+    "tags": ["anime", "j-pop"],
+    "durationSec": 307
+  },
+  {
     "title": "ETERNAL WIND~ほほえみは光る風の中~",
     "artist": "森口博子",
     "tags": ["anime", "j-pop", "ballad"],
@@ -700,6 +718,12 @@
     "artist": "田村ゆかり",
     "tags": ["anime", "j-pop"],
     "durationSec": 229
+  },
+  {
+    "title": "Everything",
+    "artist": "MISIA",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "FACT",
@@ -1116,10 +1140,22 @@
     "durationSec": 231
   },
   {
+    "title": "Jishou Mushoku",
+    "artist": "Nekobolo",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "Just Be Friends",
     "artist": "Dixie Flatline",
     "tags": ["vocaloid", "ballad"],
     "durationSec": 301
+  },
+  {
+    "title": "KABANERI OF THE IRON FORTRESS",
+    "artist": "EGOIST",
+    "tags": ["anime", "j-pop"],
+    "durationSec": 291
   },
   {
     "title": "KICK BACK",
@@ -2868,6 +2904,12 @@
     "durationSec": 185
   },
   {
+    "title": "お願い!シンデレラ",
+    "artist": "島村卯月 (大橋彩香)",
+    "tags": ["idol", "game"],
+    "durationSec": 247
+  },
+  {
     "title": "お願いマッスル",
     "artist": "紗倉ひびき (ファイルーズあい)&街雄鳴造 (石川界人)",
     "tags": ["anime", "j-pop"],
@@ -3000,6 +3042,18 @@
     "durationSec": 259
   },
   {
+    "title": "さよならプリンセス",
+    "artist": "Kai",
+    "tags": ["vocaloid"],
+    "durationSec": 126
+  },
+  {
+    "title": "さよならプリンセス",
+    "artist": "feat. 花里みのり&桐谷遥&桃井愛莉&日野森雫&初音ミク",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "さよならメモリーズ",
     "artist": "ryo (supercell)",
     "tags": ["j-pop", "ballad"],
@@ -3124,6 +3178,12 @@
     "artist": "ヨルシカ",
     "tags": ["j-pop"],
     "durationSec": 243
+  },
+  {
+    "title": "だきしめるまで。",
+    "artist": "MIMI",
+    "tags": ["vocaloid", "ballad"],
+    "durationSec": 158
   },
   {
     "title": "だってだって噫無情",
@@ -3678,6 +3738,12 @@
     "durationSec": 218
   },
   {
+    "title": "イアイア★ナイトオブデザイア",
+    "artist": "samfree",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "イエスタデイ",
     "artist": "Official髭男dism",
     "tags": ["j-pop"],
@@ -4068,6 +4134,12 @@
     "durationSec": 229
   },
   {
+    "title": "ギブス",
+    "artist": "椎名林檎",
+    "tags": ["j-pop", "ballad"],
+    "durationSec": 338
+  },
+  {
     "title": "ギミー!レボリューション",
     "artist": "内田真礼",
     "tags": ["anime", "j-pop"],
@@ -4096,6 +4168,12 @@
     "artist": "Ado",
     "tags": ["anime", "j-pop"],
     "durationSec": 191
+  },
+  {
+    "title": "クリスマスソング",
+    "artist": "back",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "クリスマスソング",
@@ -4308,6 +4386,12 @@
     "durationSec": 191
   },
   {
+    "title": "サラダボウル",
+    "artist": "Aooo",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "サラバ、愛しき悲しみたちよ",
     "artist": "ももいろクローバーZ",
     "tags": ["idol", "j-pop"],
@@ -4464,6 +4548,12 @@
     "durationSec": 237
   },
   {
+    "title": "ジングルベルがとまらない",
+    "artist": "Aqours",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "スイートマジック",
     "artist": "Junky",
     "tags": ["vocaloid"],
@@ -4516,6 +4606,12 @@
     "artist": "高坂穂乃果 (新田恵海)・南ことり (内田彩)・園田海未 (三森すずこ)",
     "tags": ["anime", "idol", "j-pop"],
     "durationSec": 273
+  },
+  {
+    "title": "スターライトパレード",
+    "artist": "SEKAI NO OWARI",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "ストリーミングハート",
@@ -4956,10 +5052,22 @@
     "durationSec": 223
   },
   {
+    "title": "ネコネコ☆スーパーフィーバーナイト",
+    "artist": "samfree",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "ネコミミアーカイブ",
     "artist": "糞田舎P",
     "tags": ["vocaloid"],
     "durationSec": 213
+  },
+  {
+    "title": "ネッコに顔を踏まれたい",
+    "artist": "にっくきゆう",
+    "tags": ["vocaloid"],
+    "durationSec": 120
   },
   {
     "title": "ネトゲ廃人シュプレヒコール",
@@ -5568,6 +5676,12 @@
     "durationSec": 282
   },
   {
+    "title": "ベテルギウス",
+    "artist": "優里",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "ベノム",
     "artist": "かいりきベア",
     "tags": ["vocaloid"],
@@ -5730,6 +5844,12 @@
     "durationSec": 183
   },
   {
+    "title": "メグメグ☆ファイアーエンドレスナイト",
+    "artist": "samfree",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "メズマライザー",
     "artist": "サツキ",
     "tags": ["vocaloid"],
@@ -5764,6 +5884,12 @@
     "artist": "Junky",
     "tags": ["vocaloid"],
     "durationSec": 222
+  },
+  {
+    "title": "メリクリ",
+    "artist": "BoA",
+    "tags": ["j-pop", "ballad"],
+    "durationSec": 331
   },
   {
     "title": "メリッサ",
@@ -6078,6 +6204,12 @@
     "durationSec": 233
   },
   {
+    "title": "リリリリ★バーニングナイト",
+    "artist": "samfree",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "リリリリバーニングナイト",
     "artist": "samfree",
     "tags": ["vocaloid"],
@@ -6112,6 +6244,12 @@
     "artist": "なるみや",
     "tags": ["j-pop"],
     "durationSec": 147
+  },
+  {
+    "title": "ルカルカ★ナイトフィーバー",
+    "artist": "samfree",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "ルカルカナイトフィーバー",
@@ -8166,6 +8304,12 @@
     "durationSec": 282
   },
   {
+    "title": "月光食堂",
+    "artist": "古川本舗",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "月陽 - ツキアカリ -",
     "artist": "みきとP",
     "tags": ["vocaloid"],
@@ -8302,6 +8446,12 @@
     "artist": "AKB48",
     "tags": ["idol", "j-pop", "ballad"],
     "durationSec": 331
+  },
+  {
+    "title": "桜ロック",
+    "artist": "CHERRYBLOSSOM",
+    "tags": ["j-pop"],
+    "durationSec": 266
   },
   {
     "title": "桜前線異常ナシ",
@@ -8482,6 +8632,12 @@
     "artist": "DECO*27",
     "tags": ["vocaloid"],
     "durationSec": 173
+  },
+  {
+    "title": "津軽海峡・冬景色",
+    "artist": "石川さゆり",
+    "tags": [],
+    "durationSec": null
   },
   {
     "title": "浴槽とネオンテトラ",
@@ -8988,6 +9144,12 @@
     "durationSec": 206
   },
   {
+    "title": "結び",
+    "artist": "Ayumu Imazu",
+    "tags": ["j-pop"],
+    "durationSec": 206
+  },
+  {
     "title": "絶え間なく藍色",
     "artist": "Choisauce (獅子志司)",
     "tags": ["vocaloid", "ballad"],
@@ -9040,6 +9202,12 @@
     "artist": "猫虫P",
     "tags": ["vocaloid", "ballad"],
     "durationSec": 255
+  },
+  {
+    "title": "罪と罰",
+    "artist": "椎名林檎",
+    "tags": ["j-pop"],
+    "durationSec": 283
   },
   {
     "title": "罪人",
@@ -9553,6 +9721,18 @@
     "durationSec": 181
   },
   {
+    "title": "雪、無音、窓辺にて。",
+    "artist": "長門有希 (茅原実里)",
+    "tags": ["anime", "ballad"],
+    "durationSec": 270
+  },
+  {
+    "title": "雪だるまつくろう",
+    "artist": "神田沙也加・稲葉菜月・諸星すみれ",
+    "tags": [],
+    "durationSec": null
+  },
+  {
     "title": "雪に咲く花",
     "artist": "花澤香菜",
     "tags": ["anime", "j-pop"],
@@ -9737,5 +9917,11 @@
     "artist": "ロクデナシ",
     "tags": ["j-pop", "ballad"],
     "durationSec": 223
+  },
+  {
+    "title": "鳥の詩",
+    "artist": "Lia",
+    "tags": ["game", "anime"],
+    "durationSec": 401
   }
 ]

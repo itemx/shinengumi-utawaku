@@ -3269,6 +3269,11 @@
       "count": 4
     },
     {
+      "title": "Cutie Panther",
+      "artist": "BiBi (μ's)",
+      "count": 4
+    },
+    {
       "title": "DANZEN!ふたりはプリキュア",
       "artist": "五條真由美",
       "count": 4
@@ -4066,11 +4071,6 @@
     {
       "title": "Catch You Catch Me",
       "artist": "日向めぐみ",
-      "count": 3
-    },
-    {
-      "title": "Cutie Panther",
-      "artist": "BiBi (μ's)",
       "count": 3
     },
     {
@@ -5344,11 +5344,6 @@
       "count": 2
     },
     {
-      "title": "さよならプリンセス",
-      "artist": "feat. 花里みのり&桐谷遥&桃井愛莉&日野森雫&初音ミク",
-      "count": 2
-    },
-    {
       "title": "しわあわせ",
       "artist": "Vaundy",
       "count": 2
@@ -6364,11 +6359,6 @@
       "count": 1
     },
     {
-      "title": "Cutie Panther",
-      "artist": "BiBi",
-      "count": 1
-    },
-    {
       "title": "D/N/A",
       "artist": "Azari",
       "count": 1
@@ -6866,6 +6856,16 @@
     {
       "title": "さいごの果実",
       "artist": "坂本真綾",
+      "count": 1
+    },
+    {
+      "title": "さよならプリンセス",
+      "artist": "Kai",
+      "count": 1
+    },
+    {
+      "title": "さよならプリンセス",
+      "artist": "feat. 花里みのり&桐谷遥&桃井愛莉&日野森雫&初音ミク",
       "count": 1
     },
     {
@@ -8316,7 +8316,6 @@
     "BUMP OF CHICKEN",
     "Base Ball Bear",
     "Belle",
-    "BiBi",
     "BiBi (μ's)",
     "Big Gadgets",
     "Black onyX",
@@ -8399,6 +8398,7 @@
     "KOKIA",
     "KOTOKO",
     "Kaco",
+    "Kai",
     "Kalafina",
     "Kanaria",
     "King Gnu",
