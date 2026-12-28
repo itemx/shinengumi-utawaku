@@ -1,12 +1,12 @@
 {
-  "totalEntries": 1644,
-  "uniqueTitles": 1634,
-  "uniqueArtists": 718,
+  "totalEntries": 1645,
+  "uniqueTitles": 1635,
+  "uniqueArtists": 719,
   "songs": [
     {
       "title": "All Alone With You",
       "artist": "EGOIST",
-      "count": 46
+      "count": 47
     },
     {
       "title": "花に亡霊",
@@ -94,6 +94,11 @@
       "count": 30
     },
     {
+      "title": "星降る海",
+      "artist": "月見ヤチヨ",
+      "count": 30
+    },
+    {
       "title": "Across the world !!",
       "artist": "深淵組",
       "count": 29
@@ -114,14 +119,14 @@
       "count": 29
     },
     {
-      "title": "星降る海",
-      "artist": "月見ヤチヨ",
-      "count": 29
-    },
-    {
       "title": "空色デイズ",
       "artist": "中川翔子",
       "count": 28
+    },
+    {
+      "title": "スーパー・ノヴァ",
+      "artist": "古川本舗",
+      "count": 27
     },
     {
       "title": "ビビデバ",
@@ -139,13 +144,13 @@
       "count": 26
     },
     {
-      "title": "スーパー・ノヴァ",
-      "artist": "古川本舗",
-      "count": 26
-    },
-    {
       "title": "だから僕は音楽を辞めた",
       "artist": "ヨルシカ",
+      "count": 25
+    },
+    {
+      "title": "アクアテラリウム",
+      "artist": "やなぎなぎ",
       "count": 25
     },
     {
@@ -176,11 +181,6 @@
     {
       "title": "ただ君に晴れ",
       "artist": "ヨルシカ",
-      "count": 24
-    },
-    {
-      "title": "アクアテラリウム",
-      "artist": "やなぎなぎ",
       "count": 24
     },
     {
@@ -394,6 +394,11 @@
       "count": 18
     },
     {
+      "title": "Planetes",
+      "artist": "EGOIST",
+      "count": 18
+    },
+    {
       "title": "give it back",
       "artist": "Cö shu Nie",
       "count": 18
@@ -451,11 +456,6 @@
     {
       "title": "Happiness Umbrella",
       "artist": "ロクデナシ",
-      "count": 17
-    },
-    {
-      "title": "Planetes",
-      "artist": "EGOIST",
       "count": 17
     },
     {
@@ -521,6 +521,11 @@
     {
       "title": "一度だけの恋なら",
       "artist": "ワルキューレ",
+      "count": 16
+    },
+    {
+      "title": "世界は恋に落ちている",
+      "artist": "CHiCO with HoneyWorks",
       "count": 16
     },
     {
@@ -619,11 +624,6 @@
       "count": 15
     },
     {
-      "title": "世界は恋に落ちている",
-      "artist": "CHiCO with HoneyWorks",
-      "count": 15
-    },
-    {
       "title": "晩餐歌",
       "artist": "tuki.",
       "count": 15
@@ -656,6 +656,11 @@
     {
       "title": "-ERROR",
       "artist": "niki",
+      "count": 14
+    },
+    {
+      "title": "HOME",
+      "artist": "古川本舗",
       "count": 14
     },
     {
@@ -751,11 +756,6 @@
     {
       "title": "EX-otogibanashi",
       "artist": "ryo (supercell)",
-      "count": 13
-    },
-    {
-      "title": "HOME",
-      "artist": "古川本舗",
       "count": 13
     },
     {
@@ -1279,6 +1279,11 @@
       "count": 10
     },
     {
+      "title": "flos",
+      "artist": "R Sound Design",
+      "count": 10
+    },
+    {
       "title": "over and over",
       "artist": "やなぎなぎ",
       "count": 10
@@ -1419,6 +1424,11 @@
       "count": 10
     },
     {
+      "title": "躍動",
+      "artist": "坂本真綾",
+      "count": 10
+    },
+    {
       "title": "雨景色",
       "artist": "ロクデナシ",
       "count": 10
@@ -1441,11 +1451,6 @@
     {
       "title": "RESISTER",
       "artist": "ASCA",
-      "count": 9
-    },
-    {
-      "title": "flos",
-      "artist": "R Sound Design",
       "count": 9
     },
     {
@@ -1601,11 +1606,6 @@
     {
       "title": "裸の勇者",
       "artist": "Vaundy",
-      "count": 9
-    },
-    {
-      "title": "躍動",
-      "artist": "坂本真綾",
       "count": 9
     },
     {
@@ -1819,6 +1819,11 @@
       "count": 8
     },
     {
+      "title": "ワンダーステラ",
+      "artist": "fhána",
+      "count": 8
+    },
+    {
       "title": "世界のつづき",
       "artist": "Ado",
       "count": 8
@@ -1881,6 +1886,11 @@
     {
       "title": "水平線",
       "artist": "back number",
+      "count": 8
+    },
+    {
+      "title": "永遠のあくる日",
+      "artist": "Ado",
       "count": 8
     },
     {
@@ -1974,6 +1984,11 @@
       "count": 7
     },
     {
+      "title": "JANE DOE",
+      "artist": "米津玄師, 宇多田ヒカル",
+      "count": 7
+    },
+    {
       "title": "My Dearest",
       "artist": "ryo (supercell)",
       "count": 7
@@ -2011,6 +2026,11 @@
     {
       "title": "say my nameの片想い",
       "artist": "LiSA",
+      "count": 7
+    },
+    {
+      "title": "あちこちデートさん",
+      "artist": "駄菓子O型",
       "count": 7
     },
     {
@@ -2099,11 +2119,6 @@
       "count": 7
     },
     {
-      "title": "ワンダーステラ",
-      "artist": "fhána",
-      "count": 7
-    },
-    {
       "title": "乙女解剖",
       "artist": "DECO*27",
       "count": 7
@@ -2166,11 +2181,6 @@
     {
       "title": "気まぐれロマンティック",
       "artist": "いきものがかり",
-      "count": 7
-    },
-    {
-      "title": "永遠のあくる日",
-      "artist": "Ado",
       "count": 7
     },
     {
@@ -2279,11 +2289,6 @@
       "count": 6
     },
     {
-      "title": "JANE DOE",
-      "artist": "米津玄師, 宇多田ヒカル",
-      "count": 6
-    },
-    {
       "title": "Lemon",
       "artist": "米津玄師",
       "count": 6
@@ -2346,11 +2351,6 @@
     {
       "title": "「ねぇ。」",
       "artist": "ナノウ",
-      "count": 6
-    },
-    {
-      "title": "あちこちデートさん",
-      "artist": "駄菓子O型",
       "count": 6
     },
     {
@@ -2571,6 +2571,11 @@
     {
       "title": "愛言葉III",
       "artist": "DECO*27",
+      "count": 6
+    },
+    {
+      "title": "携帯恋話",
+      "artist": "まふまふ",
       "count": 6
     },
     {
@@ -3074,6 +3079,11 @@
       "count": 5
     },
     {
+      "title": "夢をみせて",
+      "artist": "Cö shu Nie",
+      "count": 5
+    },
+    {
       "title": "夢花火",
       "artist": "まふまふ",
       "count": 5
@@ -3116,11 +3126,6 @@
     {
       "title": "憂、燦々",
       "artist": "クリープハイプ",
-      "count": 5
-    },
-    {
-      "title": "携帯恋話",
-      "artist": "まふまふ",
       "count": 5
     },
     {
@@ -3834,11 +3839,6 @@
       "count": 4
     },
     {
-      "title": "夢をみせて",
-      "artist": "Cö shu Nie",
-      "count": 4
-    },
-    {
       "title": "夢をみる島",
       "artist": "yuigot",
       "count": 4
@@ -4326,6 +4326,11 @@
     {
       "title": "だから、ひとりじゃない",
       "artist": "Little Glee Monster",
+      "count": 3
+    },
+    {
+      "title": "だきしめるまで。",
+      "artist": "MIMI",
       "count": 3
     },
     {
@@ -4854,6 +4859,11 @@
       "count": 3
     },
     {
+      "title": "粉雪",
+      "artist": "レミオロメン",
+      "count": 3
+    },
+    {
       "title": "絶え間なく藍色",
       "artist": "Choisauce (獅子志司)",
       "count": 3
@@ -5376,11 +5386,6 @@
     {
       "title": "すーぱーぬこになりたい",
       "artist": "まふまふ",
-      "count": 2
-    },
-    {
-      "title": "だきしめるまで。",
-      "artist": "MIMI",
       "count": 2
     },
     {
@@ -6156,11 +6161,6 @@
     {
       "title": "空想フォレスト",
       "artist": "じん",
-      "count": 2
-    },
-    {
-      "title": "粉雪",
-      "artist": "レミオロメン",
       "count": 2
     },
     {
@@ -7486,6 +7486,11 @@
     {
       "title": "マジLOVE2000%",
       "artist": "ST☆RISH",
+      "count": 1
+    },
+    {
+      "title": "メクルメ",
+      "artist": "篠澤広",
       "count": 1
     },
     {
@@ -8872,6 +8877,7 @@
     "種田梨沙",
     "立花響 (悠木碧)・風鳴翼 (水樹奈々)・雪音クリス (高垣彩陽)",
     "篠原 涼子",
+    "篠澤広",
     "米倉千尋",
     "米津玄師",
     "米津玄師, 宇多田ヒカル",

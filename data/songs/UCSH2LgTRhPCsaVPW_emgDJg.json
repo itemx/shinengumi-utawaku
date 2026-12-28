@@ -1,7 +1,7 @@
 {
   "channelId": "UCSH2LgTRhPCsaVPW_emgDJg",
   "channelName": "Shitora ch. 涼風しとら",
-  "lastFetched": "2026-12-28T09:39:22.270355+00:00",
+  "lastFetched": "2026-12-28T22:04:11.885635+00:00",
   "videos": [
     {
       "videoId": "MmeGQ3eGh5w",
@@ -53547,6 +53547,24 @@
       ],
       "sourceCommentId": "issue#220",
       "type": "stream"
+    },
+    {
+      "videoId": "6aCvyOj0Alo",
+      "title": "携帯恋話 / まふまふ 歌ってみた #vsinger #cover #涼風しとら",
+      "publishedAt": "2026-12-26T18:00:36+09:00",
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "携帯恋話",
+          "titleRaw": "携帯恋話",
+          "artist": "まふまふ",
+          "artistRaw": "まふまふ",
+          "url": "https://youtu.be/6aCvyOj0Alo"
+        }
+      ],
+      "sourceCommentId": "",
+      "type": "short"
     }
   ]
 }
