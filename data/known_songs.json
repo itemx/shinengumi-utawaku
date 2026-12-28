@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1648,
-  "uniqueTitles": 1634,
-  "uniqueArtists": 719,
+  "totalEntries": 1653,
+  "uniqueTitles": 1639,
+  "uniqueArtists": 722,
   "songs": [
     {
       "title": "All Alone With You",
@@ -154,6 +154,11 @@
       "count": 25
     },
     {
+      "title": "初めての恋が終わる時",
+      "artist": "ryo (supercell)",
+      "count": 25
+    },
+    {
       "title": "ANIMA",
       "artist": "ReoNa",
       "count": 24
@@ -176,11 +181,6 @@
     {
       "title": "アクアテラリウム",
       "artist": "やなぎなぎ",
-      "count": 24
-    },
-    {
-      "title": "初めての恋が終わる時",
-      "artist": "ryo (supercell)",
       "count": 24
     },
     {
@@ -924,6 +924,11 @@
       "count": 12
     },
     {
+      "title": "Snow halation",
+      "artist": "μ's",
+      "count": 12
+    },
+    {
       "title": "ambiguous",
       "artist": "GARNiDELiA",
       "count": 12
@@ -1056,11 +1061,6 @@
     {
       "title": "CHE.R.RY",
       "artist": "YUI",
-      "count": 11
-    },
-    {
-      "title": "Snow halation",
-      "artist": "μ's",
       "count": 11
     },
     {
@@ -1221,6 +1221,11 @@
     {
       "title": "踊り子",
       "artist": "Vaundy",
+      "count": 11
+    },
+    {
+      "title": "雪の華",
+      "artist": "中島美嘉",
       "count": 11
     },
     {
@@ -1399,6 +1404,11 @@
       "count": 10
     },
     {
+      "title": "白い雪のプリンセスは",
+      "artist": "のぼる↑",
+      "count": 10
+    },
+    {
       "title": "秒針を噛む",
       "artist": "ずっと真夜中でいいのに。",
       "count": 10
@@ -1411,11 +1421,6 @@
     {
       "title": "雨景色",
       "artist": "ロクデナシ",
-      "count": 10
-    },
-    {
-      "title": "雪の華",
-      "artist": "中島美嘉",
       "count": 10
     },
     {
@@ -1441,6 +1446,11 @@
     {
       "title": "flos",
       "artist": "R Sound Design",
+      "count": 9
+    },
+    {
+      "title": "orion",
+      "artist": "米津玄師",
       "count": 9
     },
     {
@@ -1589,11 +1599,6 @@
       "count": 9
     },
     {
-      "title": "白い雪のプリンセスは",
-      "artist": "のぼる↑",
-      "count": 9
-    },
-    {
       "title": "裸の勇者",
       "artist": "Vaundy",
       "count": 9
@@ -1701,11 +1706,6 @@
     {
       "title": "more than words",
       "artist": "羊文学",
-      "count": 8
-    },
-    {
-      "title": "orion",
-      "artist": "米津玄師",
       "count": 8
     },
     {
@@ -1826,6 +1826,11 @@
     {
       "title": "今はいいんだよ。",
       "artist": "MIMI",
+      "count": 8
+    },
+    {
+      "title": "再会",
+      "artist": "LiSA×Uru",
       "count": 8
     },
     {
@@ -2106,11 +2111,6 @@
     {
       "title": "佐賀事変",
       "artist": "フランシュシュ",
-      "count": 7
-    },
-    {
-      "title": "再会",
-      "artist": "LiSA×Uru",
       "count": 7
     },
     {
@@ -3009,6 +3009,11 @@
       "count": 5
     },
     {
+      "title": "ロマンスの神様",
+      "artist": "広瀬香美",
+      "count": 5
+    },
+    {
       "title": "ワルキューレがとまらない",
       "artist": "ワルキューレ",
       "count": 5
@@ -3269,8 +3274,18 @@
       "count": 4
     },
     {
+      "title": "Dear...",
+      "artist": "西野カナ",
+      "count": 4
+    },
+    {
       "title": "Drawing days",
       "artist": "SPLAY",
+      "count": 4
+    },
+    {
+      "title": "First Love",
+      "artist": "宇多田ヒカル",
       "count": 4
     },
     {
@@ -3404,6 +3419,11 @@
       "count": 4
     },
     {
+      "title": "White Love",
+      "artist": "SPEED",
+      "count": 4
+    },
+    {
       "title": "adrenaline!!!",
       "artist": "TrySail",
       "count": 4
@@ -3506,6 +3526,11 @@
     {
       "title": "どきどきキュン!で大暴走♡",
       "artist": "いずれ菖蒲か杜若",
+      "count": 4
+    },
+    {
+      "title": "なまらめんこいギャル",
+      "artist": "オーイシマサヨシ",
       "count": 4
     },
     {
@@ -3694,11 +3719,6 @@
       "count": 4
     },
     {
-      "title": "ロマンスの神様",
-      "artist": "広瀬香美",
-      "count": 4
-    },
-    {
       "title": "ワンダーランド",
       "artist": "FLiP",
       "count": 4
@@ -3756,6 +3776,11 @@
     {
       "title": "僕らは今のなかで",
       "artist": "μ's",
+      "count": 4
+    },
+    {
+      "title": "冬がくれた予感",
+      "artist": "BiBi (μ's)",
       "count": 4
     },
     {
@@ -3826,6 +3851,11 @@
     {
       "title": "女子校戦争",
       "artist": "SILENT SIREN",
+      "count": 4
+    },
+    {
+      "title": "好き!雪!本気マジック",
+      "artist": "Mitchie M",
       "count": 4
     },
     {
@@ -3911,6 +3941,11 @@
     {
       "title": "激動",
       "artist": "UVERworld",
+      "count": 4
+    },
+    {
+      "title": "白日",
+      "artist": "King Gnu",
       "count": 4
     },
     {
@@ -4054,18 +4089,8 @@
       "count": 3
     },
     {
-      "title": "Dear...",
-      "artist": "西野カナ",
-      "count": 3
-    },
-    {
       "title": "Dec.",
       "artist": "Kanaria",
-      "count": 3
-    },
-    {
-      "title": "First Love",
-      "artist": "宇多田ヒカル",
       "count": 3
     },
     {
@@ -4194,11 +4219,6 @@
       "count": 3
     },
     {
-      "title": "White Love",
-      "artist": "SPEED",
-      "count": 3
-    },
-    {
       "title": "Wonderful Rush",
       "artist": "μ's",
       "count": 3
@@ -4306,11 +4326,6 @@
     {
       "title": "だってだって噫無情",
       "artist": "μ's",
-      "count": 3
-    },
-    {
-      "title": "なまらめんこいギャル",
-      "artist": "オーイシマサヨシ",
       "count": 3
     },
     {
@@ -4634,11 +4649,6 @@
       "count": 3
     },
     {
-      "title": "冬がくれた予感",
-      "artist": "BiBi (μ's)",
-      "count": 3
-    },
-    {
       "title": "前前前世",
       "artist": "RADWIMPS",
       "count": 3
@@ -4701,11 +4711,6 @@
     {
       "title": "太陽系デスコ",
       "artist": "ナユタン星人",
-      "count": 3
-    },
-    {
-      "title": "好き!雪!本気マジック",
-      "artist": "Mitchie M",
       "count": 3
     },
     {
@@ -4824,11 +4829,6 @@
       "count": 3
     },
     {
-      "title": "白日",
-      "artist": "King Gnu",
-      "count": 3
-    },
-    {
       "title": "第ゼロ感",
       "artist": "10-FEET",
       "count": 3
@@ -4881,6 +4881,11 @@
     {
       "title": "閃光",
       "artist": "[Alexandros]",
+      "count": 3
+    },
+    {
+      "title": "雪の音",
+      "artist": "GReeeeN",
       "count": 3
     },
     {
@@ -4991,6 +4996,11 @@
     {
       "title": "Daydream cafe",
       "artist": "Petit Rabbit's",
+      "count": 2
+    },
+    {
+      "title": "Everything",
+      "artist": "MISIA",
       "count": 2
     },
     {
@@ -5279,6 +5289,11 @@
       "count": 2
     },
     {
+      "title": "あわてんぼうのサンタクロース",
+      "artist": "クリスマスソング",
+      "count": 2
+    },
+    {
       "title": "あんずの花",
       "artist": "すりぃ",
       "count": 2
@@ -5501,6 +5516,11 @@
     {
       "title": "クノイチでも恋がしたい",
       "artist": "みきとP",
+      "count": 2
+    },
+    {
+      "title": "クリスマスソング",
+      "artist": "back number",
       "count": 2
     },
     {
@@ -5819,6 +5839,11 @@
       "count": 2
     },
     {
+      "title": "レット・イット・ゴー~ありのままで~",
+      "artist": "松たか子",
+      "count": 2
+    },
+    {
       "title": "ロキ",
       "artist": "みきとP",
       "count": 2
@@ -5856,6 +5881,11 @@
     {
       "title": "再会",
       "artist": "はるまきごはん",
+      "count": 2
+    },
+    {
+      "title": "刀ピークリスマスのテーマソング2022",
+      "artist": "ピーナッツくん",
       "count": 2
     },
     {
@@ -6124,6 +6154,11 @@
       "count": 2
     },
     {
+      "title": "粉雪",
+      "artist": "レミオロメン",
+      "count": 2
+    },
+    {
       "title": "純情Midnight伝説",
       "artist": "向井拓海 (原優子)、藤本里奈 (金子真由美)、松永涼 (千菅春香)、大和亜季 (村中知)、木村夏樹 (安野希世乃)",
       "count": 2
@@ -6196,11 +6231,6 @@
     {
       "title": "銀猫",
       "artist": "天野月子",
-      "count": 2
-    },
-    {
-      "title": "雪の音",
-      "artist": "GReeeeN",
       "count": 2
     },
     {
@@ -6406,11 +6436,6 @@
     {
       "title": "EYE",
       "artist": "Kanaria",
-      "count": 1
-    },
-    {
-      "title": "Everything",
-      "artist": "MISIA",
       "count": 1
     },
     {
@@ -6784,11 +6809,6 @@
       "count": 1
     },
     {
-      "title": "あわてんぼうのサンタクロース",
-      "artist": "クリスマスソング",
-      "count": 1
-    },
-    {
       "title": "あんずのうた",
       "artist": "双葉杏 (五十嵐裕美)",
       "count": 1
@@ -7104,11 +7124,6 @@
       "count": 1
     },
     {
-      "title": "クリスマスソング",
-      "artist": "back number",
-      "count": 1
-    },
-    {
       "title": "クリーム",
       "artist": "yama",
       "count": 1
@@ -7174,6 +7189,11 @@
       "count": 1
     },
     {
+      "title": "ジングルベルがとまらない",
+      "artist": "Aqours",
+      "count": 1
+    },
+    {
       "title": "スカート",
       "artist": "古川本舗",
       "count": 1
@@ -7191,6 +7211,11 @@
     {
       "title": "スシ食いねェ!",
       "artist": "シブがき隊",
+      "count": 1
+    },
+    {
+      "title": "スターライトパレード",
+      "artist": "SEKAI NO OWARI",
       "count": 1
     },
     {
@@ -7454,6 +7479,11 @@
       "count": 1
     },
     {
+      "title": "ベテルギウス",
+      "artist": "優里",
+      "count": 1
+    },
+    {
       "title": "ホシアイ",
       "artist": "レフティーモンスターP",
       "count": 1
@@ -7604,11 +7634,6 @@
       "count": 1
     },
     {
-      "title": "レット・イット・ゴー~ありのままで~",
-      "artist": "松たか子",
-      "count": 1
-    },
-    {
       "title": "ロスタイムメモリー",
       "artist": "じん",
       "count": 1
@@ -7686,11 +7711,6 @@
     {
       "title": "凛として咲く花の如く",
       "artist": "紅色リトマス",
-      "count": 1
-    },
-    {
-      "title": "刀ピークリスマスのテーマソング2022",
-      "artist": "ピーナッツくん",
       "count": 1
     },
     {
@@ -8009,6 +8029,11 @@
       "count": 1
     },
     {
+      "title": "津軽海峡・冬景色",
+      "artist": "石川さゆり",
+      "count": 1
+    },
+    {
       "title": "深淵のデカダンス",
       "artist": "岡田梨央",
       "count": 1
@@ -8046,11 +8071,6 @@
     {
       "title": "空白とカタルシス",
       "artist": "トゲナシトゲアリ",
-      "count": 1
-    },
-    {
-      "title": "粉雪",
-      "artist": "レミオロメン",
       "count": 1
     },
     {
@@ -8201,6 +8221,11 @@
     {
       "title": "雪、無音、窓辺にて。",
       "artist": "長門有希 (茅原実里)",
+      "count": 1
+    },
+    {
+      "title": "雪だるまつくろう",
+      "artist": "神田沙也加・稲葉菜月・諸星すみれ",
       "count": 1
     },
     {
@@ -8437,6 +8462,7 @@
     "Royal Scandal",
     "SARM",
     "SCANDAL",
+    "SEKAI NO OWARI",
     "SEVENTHLINKS",
     "SHISHAMO",
     "SILENT SIREN",
@@ -8883,10 +8909,12 @@
     "癒月",
     "白上フブキ",
     "相対性理論",
+    "石川さゆり",
     "石風呂",
     "砂粒",
     "神宿",
     "神崎蘭子",
+    "神田沙也加・稲葉菜月・諸星すみれ",
     "神聖かまってちゃん",
     "秘密結社holoX",
     "秦基博",
