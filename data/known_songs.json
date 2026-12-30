@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1645,
-  "uniqueTitles": 1635,
-  "uniqueArtists": 719,
+  "totalEntries": 1658,
+  "uniqueTitles": 1647,
+  "uniqueArtists": 725,
   "songs": [
     {
       "title": "All Alone With You",
@@ -184,6 +184,11 @@
       "count": 24
     },
     {
+      "title": "ヒバナ",
+      "artist": "DECO*27",
+      "count": 24
+    },
+    {
       "title": "悪魔の子",
       "artist": "ヒグチアイ",
       "count": 24
@@ -204,11 +209,6 @@
       "count": 23
     },
     {
-      "title": "ヒバナ",
-      "artist": "DECO*27",
-      "count": 23
-    },
-    {
       "title": "吉原ラメント",
       "artist": "亜沙",
       "count": 23
@@ -216,6 +216,11 @@
     {
       "title": "眠れぬ月夜のランデブー",
       "artist": "涼風しとら",
+      "count": 23
+    },
+    {
+      "title": "花の塔",
+      "artist": "さユり",
       "count": 23
     },
     {
@@ -236,11 +241,6 @@
     {
       "title": "名前のない怪物",
       "artist": "EGOIST",
-      "count": 22
-    },
-    {
-      "title": "花の塔",
-      "artist": "さユり",
       "count": 22
     },
     {
@@ -299,6 +299,11 @@
       "count": 21
     },
     {
+      "title": "God knows...",
+      "artist": "平野綾",
+      "count": 20
+    },
+    {
       "title": "Tell Your World",
       "artist": "kz (livetune)",
       "count": 20
@@ -332,11 +337,6 @@
       "title": "雨とカプチーノ",
       "artist": "ヨルシカ",
       "count": 20
-    },
-    {
-      "title": "God knows...",
-      "artist": "平野綾",
-      "count": 19
     },
     {
       "title": "I beg you",
@@ -464,6 +464,11 @@
       "count": 17
     },
     {
+      "title": "振り向いてGOD",
+      "artist": "涼風しとら",
+      "count": 17
+    },
+    {
       "title": "春泥棒",
       "artist": "ヨルシカ",
       "count": 17
@@ -546,11 +551,6 @@
     {
       "title": "往け",
       "artist": "LiSA",
-      "count": 16
-    },
-    {
-      "title": "振り向いてGOD",
-      "artist": "涼風しとら",
       "count": 16
     },
     {
@@ -759,6 +759,11 @@
       "count": 13
     },
     {
+      "title": "Mela!",
+      "artist": "緑黄色社会",
+      "count": 13
+    },
+    {
       "title": "Overdose",
       "artist": "なとり",
       "count": 13
@@ -826,6 +831,11 @@
     {
       "title": "丸の内サディスティック",
       "artist": "椎名林檎",
+      "count": 13
+    },
+    {
+      "title": "夕立のりぼん",
+      "artist": "みきとP",
       "count": 13
     },
     {
@@ -906,11 +916,6 @@
     {
       "title": "Hello, Worker",
       "artist": "KEI",
-      "count": 12
-    },
-    {
-      "title": "Mela!",
-      "artist": "緑黄色社会",
       "count": 12
     },
     {
@@ -996,11 +1001,6 @@
     {
       "title": "回る空うさぎ",
       "artist": "Orangestar",
-      "count": 12
-    },
-    {
-      "title": "夕立のりぼん",
-      "artist": "みきとP",
       "count": 12
     },
     {
@@ -1214,6 +1214,11 @@
       "count": 11
     },
     {
+      "title": "白い雪のプリンセスは",
+      "artist": "のぼる↑",
+      "count": 11
+    },
+    {
       "title": "盛れ!ミ・アモーレ",
       "artist": "Juice=Juice",
       "count": 11
@@ -1406,11 +1411,6 @@
     {
       "title": "熱愛105°C的你",
       "artist": "阿肆",
-      "count": 10
-    },
-    {
-      "title": "白い雪のプリンセスは",
-      "artist": "のぼる↑",
       "count": 10
     },
     {
@@ -1859,6 +1859,11 @@
       "count": 8
     },
     {
+      "title": "奈落の花",
+      "artist": "島みやえい子",
+      "count": 8
+    },
+    {
       "title": "嵐の中で輝いて",
       "artist": "米倉千尋",
       "count": 8
@@ -2134,11 +2139,6 @@
       "count": 7
     },
     {
-      "title": "奈落の花",
-      "artist": "島みやえい子",
-      "count": 7
-    },
-    {
       "title": "好きすぎて滅!",
       "artist": "M!LK",
       "count": 7
@@ -2291,6 +2291,11 @@
     {
       "title": "Lemon",
       "artist": "米津玄師",
+      "count": 6
+    },
+    {
+      "title": "Luna say maybe",
+      "artist": "月村手毬",
       "count": 6
     },
     {
@@ -2529,6 +2534,11 @@
       "count": 6
     },
     {
+      "title": "初恋サイダー",
+      "artist": "Buono!",
+      "count": 6
+    },
+    {
       "title": "化けの花",
       "artist": "なきそ",
       "count": 6
@@ -2721,11 +2731,6 @@
     {
       "title": "Lamb.",
       "artist": "GARNiDELiA",
-      "count": 5
-    },
-    {
-      "title": "Luna say maybe",
-      "artist": "月村手毬",
       "count": 5
     },
     {
@@ -3044,11 +3049,6 @@
       "count": 5
     },
     {
-      "title": "初恋サイダー",
-      "artist": "Buono!",
-      "count": 5
-    },
-    {
       "title": "創傷イノセンス",
       "artist": "内田真礼",
       "count": 5
@@ -3186,6 +3186,11 @@
     {
       "title": "瞬間ハートビート",
       "artist": "ReGLOSS",
+      "count": 5
+    },
+    {
+      "title": "神のまにまに",
+      "artist": "れるりり",
       "count": 5
     },
     {
@@ -3519,6 +3524,11 @@
       "count": 4
     },
     {
+      "title": "お気に召すまま",
+      "artist": "Eve",
+      "count": 4
+    },
+    {
       "title": "お返事まだカナ💦❓おじさん構文😁❗",
       "artist": "吉本おじさん",
       "count": 4
@@ -3621,6 +3631,16 @@
     {
       "title": "シネマ",
       "artist": "Ayase",
+      "count": 4
+    },
+    {
+      "title": "スイートマジック",
+      "artist": "Junky",
+      "count": 4
+    },
+    {
+      "title": "セツナトリップ",
+      "artist": "Last Note.",
       "count": 4
     },
     {
@@ -3964,11 +3984,6 @@
       "count": 4
     },
     {
-      "title": "神のまにまに",
-      "artist": "れるりり",
-      "count": 4
-    },
-    {
       "title": "第六感",
       "artist": "Reol",
       "count": 4
@@ -4304,11 +4319,6 @@
       "count": 3
     },
     {
-      "title": "お気に召すまま",
-      "artist": "Eve",
-      "count": 3
-    },
-    {
       "title": "お願いマッスル",
       "artist": "紗倉ひびき (ファイルーズあい)&街雄鳴造 (石川界人)",
       "count": 3
@@ -4459,18 +4469,8 @@
       "count": 3
     },
     {
-      "title": "スイートマジック",
-      "artist": "Junky",
-      "count": 3
-    },
-    {
       "title": "スキスキDieスキ超Ayeシテル",
       "artist": "宝鐘マリン",
-      "count": 3
-    },
-    {
-      "title": "セツナトリップ",
-      "artist": "Last Note.",
       "count": 3
     },
     {
@@ -5264,6 +5264,11 @@
       "count": 2
     },
     {
+      "title": "from the edge",
+      "artist": "FictionJunction",
+      "count": 2
+    },
+    {
       "title": "if",
       "artist": "西野カナ",
       "count": 2
@@ -5426,6 +5431,11 @@
     {
       "title": "わたしの一番かわいいところ",
       "artist": "FRUITS ZIPPER",
+      "count": 2
+    },
+    {
+      "title": "アイドルライフメガパック",
+      "artist": "iLiFE!",
       "count": 2
     },
     {
@@ -6254,6 +6264,11 @@
       "count": 2
     },
     {
+      "title": "青空のナミダ",
+      "artist": "高橋瞳",
+      "count": 2
+    },
+    {
       "title": "革命デュアリズム",
       "artist": "水樹奈々×T.M.Revolution",
       "count": 2
@@ -6262,6 +6277,11 @@
       "title": "革命道中 On The Way",
       "artist": "AiNA THE END",
       "count": 2
+    },
+    {
+      "title": "#ラブコード",
+      "artist": "iLiFE!",
+      "count": 1
     },
     {
       "title": "*~アスタリスク~",
@@ -6381,6 +6401,11 @@
     {
       "title": "DOGMA",
       "artist": "wotaku",
+      "count": 1
+    },
+    {
+      "title": "DREAMS",
+      "artist": "ROMANTIC MODE",
       "count": 1
     },
     {
@@ -6759,8 +6784,8 @@
       "count": 1
     },
     {
-      "title": "from the edge",
-      "artist": "FictionJunction",
+      "title": "i REVOLUTION",
+      "artist": "iLiFE!",
       "count": 1
     },
     {
@@ -6776,6 +6801,11 @@
     {
       "title": "play the world!",
       "artist": "LiSA",
+      "count": 1
+    },
+    {
+      "title": "silky heart",
+      "artist": "堀江由衣",
       "count": 1
     },
     {
@@ -6821,6 +6851,11 @@
     {
       "title": "うさぎラップ",
       "artist": "うさぎ、モモンガ、人魚",
+      "count": 1
+    },
+    {
+      "title": "うまぴょい伝説",
+      "artist": "スペシャルウィーク (和氣あず未)、サイレンススズカ (高野麻里佳)、トウカイテイオー",
       "count": 1
     },
     {
@@ -6949,6 +6984,11 @@
       "count": 1
     },
     {
+      "title": "もぎゅっと\"love\"で接近中!",
+      "artist": "μ's",
+      "count": 1
+    },
+    {
       "title": "やさしさに包まれたなら",
       "artist": "松任谷由実",
       "count": 1
@@ -6995,11 +7035,6 @@
     },
     {
       "title": "アイドルライフスターターパック",
-      "artist": "iLiFE!",
-      "count": 1
-    },
-    {
-      "title": "アイドルライフメガパック",
       "artist": "iLiFE!",
       "count": 1
     },
@@ -7139,6 +7174,11 @@
       "count": 1
     },
     {
+      "title": "サイクロンライフ!",
+      "artist": "iLiFE!",
+      "count": 1
+    },
+    {
       "title": "サイノウサンプラー",
       "artist": "koyori (電ポルP)",
       "count": 1
@@ -7176,6 +7216,11 @@
     {
       "title": "ジングルベルがとまらない",
       "artist": "Aqours",
+      "count": 1
+    },
+    {
+      "title": "スイちゃんのメンテナンスソング",
+      "artist": "星街すいせい",
       "count": 1
     },
     {
@@ -7559,6 +7604,11 @@
       "count": 1
     },
     {
+      "title": "ラピスラズリ",
+      "artist": "藍井エイル",
+      "count": 1
+    },
+    {
       "title": "ラブレター・フロム・メランコリー",
       "artist": "カラスヤサボウ",
       "count": 1
@@ -7566,6 +7616,11 @@
     {
       "title": "ラヴァーズ",
       "artist": "7!!",
+      "count": 1
+    },
+    {
+      "title": "リスポーン!!",
+      "artist": "角巻わため",
       "count": 1
     },
     {
@@ -7706,6 +7761,16 @@
     {
       "title": "厨病激発ボーイ",
       "artist": "れるりり",
+      "count": 1
+    },
+    {
+      "title": "右に曲ガール",
+      "artist": "はるふり",
+      "count": 1
+    },
+    {
+      "title": "吉田さん",
+      "artist": "SILENT SIREN",
       "count": 1
     },
     {
@@ -8034,6 +8099,11 @@
       "count": 1
     },
     {
+      "title": "瞬間、シンフォニー",
+      "artist": "40mP & かぐや (夏吉ゆうこ)",
+      "count": 1
+    },
+    {
       "title": "空奏列車",
       "artist": "Orangestar",
       "count": 1
@@ -8209,11 +8279,6 @@
       "count": 1
     },
     {
-      "title": "青空のナミダ",
-      "artist": "高橋瞳",
-      "count": 1
-    },
-    {
       "title": "飾りじゃないのよ涙は",
       "artist": "中森明菜",
       "count": 1
@@ -8237,6 +8302,7 @@
     "19's Sound Factory",
     "23.exe",
     "40mP",
+    "40mP & かぐや (夏吉ゆうこ)",
     "7!!",
     "765PRO ALLSTARS",
     "9Lana",
@@ -8412,6 +8478,7 @@
     "RADWIMPS",
     "REBECCA",
     "REISAI",
+    "ROMANTIC MODE",
     "ROSÉ & Bruno Mars",
     "Re;IRIS",
     "ReGLOSS",
@@ -8580,6 +8647,7 @@
     "のぼる↑",
     "のりP",
     "はいのことん,えこ。",
+    "はるふり",
     "はるまきごはん",
     "ひらぎ",
     "ぼーかりおどP",
@@ -8646,6 +8714,7 @@
     "ステレオポニー",
     "スピッツ",
     "スペシャルウィーク (CV. 和氣あず未)、サイレンススズカ (CV. 高野麻里佳)、トウカイテイオー (CV. Machico)、ウオッカ (CV. 大橋彩香)、ダイワスカーレット (CV. 木村千咲)、ゴールドシップ (CV. 上田 瞳)、メジロマックイーン (CV. 大西沙織)",
+    "スペシャルウィーク (和氣あず未)、サイレンススズカ (高野麻里佳)、トウカイテイオー",
     "タイナカサチ",
     "ターニャ・デグレチャフ (悠木碧)",
     "ダズビー",
@@ -8740,6 +8809,7 @@
     "和田光司",
     "土間うまる (田中あいみ)",
     "坂本真綾",
+    "堀江由衣",
     "夏代孝明",
     "夏川りみ",
     "夏色まつり",
@@ -8907,6 +8977,7 @@
     "西沢さんP",
     "西沢幸奏",
     "西野カナ",
+    "角巻わため",
     "角田信朗&いはたじゅり",
     "諫山実生",
     "超ときめき宣伝部",
