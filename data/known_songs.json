@@ -1,6 +1,6 @@
 {
-  "totalEntries": 1658,
-  "uniqueTitles": 1647,
+  "totalEntries": 1659,
+  "uniqueTitles": 1648,
   "uniqueArtists": 725,
   "songs": [
     {
@@ -1409,6 +1409,11 @@
       "count": 10
     },
     {
+      "title": "海色",
+      "artist": "AKINO from bless4",
+      "count": 10
+    },
+    {
       "title": "熱愛105°C的你",
       "artist": "阿肆",
       "count": 10
@@ -1581,11 +1586,6 @@
     {
       "title": "水の星へ愛をこめて",
       "artist": "森口博子",
-      "count": 9
-    },
-    {
-      "title": "海色",
-      "artist": "AKINO from bless4",
       "count": 9
     },
     {
@@ -2324,6 +2324,11 @@
       "count": 6
     },
     {
+      "title": "Thunder Seeker",
+      "artist": "小滝らいり",
+      "count": 6
+    },
+    {
       "title": "Tulip",
       "artist": "速水奏 (飯田友子)、塩見周子 (ルゥティン)、城ヶ崎美嘉 (佳村はるか)、宮本フレデリカ (高野麻美)、一ノ瀬志希 (藍原ことみ)",
       "count": 6
@@ -2776,11 +2781,6 @@
     {
       "title": "Stay Alive",
       "artist": "エミリア (高橋李依)",
-      "count": 5
-    },
-    {
-      "title": "Thunder Seeker",
-      "artist": "小滝らいり",
       "count": 5
     },
     {
@@ -3599,6 +3599,11 @@
       "count": 4
     },
     {
+      "title": "カルマ",
+      "artist": "BUMP OF CHICKEN",
+      "count": 4
+    },
+    {
       "title": "カーマイン",
       "artist": "ELLEGARDEN",
       "count": 4
@@ -4404,11 +4409,6 @@
       "count": 3
     },
     {
-      "title": "カルマ",
-      "artist": "BUMP OF CHICKEN",
-      "count": 3
-    },
-    {
       "title": "ガチ百合の女王",
       "artist": "それっぽいP",
       "count": 3
@@ -4531,6 +4531,11 @@
     {
       "title": "ハッピーシンセサイザ",
       "artist": "EasyPop",
+      "count": 3
+    },
+    {
+      "title": "ハム太郎とっとこうた",
+      "artist": "ハムちゃんず",
       "count": 3
     },
     {
@@ -5676,11 +5681,6 @@
     {
       "title": "ハイド・アンド・シーク",
       "artist": "NOMELON NOLEMON",
-      "count": 2
-    },
-    {
-      "title": "ハム太郎とっとこうた",
-      "artist": "ハムちゃんず",
       "count": 2
     },
     {
@@ -7866,6 +7866,11 @@
     {
       "title": "寝起きヤシの木",
       "artist": "ゆこぴ",
+      "count": 1
+    },
+    {
+      "title": "射手座午後九時Don't be Late",
+      "artist": "シェリル・ノーム starring May'n",
       "count": 1
     },
     {

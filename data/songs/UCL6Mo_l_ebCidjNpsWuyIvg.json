@@ -1,7 +1,7 @@
 {
   "channelId": "UCL6Mo_l_ebCidjNpsWuyIvg",
   "channelName": "Rairi ch. 小滝らいり",
-  "lastFetched": "2026-12-28T09:47:40.856134+00:00",
+  "lastFetched": "2026-12-31T03:09:55.054248+00:00",
   "videos": [
     {
       "videoId": "08U27OrwU-0",
@@ -1954,6 +1954,60 @@
         }
       ],
       "sourceCommentId": "issue#218",
+      "type": "stream"
+    },
+    {
+      "videoId": "2HaCwqagYtc",
+      "title": "【#突発年忘れ歌枠リレー】1年の集大成!!2027年もよろしく✨【#小滝らいり #歌枠 #Vtuber #初見さん大歓迎】",
+      "publishedAt": "2026-12-30T20:29:15+09:00",
+      "songs": [
+        {
+          "timestamp": "4:48",
+          "seconds": 288,
+          "title": "ハム太郎とっとこうた",
+          "titleRaw": "ハム太郎とっとこうた",
+          "artist": "ハムちゃんず",
+          "artistRaw": "ハムちゃんず",
+          "url": "https://youtu.be/2HaCwqagYtc?t=288"
+        },
+        {
+          "timestamp": "8:32",
+          "seconds": 512,
+          "title": "カルマ",
+          "titleRaw": "カルマ",
+          "artist": "BUMP OF CHICKEN",
+          "artistRaw": "BUMP OF CHICKEN",
+          "url": "https://youtu.be/2HaCwqagYtc?t=512"
+        },
+        {
+          "timestamp": "14:28",
+          "seconds": 868,
+          "title": "射手座午後九時Don't be Late",
+          "titleRaw": "射手座午後九時Don't be Late",
+          "artist": "シェリル・ノーム starring May'n",
+          "artistRaw": "シェリル・ノーム starring May'n",
+          "url": "https://youtu.be/2HaCwqagYtc?t=868"
+        },
+        {
+          "timestamp": "22:15",
+          "seconds": 1335,
+          "title": "海色",
+          "titleRaw": "海色",
+          "artist": "AKINO from bless4",
+          "artistRaw": "AKINO from bless4",
+          "url": "https://youtu.be/2HaCwqagYtc?t=1335"
+        },
+        {
+          "timestamp": "27:29",
+          "seconds": 1649,
+          "title": "Thunder Seeker",
+          "titleRaw": "Thunder Seeker",
+          "artist": "小滝らいり",
+          "artistRaw": "小滝らいり",
+          "url": "https://youtu.be/2HaCwqagYtc?t=1649"
+        }
+      ],
+      "sourceCommentId": "issue#226",
       "type": "stream"
     }
   ]
