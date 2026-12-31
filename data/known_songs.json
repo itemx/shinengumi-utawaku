@@ -1,7 +1,7 @@
 {
-  "totalEntries": 1659,
-  "uniqueTitles": 1648,
-  "uniqueArtists": 725,
+  "totalEntries": 1664,
+  "uniqueTitles": 1652,
+  "uniqueArtists": 729,
   "songs": [
     {
       "title": "All Alone With You",
@@ -6439,6 +6439,11 @@
       "count": 1
     },
     {
+      "title": "ENDLESS DANCE",
+      "artist": "初星学園",
+      "count": 1
+    },
+    {
       "title": "ETERNAL BLAZE",
       "artist": "水樹奈々",
       "count": 1
@@ -6466,6 +6471,11 @@
     {
       "title": "Fairytale,",
       "artist": "buzzG",
+      "count": 1
+    },
+    {
+      "title": "Fighting My Way",
+      "artist": "花見咲季",
       "count": 1
     },
     {
@@ -6764,6 +6774,11 @@
       "count": 1
     },
     {
+      "title": "asphyxia",
+      "artist": "Cö Shu Nie",
+      "count": 1
+    },
+    {
       "title": "chocolate box",
       "artist": "dezzy (一億円P)",
       "count": 1
@@ -7049,6 +7064,11 @@
       "count": 1
     },
     {
+      "title": "アイヴイ",
+      "artist": "月村手毬",
+      "count": 1
+    },
+    {
       "title": "アウトサイダー",
       "artist": "Eve",
       "count": 1
@@ -7056,6 +7076,11 @@
     {
       "title": "アディオス",
       "artist": "ダズビー",
+      "count": 1
+    },
+    {
+      "title": "アンタに言ってんの!!!",
+      "artist": "ぴーなた",
       "count": 1
     },
     {
@@ -8364,6 +8389,7 @@
     "ChroNoiR",
     "ClariS",
     "Creepy Nuts",
+    "Cö Shu Nie",
     "Cö shu Nie",
     "DALI",
     "DAOKO × 米津玄師",
@@ -8655,6 +8681,7 @@
     "はるふり",
     "はるまきごはん",
     "ひらぎ",
+    "ぴーなた",
     "ぼーかりおどP",
     "まふまふ",
     "みきとP",
@@ -8794,6 +8821,7 @@
     "八王子P,Giga",
     "内田真礼",
     "内緒のピアス",
+    "初星学園",
     "前川陽子",
     "加藤英美里",
     "勇魚",
@@ -8968,6 +8996,7 @@
     "美波",
     "羽生まゐご",
     "花澤香菜",
+    "花見咲季",
     "花譜",
     "茅原実里",
     "草壁ゆか (田村ゆかり)",

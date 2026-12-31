@@ -1,7 +1,7 @@
 {
   "channelId": "UCSH2LgTRhPCsaVPW_emgDJg",
   "channelName": "Shitora ch. 涼風しとら",
-  "lastFetched": "2026-12-30T07:37:01.630529+00:00",
+  "lastFetched": "2026-12-31T19:36:37.218174+00:00",
   "videos": [
     {
       "videoId": "MmeGQ3eGh5w",
@@ -53844,6 +53844,42 @@
       ],
       "sourceCommentId": "issue#224",
       "type": "stream"
+    },
+    {
+      "videoId": "lg_sdT_08Gc",
+      "title": "asphyxia / Cö Shu Nie 歌ってみた #vsinger #cover #涼風しとら",
+      "publishedAt": "2026-12-31T18:04:47+09:00",
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "asphyxia",
+          "titleRaw": "asphyxia",
+          "artist": "Cö Shu Nie",
+          "artistRaw": "Cö Shu Nie",
+          "url": "https://youtu.be/lg_sdT_08Gc"
+        }
+      ],
+      "sourceCommentId": "",
+      "type": "short"
+    },
+    {
+      "videoId": "8XejeIKIFYE",
+      "title": "アンタに言ってんの！！！ / ぴーなた 歌ってみた #vsinger #cover #涼風しとら",
+      "publishedAt": "2026-12-29T18:00:29+09:00",
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "アンタに言ってんの!!!",
+          "titleRaw": "アンタに言ってんの！！！",
+          "artist": "ぴーなた",
+          "artistRaw": "ぴーなた",
+          "url": "https://youtu.be/8XejeIKIFYE"
+        }
+      ],
+      "sourceCommentId": "",
+      "type": "short"
     }
   ]
 }
