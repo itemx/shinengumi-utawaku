@@ -30,6 +30,26 @@ UI_DIR = Path(__file__).parent / "admin_ui"
 app = Flask(__name__, static_folder=str(UI_DIR), static_url_path="")
 
 
+LOCAL_NAMES = ("127.0.0.1", "localhost")
+
+
+def _is_local(netloc: str) -> bool:
+    return netloc.rsplit(":", 1)[0] in LOCAL_NAMES
+
+
+@app.before_request
+def reject_foreign_requests():
+    if not _is_local(request.host):
+        return jsonify({"error": "forbidden host"}), 403
+    origin = request.headers.get("Origin")
+    if origin and not _is_local(origin.split("://", 1)[-1]):
+        return jsonify({"error": "forbidden origin"}), 403
+
+
+def _songs_path(cid: str) -> Path | None:
+    return SONGS_DIR / f"{cid}.json" if cid in _read_channels() else None
+
+
 def _write_json(path: Path, data) -> None:
     path.write_text(
         json.dumps(data, ensure_ascii=False, indent=2),
@@ -97,7 +117,9 @@ def api_update_song():
     cid = body["channelId"]
     vid = body["videoId"]
     idx = body["songIndex"]
-    path = SONGS_DIR / f"{cid}.json"
+    path = _songs_path(cid)
+    if path is None:
+        return jsonify({"error": "unknown channel"}), 404
     data = json.loads(path.read_text(encoding="utf-8"))
     for v in data["videos"]:
         if v["videoId"] == vid:
@@ -120,7 +142,9 @@ def api_delete_song():
     cid = body["channelId"]
     vid = body["videoId"]
     idx = body["songIndex"]
-    path = SONGS_DIR / f"{cid}.json"
+    path = _songs_path(cid)
+    if path is None:
+        return jsonify({"error": "unknown channel"}), 404
     data = json.loads(path.read_text(encoding="utf-8"))
     for v in data["videos"]:
         if v["videoId"] == vid:
@@ -218,10 +242,9 @@ def api_git_commit():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", type=int, default=5757)
-    parser.add_argument("--host", default="127.0.0.1")
     args = parser.parse_args()
-    print(f"Admin UI: http://{args.host}:{args.port}")
-    app.run(host=args.host, port=args.port, debug=False)
+    print(f"Admin UI: http://127.0.0.1:{args.port}")
+    app.run(host="127.0.0.1", port=args.port, debug=False)
 
 
 if __name__ == "__main__":

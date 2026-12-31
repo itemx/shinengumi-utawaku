@@ -171,7 +171,7 @@ function renderSongs() {
     const tr = document.createElement('tr');
 
     const cChan = document.createElement('td');
-    cChan.innerHTML = `<div class="meta">${escapeHtml(s.channelName)}</div><div class="meta">${s.publishedAt.slice(0,10)}</div>`;
+    cChan.innerHTML = `<div class="meta">${escapeHtml(s.channelName)}</div><div class="meta">${escapeHtml(s.publishedAt.slice(0,10))}</div>`;
 
     const cTitle = document.createElement('td');
     const titleInput = mkFieldInput(s, 'title');
@@ -194,7 +194,7 @@ function renderSongs() {
     }
 
     const cVid = document.createElement('td');
-    cVid.innerHTML = `<a href="${s.url}" target="_blank" class="meta">${s.videoId}</a><div class="meta">${s.timestamp}</div>`;
+    cVid.innerHTML = `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener" class="meta">${escapeHtml(s.videoId)}</a><div class="meta">${escapeHtml(s.timestamp)}</div>`;
 
     const cAct = document.createElement('td');
     const delBtn = document.createElement('button');
@@ -435,7 +435,7 @@ $('#btn-do-commit').onclick = async () => {
 };
 
 function escapeHtml(s) {
-  return String(s || '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  return String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 }
 
 $('#search').addEventListener('input', debounce(loadSongs, 300));

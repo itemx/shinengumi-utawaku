@@ -74,7 +74,7 @@ def main():
         print(f"  ❌ video_id の形式が不正: {video_id!r}")
         sys.exit(1)
 
-    print(f"  影片: {video_title} ({video_id})")
+    print(f"  影片: {video_id}")
 
     vid_type = metadata.get("type", "stream")
     if vid_type not in ("stream", "cover", "original", "short"):
@@ -155,14 +155,19 @@ def main():
     published_at = ""
     yt_api_key = os.environ.get("YOUTUBE_API_KEY", "")
     if yt_api_key:
+        info = None
         try:
             from scripts.lib.youtube_api import YouTubeClient
-            yt = YouTubeClient(yt_api_key)
-            info = yt.get_video_info(video_id)
-            published_at = info.get("publishedAt", "")
-            print(f"  📅 發布日期: {published_at}")
+            info = YouTubeClient(yt_api_key).get_video_info(video_id)
         except Exception as e:
-            print(f"  ⚠ 無法取得發布日期: {e}")
+            print(f"  ⚠ 無法取得影片資訊: {type(e).__name__}")
+        if info:
+            if info["channelId"] != channel_id:
+                print(f"  ❌ 影片 {video_id} 不屬於頻道 {channel_id}，請確認網址是否貼錯")
+                sys.exit(1)
+            published_at = info.get("publishedAt", "")
+            video_title = info.get("title") or video_title
+            print(f"  📅 發布日期: {published_at}")
 
     video_entry = {
         "videoId": video_id,
