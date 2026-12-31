@@ -39,6 +39,14 @@ for (const entry of knownSongsRaw.songs || []) {
     titleArtists[t].add(a);
   }
 }
+const knownTitles: Record<string, string[]> = {};
+for (const entry of knownSongsRaw.songs || []) {
+  const t = (entry.title || "").trim();
+  const a = (entry.artist || "").trim();
+  if (!t) continue;
+  knownTitles[t] = knownTitles[t] || [];
+  if (a && !knownTitles[t].includes(a)) knownTitles[t].push(a);
+}
 for (const [k, v] of Object.entries(titleArtists)) {
   if (v.size === 1) knownSongs[k] = [...v][0];
 }
@@ -150,7 +158,8 @@ for (const [k, v] of Object.entries(titleArtists)) {
 
     <div id="preview-section" class="hidden mb-6">
       <h3 class="font-bold mb-2" data-i18n="submit.preview_title">解析結果</h3>
-      <p id="preview-count" class="text-sm text-text-muted mb-2"></p>
+      <p id="preview-count" class="text-sm text-text-muted mb-1"></p>
+      <p id="preview-legend" class="hidden text-xs text-text-muted mb-2" data-i18n="submit.check_legend">標示「新曲」的曲名資料庫裡還沒有，請確認不是打錯；點建議的曲名可直接套用。</p>
       <div class="overflow-x-auto">
         <table class="w-full text-sm">
           <thead>
@@ -180,7 +189,7 @@ for (const [k, v] of Object.entries(titleArtists)) {
     <span id="submit-dup-msg" class="hidden" data-i18n="submit.dup_confirm">這份內容剛才已經送出過了。確定要再開一個 Issue 嗎？</span>
   </div>
 
-  <script is:inline define:vars={{ GITHUB_REPO, existingVideos, channelNames, channelMap, songAliases, artistAliases, knownSongs }}>
+  <script is:inline define:vars={{ GITHUB_REPO, existingVideos, channelNames, channelMap, songAliases, artistAliases, knownSongs, knownTitles }}>
     var KNOWN_ARTISTS = {};
     Object.keys(knownSongs).forEach(function (k) { KNOWN_ARTISTS[knownSongs[k]] = true; });
 
@@ -336,6 +345,52 @@ for (const [k, v] of Object.entries(titleArtists)) {
         }
       }
       return out;
+    }
+
+    var KNOWN_BY_LOWER = {};
+    var KNOWN_FOLDED = Object.keys(knownTitles).map(function (t) {
+      KNOWN_BY_LOWER[t.toLowerCase()] = t;
+      return [foldTitle(t), t];
+    });
+
+    function foldTitle(t) {
+      return t.normalize("NFKC").toLowerCase()
+        .replace(/[\s\p{P}\p{S}]/gu, "")
+        .replace(/[il1|]/g, "l").replace(/0/g, "o");
+    }
+
+    function editDistance(a, b, limit) {
+      if (Math.abs(a.length - b.length) > limit) return limit + 1;
+      var prev = [], cur = [], i, j;
+      for (j = 0; j <= b.length; j++) prev[j] = j;
+      for (i = 1; i <= a.length; i++) {
+        cur = [i];
+        var rowMin = i;
+        for (j = 1; j <= b.length; j++) {
+          cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+          if (cur[j] < rowMin) rowMin = cur[j];
+        }
+        if (rowMin > limit) return limit + 1;
+        prev = cur;
+      }
+      return prev[b.length];
+    }
+
+    function checkTitle(title, artist) {
+      var known = KNOWN_BY_LOWER[title.toLowerCase()];
+      if (known) {
+        var artists = knownTitles[known];
+        var same = !artist || !artists.length || artists.some(function (a) { return a.toLowerCase() === artist.toLowerCase(); });
+        return { isNew: false, dbArtists: same ? null : artists };
+      }
+      var folded = foldTitle(title);
+      var limit = folded.length < 4 ? 0 : folded.length < 8 ? 1 : Math.min(3, Math.floor(folded.length * 0.2));
+      var best = null, bestDist = limit + 1;
+      for (var i = 0; i < KNOWN_FOLDED.length && bestDist > 0; i++) {
+        var d = editDistance(folded, KNOWN_FOLDED[i][0], bestDist - 1);
+        if (d < bestDist) { bestDist = d; best = KNOWN_FOLDED[i][1]; }
+      }
+      return { isNew: true, suggestion: best };
     }
 
     function esc(s) {
@@ -503,11 +558,14 @@ for (const [k, v] of Object.entries(titleArtists)) {
     btnPreview.addEventListener("click", function() {
       parsedSongs = parseSetlist(inputSetlist.value);
       for (var i=0;i<parsedSongs.length;i++) {
+        parsedSongs[i].rawTitle = parsedSongs[i].title;
         var n = normalizeSong(parsedSongs[i].title, parsedSongs[i].artist);
         parsedSongs[i].title = n.title;
         parsedSongs[i].artist = n.artist;
         parsedSongs[i].autoFilled = n.autoFilled;
+        parsedSongs[i].check = checkTitle(n.title, n.autoFilled ? "" : n.artist);
       }
+      var flagged = 0;
       previewTbody.innerHTML = "";
       for (var i=0;i<parsedSongs.length;i++) {
         var s = parsedSongs[i];
@@ -521,19 +579,42 @@ for (const [k, v] of Object.entries(titleArtists)) {
         } else {
           artistHtml = esc(s.artist);
         }
+        var c = s.check, titleHint = "";
+        if (c.isNew) {
+          flagged++;
+          titleHint = ' <span class="ml-1 px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-700" data-i18n="submit.new_song">新曲</span>';
+          if (c.suggestion) {
+            titleHint += ' <button type="button" data-fix-title="' + i + '" class="ml-1 text-xs font-normal text-primary underline">'
+              + '<span data-i18n="submit.did_you_mean">是不是：</span>' + esc(c.suggestion) + '</button>';
+          }
+        } else if (c.dbArtists) {
+          flagged++;
+          artistHtml += ' <span class="ml-1 text-xs text-amber-700"><span data-i18n="submit.db_artist">資料庫的歌手：</span>' + esc(c.dbArtists.join("、")) + '</span>';
+        }
         tr.innerHTML =
           '<td class="py-1 px-2 font-mono text-text-muted">' + esc(s.timestamp) + '</td>' +
-          '<td class="py-1 px-2 font-medium">' + esc(s.title) + '</td>' +
+          '<td class="py-1 px-2 font-medium">' + esc(s.title) + titleHint + '</td>' +
           '<td class="py-1 px-2 text-text-muted">' + artistHtml + '</td>';
         previewTbody.appendChild(tr);
       }
       previewCount.textContent = parsedSongs.length + " 曲";
+      document.getElementById("preview-legend").classList.toggle("hidden", !flagged);
+      if (window.__applyI18n) window.__applyI18n();
       previewSection.classList.remove("hidden");
       if (parsedSongs.length > 0 && currentVideoId && channelAllowed) {
         btnSubmit.classList.remove("hidden");
       } else {
         btnSubmit.classList.add("hidden");
       }
+    });
+
+    previewTbody.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-fix-title]");
+      if (!btn) return;
+      var s = parsedSongs[Number(btn.getAttribute("data-fix-title"))];
+      if (!s || inputSetlist.value.indexOf(s.rawTitle) < 0) return;
+      inputSetlist.value = inputSetlist.value.replace(s.rawTitle, function () { return s.check.suggestion; });
+      btnPreview.click();
     });
 
     var lastSubmittedBody = "";
