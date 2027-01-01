@@ -1,7 +1,7 @@
 {
   "channelId": "UCoOPu8WqToJ4jHbBXY6NPrA",
   "channelName": "Yohira ch. 渉海よひら",
-  "lastFetched": "2026-12-31T19:36:37.710445+00:00",
+  "lastFetched": "2027-01-01T19:32:04.268536+00:00",
   "videos": [
     {
       "videoId": "219A9mHxvkw",
@@ -32382,6 +32382,24 @@
           "artist": "花見咲季",
           "artistRaw": "花見咲季",
           "url": "https://youtu.be/IUOnGuwQ3HY"
+        }
+      ],
+      "sourceCommentId": "",
+      "type": "short"
+    },
+    {
+      "videoId": "34LnMpZsFvc",
+      "title": "プリマドンナ/ 星街すいせい #歌ってみた #shorts #cover",
+      "publishedAt": "2027-01-01T18:32:55+09:00",
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "プリマドンナ",
+          "titleRaw": "プリマドンナ",
+          "artist": "星街すいせい",
+          "artistRaw": "星街すいせい",
+          "url": "https://youtu.be/34LnMpZsFvc"
         }
       ],
       "sourceCommentId": "",

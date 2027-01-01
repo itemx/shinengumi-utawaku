@@ -1,6 +1,6 @@
 {
-  "totalEntries": 1664,
-  "uniqueTitles": 1652,
+  "totalEntries": 1666,
+  "uniqueTitles": 1654,
   "uniqueArtists": 729,
   "songs": [
     {
@@ -7529,6 +7529,11 @@
       "count": 1
     },
     {
+      "title": "プリマドンナ",
+      "artist": "星街すいせい",
+      "count": 1
+    },
+    {
       "title": "プロトディスコ",
       "artist": "ぬゆり",
       "count": 1
@@ -7696,6 +7701,11 @@
     {
       "title": "ロストワンの号哭",
       "artist": "Neru",
+      "count": 1
+    },
+    {
+      "title": "ロックスター",
+      "artist": "Ado",
       "count": 1
     },
     {

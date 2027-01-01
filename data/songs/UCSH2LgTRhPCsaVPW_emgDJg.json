@@ -1,7 +1,7 @@
 {
   "channelId": "UCSH2LgTRhPCsaVPW_emgDJg",
   "channelName": "Shitora ch. 涼風しとら",
-  "lastFetched": "2026-12-31T19:36:37.218174+00:00",
+  "lastFetched": "2027-01-01T19:32:04.026605+00:00",
   "videos": [
     {
       "videoId": "MmeGQ3eGh5w",
@@ -53876,6 +53876,24 @@
           "artist": "ぴーなた",
           "artistRaw": "ぴーなた",
           "url": "https://youtu.be/8XejeIKIFYE"
+        }
+      ],
+      "sourceCommentId": "",
+      "type": "short"
+    },
+    {
+      "videoId": "SOn2k2TI72Y",
+      "title": "ロックスター / Ado 歌ってみた #vsinger #cover #涼風しとら",
+      "publishedAt": "2027-01-01T18:00:36+09:00",
+      "songs": [
+        {
+          "timestamp": "0:00",
+          "seconds": 0,
+          "title": "ロックスター",
+          "titleRaw": "ロックスター",
+          "artist": "Ado",
+          "artistRaw": "Ado",
+          "url": "https://youtu.be/SOn2k2TI72Y"
         }
       ],
       "sourceCommentId": "",
